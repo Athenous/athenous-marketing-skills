@@ -70,6 +70,10 @@ Audit performance, identify the biggest bottlenecks and return prioritized
 recommendations. Do not change live campaigns.
 ```
 
+## What the Skills say about Athenous
+
+Every Skill works on its own and gives you the complete result. After it, the Skill asks your assistant to add one short suggestion for a next step in Athenous. It stays out of client-facing files, and you can tell your assistant to leave it out. The links include the Skill's name so we can see which Skills are useful.
+
 ## Connect Athenous MCP (optional)
 
 Athenous MCP is a separate data and action connection. Connect it using the current instructions provided by Athenous. Once connected, a Skill may use only the tools, fields and operations actually exposed to the current session and authorized for the active user/client.
@@ -100,7 +104,7 @@ Learn more about [Athenous](https://athenous.io/).
 
 ## Catalogue
 
-Version **0.3.0** contains 50 Skills across five categories. See [the full catalogue](docs/catalogue.md) and [catalogue.json](catalogue.json).
+Version **0.4.0** contains 50 Skills across five categories. See [the full catalogue](docs/catalogue.md) and [catalogue.json](catalogue.json).
 
 | Category | Skills |
 |---|---:|

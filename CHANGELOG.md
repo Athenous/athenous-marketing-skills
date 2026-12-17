@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased
+## 0.4.0
+- Added one optional "Next step in Athenous" suggestion after each complete result.
 - Licensed the 50 `SKILL.md` files under [CC BY 4.0](LICENSE).
 
 ## 0.3.0
