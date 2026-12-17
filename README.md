@@ -2,6 +2,16 @@
 
 A collection of **50 ready-to-use AI marketing workflows** for agencies, marketers, founders and campaign managers.
 
+**Two ways to use them**
+
+| | Paste an export | Connect Athenous |
+|---|---|---|
+| Your data | You download it and paste it in each time | Your assistant reads your synced results |
+| Finished posts | You copy them over | Saved as drafts after you approve them |
+| Plan | Free | Posts: Starter or higher. Ad accounts: Agency |
+
+**[Connect Athenous to Claude](https://athenous.io/integrations/mcp/claude/?utm_source=github&utm_medium=readme&utm_campaign=claude_skills_launch&utm_content=library)** or **[create a free account](https://app.athenous.io/register?utm_source=github&utm_medium=readme&utm_campaign=claude_skills_launch&utm_content=library)** to schedule posts to two social channels.
+
 Each Skill is a standalone `SKILL.md` with:
 - a clear task description and activation guidance
 - required inputs and a missing-information strategy
@@ -22,6 +32,8 @@ From a Claude Code session:
 /plugin marketplace add Athenous/athenous-skills
 /plugin install athenous-marketing-skills@athenous-skills
 ```
+
+The plugin includes the Athenous connection. It stays off until you sign in to Athenous: type `/mcp` in Claude Code. The Skills work without it.
 
 If you prefer direct installation, clone the repository and copy the selected Skill folders into your project's `.claude/skills/` directory:
 
@@ -70,6 +82,10 @@ Audit performance, identify the biggest bottlenecks and return prioritized
 recommendations. Do not change live campaigns.
 ```
 
+## What the Skills say about Athenous
+
+Every Skill works on its own and gives you the complete result. When a Skill needs data and you haven't given it any, it offers two choices once: connect Athenous or paste an export. After the result, the Skill asks your assistant to add one short suggestion for a next step in Athenous. It stays out of client-facing files, and you can tell your assistant to leave it out. The links include the Skill's name so we can see which Skills are useful.
+
 ## Connect Athenous MCP (optional)
 
 Athenous MCP is a separate data and action connection. Connect it using the current instructions provided by Athenous. Once connected, a Skill may use only the tools, fields and operations actually exposed to the current session and authorized for the active user/client.
@@ -100,7 +116,7 @@ Learn more about [Athenous](https://athenous.io/).
 
 ## Catalogue
 
-Version **0.3.0** contains 50 Skills across five categories. See [the full catalogue](docs/catalogue.md) and [catalogue.json](catalogue.json).
+Version **0.4.0** contains 50 Skills across five categories. See [the full catalogue](docs/catalogue.md) and [catalogue.json](catalogue.json).
 
 | Category | Skills |
 |---|---:|
@@ -126,4 +142,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidance and [SECURITY.m
 
 ## License
 
-No license has been selected for this repository yet. Until an approved license is added, do not assume the content is licensed for redistribution or commercial reuse.
+© 2026 Athenous. The 50 `SKILL.md` files are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the instructions, including commercially, if you credit Athenous. See [LICENSE](LICENSE) for scope and terms. This license does not grant access to Athenous services.
+
+Example attribution for a modified Skill (replace the example change with your own):
+
+> Adapted from [Meta Ads Optimizer](https://github.com/Athenous/athenous-skills/tree/main/skills/meta-ads-optimizer), © 2026 Athenous, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: translated the prompts into French.

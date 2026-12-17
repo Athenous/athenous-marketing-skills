@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0
+- 23 Skills now offer two data sources when no data was given: a connected Athenous workspace or a pasted export.
+- The plugin includes the Athenous connection, which stays off until the user signs in.
+- Added one optional "Next step in Athenous" suggestion after each complete result.
+- Licensed the 50 `SKILL.md` files under [CC BY 4.0](LICENSE).
+
 ## 0.3.0
 - Added a copy/paste starter prompt, execution checklist, output contract, example invocation and quality check to all 50 Skills.
 - Added Claude Code plugin and marketplace manifests for streamlined installation.
