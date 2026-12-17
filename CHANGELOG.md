@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Licensed the 50 `SKILL.md` files under [CC BY 4.0](LICENSE).
+
 ## 0.3.0
 - Added a copy/paste starter prompt, execution checklist, output contract, example invocation and quality check to all 50 Skills.
 - Added Claude Code plugin and marketplace manifests for streamlined installation.
