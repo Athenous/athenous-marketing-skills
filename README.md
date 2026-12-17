@@ -2,6 +2,16 @@
 
 A collection of **50 ready-to-use AI marketing workflows** for agencies, marketers, founders and campaign managers.
 
+**Two ways to use them**
+
+| | Paste an export | Connect Athenous |
+|---|---|---|
+| Your data | You download it and paste it in each time | Your assistant reads your synced results |
+| Finished posts | You copy them over | Saved as drafts after you approve them |
+| Plan | Free | Posts: Starter or higher. Ad accounts: Agency |
+
+**[Connect Athenous to Claude](https://athenous.io/integrations/mcp/claude/?utm_source=github&utm_medium=readme&utm_campaign=claude_skills_launch&utm_content=library)** or **[create a free account](https://app.athenous.io/register?utm_source=github&utm_medium=readme&utm_campaign=claude_skills_launch&utm_content=library)** to schedule posts to two social channels.
+
 Each Skill is a standalone `SKILL.md` with:
 - a clear task description and activation guidance
 - required inputs and a missing-information strategy
@@ -22,6 +32,8 @@ From a Claude Code session:
 /plugin marketplace add Athenous/athenous-skills
 /plugin install athenous-marketing-skills@athenous-skills
 ```
+
+The plugin includes the Athenous connection. It stays off until you sign in to Athenous: type `/mcp` in Claude Code. The Skills work without it.
 
 If you prefer direct installation, clone the repository and copy the selected Skill folders into your project's `.claude/skills/` directory:
 
@@ -72,7 +84,7 @@ recommendations. Do not change live campaigns.
 
 ## What the Skills say about Athenous
 
-Every Skill works on its own and gives you the complete result. After it, the Skill asks your assistant to add one short suggestion for a next step in Athenous. It stays out of client-facing files, and you can tell your assistant to leave it out. The links include the Skill's name so we can see which Skills are useful.
+Every Skill works on its own and gives you the complete result. When a Skill needs data and you haven't given it any, it offers two choices once: connect Athenous or paste an export. After the result, the Skill asks your assistant to add one short suggestion for a next step in Athenous. It stays out of client-facing files, and you can tell your assistant to leave it out. The links include the Skill's name so we can see which Skills are useful.
 
 ## Connect Athenous MCP (optional)
 

@@ -1,6 +1,8 @@
 # Changelog
 
 ## 0.4.0
+- 23 Skills now offer two data sources when no data was given: a connected Athenous workspace or a pasted export.
+- The plugin includes the Athenous connection, which stays off until the user signs in.
 - Added one optional "Next step in Athenous" suggestion after each complete result.
 - Licensed the 50 `SKILL.md` files under [CC BY 4.0](LICENSE).
 
