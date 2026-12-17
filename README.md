@@ -126,4 +126,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidance and [SECURITY.m
 
 ## License
 
-No license has been selected for this repository yet. Until an approved license is added, do not assume the content is licensed for redistribution or commercial reuse.
+© 2026 Athenous. The 50 `SKILL.md` files are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the instructions, including commercially, if you credit Athenous. See [LICENSE](LICENSE) for scope and terms. This license does not grant access to Athenous services.
+
+Example attribution for a modified Skill (replace the example change with your own):
+
+> Adapted from [Meta Ads Optimizer](https://github.com/Athenous/athenous-skills/tree/main/skills/meta-ads-optimizer), © 2026 Athenous, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: translated the prompts into French.
