@@ -76,17 +76,13 @@ Use campaign-brief-builder as a senior specialist for [business/client]. Goal: [
 
 ### Output contract
 
-Lead with the answer and decision required. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Campaign brief:** decision-ready content, evidence and next action.
-- **naming convention:** decision-ready content, evidence and next action.
-- **audience/placement matrix:** decision-ready content, evidence and next action.
-- **asset checklist:** decision-ready content, evidence and next action.
-- **UTM/event spec:** decision-ready content, evidence and next action.
-- **flight plan:** decision-ready content, evidence and next action.
-- **QA checklist.:** decision-ready content, evidence and next action.
+- Campaign brief: objective, audience, offer and proposition.
+- Channel and asset requirements with owners.
+- Measurement plan, milestones and approval gates.
 
-Also state scope, period, sources, data coverage, assumptions, limitations and the three highest-priority next actions. Use tables for comparisons. Use **Not provided** for unavailable values.
+For each artifact, include the evidence or assumptions, actionable next steps and relevant owners or review criteria. Use a table when it improves usability. Mark missing inputs as not provided; do not invent results. Adapt the depth to the user's scope.
 
 ### Example invocation
 
