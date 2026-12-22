@@ -83,16 +83,13 @@ Apply roas-roi-analysis to [website/brand/client]. Objective: [business outcome]
 
 ### Output contract
 
-Lead with the most important conclusion. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Formula sheet:** concrete finding or asset, evidence and next action.
-- **ROAS/ROI comparison:** concrete finding or asset, evidence and next action.
-- **break-even threshold:** concrete finding or asset, evidence and next action.
-- **scenarios:** concrete finding or asset, evidence and next action.
-- **data gaps:** concrete finding or asset, evidence and next action.
-- **scale/hold/reduce recommendation.:** concrete finding or asset, evidence and next action.
+- Revenue, spend and margin input table.
+- ROAS and ROI calculations with formulas.
+- Sensitivity analysis and attribution limitations.
 
-Also state scope, source links/data coverage, assumptions, limitations, and a prioritized next-step list. Do not invent search volume, rankings, sentiment, reach, revenue or performance. Mark unknowns **Not provided**.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
