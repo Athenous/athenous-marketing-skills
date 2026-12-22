@@ -41,7 +41,7 @@ Start with the [Social Media Strategy workflow](skills/social-media-strategy/SKI
 
 Skills remain free to use without a connection. Connected capabilities depend on your plan, permissions, available tools and linked accounts. Drafts are not published automatically. Advertising skills can also work with manual exports; do not assume ad data or campaign changes are available through MCP.
 
-See the [workflow walkthrough and demo recording guide](docs/mcp-workflows.md).
+See the [workflow walkthrough and demo recording guide](docs/mcp-workflows.md) and [multi-Skill agency workflows](docs/agency-workflows.md).
 
 ## ChatGPT plugin
 
