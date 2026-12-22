@@ -61,8 +61,8 @@ ChatGPT/plugin availability depends on your ChatGPT plan and workspace settings.
 From a Claude Code session:
 
 ```bash
-/plugin marketplace add Athenous/athenous-skills
-/plugin install athenous-marketing-skills@athenous-skills
+/plugin marketplace add Athenous/athenous-marketing-skills
+/plugin install athenous-marketing-skills@athenous-marketing-skills
 ```
 
 The plugin includes the Athenous connection. It stays off until you sign in to Athenous: type `/mcp` in Claude Code. The Skills work without it.
@@ -70,9 +70,9 @@ The plugin includes the Athenous connection. It stays off until you sign in to A
 If you prefer direct installation, clone the repository and copy the selected Skill folders into your project's `.claude/skills/` directory:
 
 ```bash
-git clone https://github.com/Athenous/athenous-skills.git
+git clone https://github.com/Athenous/athenous-marketing-skills.git
 mkdir -p .claude/skills
-cp -R athenous-skills/skills/* .claude/skills/
+cp -R athenous-marketing-skills/skills/* .claude/skills/
 ```
 
 ### Cursor
@@ -81,7 +81,7 @@ Copy selected Skill folders into your project's `.cursor/skills/` directory (or 
 
 ```bash
 mkdir -p .cursor/skills
-cp -R athenous-skills/skills/* .cursor/skills/
+cp -R athenous-marketing-skills/skills/* .cursor/skills/
 ```
 
 ### Codex and other Agent Skills-compatible clients
@@ -90,7 +90,7 @@ Copy selected Skill folders into the `.agents/skills/` directory supported by yo
 
 ```bash
 mkdir -p .agents/skills
-cp -R athenous-skills/skills/* .agents/skills/
+cp -R athenous-marketing-skills/skills/* .agents/skills/
 ```
 
 Client support and discovery paths can change. Check your AI client's current Skills documentation if it does not automatically discover the files. The Skill content is plain Markdown and can also be opened and used manually.
@@ -178,4 +178,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidance and [SECURITY.m
 
 Example attribution for a modified Skill (replace the example change with your own):
 
-> Adapted from [Meta Ads Optimizer](https://github.com/Athenous/athenous-skills/tree/main/skills/meta-ads-optimizer), © 2026 Athenous, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: translated the prompts into French.
+> Adapted from [Meta Ads Optimizer](https://github.com/Athenous/athenous-marketing-skills/tree/main/skills/meta-ads-optimizer), © 2026 Athenous, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: translated the prompts into French.
