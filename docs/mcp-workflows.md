@@ -2,10 +2,10 @@
 
 Use the free skills with manually supplied data, or connect Athenous for supported workspace workflows. Connection requires an account, linked sources, appropriate plan and permissions. Discover the tools actually available in your session; never assume access or fabricate results.
 
-## First demo: Social Media Manager
+## First demo: Social Media Strategy
 
 1. Connect an authorized Athenous workspace using the [Claude setup guide](https://athenous.io/integrations/mcp/claude/?utm_source=github&utm_medium=docs&utm_campaign=claude_skills_launch&utm_content=social_workflow).
-2. Ask the assistant to use the Social Media Manager skill:
+2. Ask the assistant to use the Social Media Strategy skill:
 
    > Review available social performance and scheduled posts for next week in my Athenous workspace. Identify gaps and propose three posts. Show the drafts first. Do not save anything until I approve. Explain any missing data or tools.
 
