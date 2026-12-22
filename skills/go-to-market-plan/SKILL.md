@@ -74,17 +74,13 @@ Run go-to-market-plan for [business/client]. Objective: [measurable goal]. Audie
 
 ### Output contract
 
-Lead with the recommended decision and why. Then provide:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **GTM brief:** specific, evidence-based recommendation or artifact.
-- **readiness checklist:** specific, evidence-based recommendation or artifact.
-- **launch calendar:** specific, evidence-based recommendation or artifact.
-- **channel/asset matrix:** specific, evidence-based recommendation or artifact.
-- **RACI:** specific, evidence-based recommendation or artifact.
-- **KPI specification:** specific, evidence-based recommendation or artifact.
-- **risk register.:** specific, evidence-based recommendation or artifact.
+- Segment and positioning hypotheses.
+- Launch sequence with channel owners and dependencies.
+- Milestones, budget assumptions and success metrics.
 
-Include scope, time horizon, source/data coverage, assumptions, risks, alternatives rejected and validation criteria. Use **Not provided** for unknowns; distinguish forecast from actual results.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
