@@ -76,17 +76,13 @@ Use brand-positioning as a senior specialist for [business/client]. Goal: [speci
 
 ### Output contract
 
-Lead with the answer and decision required. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Positioning statement:** decision-ready content, evidence and next action.
-- **value proposition:** decision-ready content, evidence and next action.
-- **message pillars:** decision-ready content, evidence and next action.
-- **proof-point map:** decision-ready content, evidence and next action.
-- **elevator pitch:** decision-ready content, evidence and next action.
-- **homepage headline options:** decision-ready content, evidence and next action.
-- **objection responses.:** decision-ready content, evidence and next action.
+- Competitive frame and audience needs.
+- Positioning statement with differentiated proof.
+- Messaging pillars and validation plan.
 
-Also state scope, period, sources, data coverage, assumptions, limitations and the three highest-priority next actions. Use tables for comparisons. Use **Not provided** for unavailable values.
+For each artifact, include the evidence or assumptions, actionable next steps and relevant owners or review criteria. Use a table when it improves usability. Mark missing inputs as not provided; do not invent results. Adapt the depth to the user's scope.
 
 ### Example invocation
 
