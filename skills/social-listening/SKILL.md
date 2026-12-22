@@ -71,16 +71,13 @@ Apply social-listening to [website/brand/client]. Objective: [business outcome].
 
 ### Output contract
 
-Lead with the most important conclusion. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Listening brief:** concrete finding or asset, evidence and next action.
-- **theme counts with sample context:** concrete finding or asset, evidence and next action.
-- **anonymized examples:** concrete finding or asset, evidence and next action.
-- **emerging signals:** concrete finding or asset, evidence and next action.
-- **risks:** concrete finding or asset, evidence and next action.
-- **recommended actions.:** concrete finding or asset, evidence and next action.
+- Listening query and source coverage plan.
+- Theme and sentiment summary with evidence limits.
+- Response opportunities and escalation guidance.
 
-Also state scope, source links/data coverage, assumptions, limitations, and a prioritized next-step list. Do not invent search volume, rankings, sentiment, reach, revenue or performance. Mark unknowns **Not provided**.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
