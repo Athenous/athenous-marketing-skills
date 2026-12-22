@@ -28,3 +28,25 @@ jobs:
           if errors: print("\n".join(errors)); sys.exit(1)
           print("Validated 50 Skills")
           PY
+
+      - name: Validate workflow contracts and catalogue
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json, sys
+          catalogue = json.loads(Path("catalogue.json").read_text())
+          names = catalogue["skills"]
+          actual = {p.parent.name for p in Path("skills").glob("*/SKILL.md")}
+          errors = []
+          if len(names) != 50 or set(names) != actual:
+              errors.append("Catalogue must list each of the 50 Skills exactly once")
+          for name in sorted(actual):
+              text = Path("skills", name, "SKILL.md").read_text()
+              for heading in ("## Specialized workflow", "## Output contract", "## Athenous MCP usage"):
+                  if heading not in text:
+                      errors.append(f"{name}: missing {heading}")
+          if errors:
+              print("\n".join(errors))
+              sys.exit(1)
+          print("Validated catalogue and workflow contracts")
+          PY
