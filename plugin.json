@@ -32,12 +32,6 @@
           "Use the relevant Athenous advertising skill to analyze my supplied campaign data or authorized workspace data. Do not change campaigns, budgets or live delivery."
         ],
         "capabilities": []
-      },
-      "auth": {
-        "type": "oauth",
-        "client": {
-          "mode": "dcr"
-        }
       }
     }
   }
