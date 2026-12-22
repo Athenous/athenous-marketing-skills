@@ -74,17 +74,13 @@ Use marketing-workflow-automation for [team/client/business]. Desired result: [o
 
 ### Output contract
 
-Lead with the recommended approach. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Automation specification:** implementation-ready detail, owner and acceptance criteria.
-- **sequence/decision flow:** implementation-ready detail, owner and acceptance criteria.
-- **field mapping:** implementation-ready detail, owner and acceptance criteria.
-- **permissions:** implementation-ready detail, owner and acceptance criteria.
-- **retry/failure policy:** implementation-ready detail, owner and acceptance criteria.
-- **monitoring:** implementation-ready detail, owner and acceptance criteria.
-- **test cases.:** implementation-ready detail, owner and acceptance criteria.
+- Current and proposed workflow maps.
+- Trigger, action and exception specification.
+- Human approval points and measurement plan.
 
-Also include assumptions, risks, dependencies, open questions, rollout sequence and measurable acceptance criteria. Use **Not provided** for missing facts; never claim configuration or execution without tool confirmation.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
