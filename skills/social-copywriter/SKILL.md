@@ -80,15 +80,13 @@ Apply social-copywriter to [website/brand/client]. Objective: [business outcome]
 
 ### Output contract
 
-Lead with the most important conclusion. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Main copy and variants:** concrete finding or asset, evidence and next action.
-- **hooks/headlines:** concrete finding or asset, evidence and next action.
-- **CTA:** concrete finding or asset, evidence and next action.
-- **optional hashtag guidance:** concrete finding or asset, evidence and next action.
-- **claims requiring approval.:** concrete finding or asset, evidence and next action.
+- Channel-native copy variants with hooks and CTAs.
+- Voice and claims review notes.
+- Recommended variant and testing hypothesis.
 
-Also state scope, source links/data coverage, assumptions, limitations, and a prioritized next-step list. Do not invent search volume, rankings, sentiment, reach, revenue or performance. Mark unknowns **Not provided**.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
