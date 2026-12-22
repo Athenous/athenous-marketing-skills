@@ -73,16 +73,13 @@ Run funnel-strategy for [business/client]. Objective: [measurable goal]. Audienc
 
 ### Output contract
 
-Lead with the recommended decision and why. Then provide:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Funnel map:** specific, evidence-based recommendation or artifact.
-- **baseline/target metrics:** specific, evidence-based recommendation or artifact.
-- **leakage diagnosis:** specific, evidence-based recommendation or artifact.
-- **stage interventions:** specific, evidence-based recommendation or artifact.
-- **experiment backlog:** specific, evidence-based recommendation or artifact.
-- **instrumentation requirements.:** specific, evidence-based recommendation or artifact.
+- Funnel map with stages and entry/exit criteria.
+- Offer and messaging by stage.
+- Measurement and experiment roadmap.
 
-Include scope, time horizon, source/data coverage, assumptions, risks, alternatives rejected and validation criteria. Use **Not provided** for unknowns; distinguish forecast from actual results.
+Include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
