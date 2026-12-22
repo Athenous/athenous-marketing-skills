@@ -81,16 +81,13 @@ Use linkedin-content-creator for [brand/client]. Objective: [business goal]. Aud
 
 ### Output contract
 
-Lead with the strongest recommendation. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Publish-ready post:** final-ready output with rationale and practical next step.
-- **hook options:** final-ready output with rationale and practical next step.
-- **CTA:** final-ready output with rationale and practical next step.
-- **optional first comment:** final-ready output with rationale and practical next step.
-- **visual direction:** final-ready output with rationale and practical next step.
-- **claims to verify.:** final-ready output with rationale and practical next step.
+- Post drafts with hooks, body and CTA.
+- Audience and content-angle rationale.
+- Publishing checklist and engagement follow-up.
 
-Also include audience, objective, format/specifications, CTA, assumptions, sources and approval flags. Make the output usable without additional rewriting wherever possible. Mark unknowns **Not provided**.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

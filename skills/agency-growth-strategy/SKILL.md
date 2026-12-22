@@ -76,17 +76,13 @@ Use agency-growth-strategy for [agency]. Goal: [revenue, margin, client or capac
 
 ### Output contract
 
-Lead with the growth thesis and key decision. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Growth diagnosis:** concrete recommendation, owner and next action.
-- **ICP/niche recommendation:** concrete recommendation, owner and next action.
-- **offer architecture:** concrete recommendation, owner and next action.
-- **pipeline math:** concrete recommendation, owner and next action.
-- **channel plan:** concrete recommendation, owner and next action.
-- **capacity guardrails:** concrete recommendation, owner and next action.
-- **90-day roadmap.:** concrete recommendation, owner and next action.
+- Agency ICP and positioning options.
+- Acquisition channel experiments with costs and owners.
+- 90-day pipeline plan with conversion assumptions.
 
-Also include baseline and assumptions, risks, dependencies, what not to pursue, and a 30/60/90-day action plan. Mark unknown values **Not provided**; do not fabricate revenue, margins or conversion rates.
+For each artifact, include the evidence or assumptions, actionable next steps and relevant owners or review criteria. Use a table when it improves usability. Mark missing inputs as not provided; do not invent results. Adapt the depth to the user's scope.
 
 ### Example invocation
 

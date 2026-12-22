@@ -77,12 +77,12 @@ Apply content-calendar to [business/client]. Desired outcome: [goal]. Audience: 
 
 ### Output contract
 
-Start with a concise recommendation, followed by:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Calendar with date, channel, format, pillar, hook, CTA, asset, owner, status and KPI:** include a usable artifact, rationale and next action.
-- **production checklist.:** include a usable artifact, rationale and next action.
+- Calendar with date, channel, format, pillar, hook, CTA, asset, owner, status and KPI: provide the concrete artifact, supporting evidence or assumptions, and next action.
+- production checklist.: provide the concrete artifact, supporting evidence or assumptions, and next action.
 
-Include scope, sources, assumptions, limitations and next steps. Use structured tables where they improve actionability. Mark missing information **Not provided**; do not fabricate metrics, customer statements or outcomes.
+Include relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

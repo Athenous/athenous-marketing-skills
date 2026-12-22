@@ -71,15 +71,13 @@ Use landing-page-optimizer for [brand/client]. Objective: [business goal]. Audie
 
 ### Output contract
 
-Lead with the strongest recommendation. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Annotated critique:** final-ready output with rationale and practical next step.
-- **friction map:** final-ready output with rationale and practical next step.
-- **revised wireframe/copy:** final-ready output with rationale and practical next step.
-- **test backlog:** final-ready output with rationale and practical next step.
-- **tracking and QA plan.:** final-ready output with rationale and practical next step.
+- Page audit by section and visitor intent.
+- Prioritized copy and UX changes with rationale.
+- Test variants and conversion measurement plan.
 
-Also include audience, objective, format/specifications, CTA, assumptions, sources and approval flags. Make the output usable without additional rewriting wherever possible. Mark unknowns **Not provided**.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

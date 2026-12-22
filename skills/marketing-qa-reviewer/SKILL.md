@@ -73,15 +73,13 @@ Use marketing-qa-reviewer for [team/client/business]. Desired result: [outcome].
 
 ### Output contract
 
-Lead with the recommended approach. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Pass/fail checklist:** implementation-ready detail, owner and acceptance criteria.
-- **severity-ranked defects:** implementation-ready detail, owner and acceptance criteria.
-- **exact corrections:** implementation-ready detail, owner and acceptance criteria.
-- **retest evidence:** implementation-ready detail, owner and acceptance criteria.
-- **release recommendation.:** implementation-ready detail, owner and acceptance criteria.
+- Review checklist with pass, fail or unknown status.
+- Issue log with severity and evidence.
+- Corrected assets and release decision criteria.
 
-Also include assumptions, risks, dependencies, open questions, rollout sequence and measurable acceptance criteria. Use **Not provided** for missing facts; never claim configuration or execution without tool confirmation.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

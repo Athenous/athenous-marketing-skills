@@ -80,15 +80,13 @@ Apply marketing-attribution to [business/client/account]. Decision needed: [ques
 
 ### Output contract
 
-Start with the decision-ready conclusion and confidence level. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Attribution audit:** evidence, interpretation and recommended action.
-- **model comparison:** evidence, interpretation and recommended action.
-- **channel contribution view:** evidence, interpretation and recommended action.
-- **data-quality risks:** evidence, interpretation and recommended action.
-- **incrementality test design.:** evidence, interpretation and recommended action.
+- Attribution model comparison and assumptions.
+- Channel contribution table with data limitations.
+- Measurement improvements and validation tests.
 
-Also state source coverage, period, definitions, assumptions, limitations and next validation steps. Never fabricate data, statistical significance or causal certainty. Use **Not provided** for unavailable fields.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

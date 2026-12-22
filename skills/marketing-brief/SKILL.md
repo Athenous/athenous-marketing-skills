@@ -70,11 +70,13 @@ Apply marketing-brief to [business/client/account]. Decision needed: [question].
 
 ### Output contract
 
-Start with the decision-ready conclusion and confidence level. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Brief with objective, audience, insight, proposition, proof, message, CTA, deliverables, constraints, timeline and approver.:** evidence, interpretation and recommended action.
+- Brief with problem, audience, proposition and objective.
+- Deliverables and acceptance criteria.
+- Timeline, budget assumptions and approval owners.
 
-Also state source coverage, period, definitions, assumptions, limitations and next validation steps. Never fabricate data, statistical significance or causal certainty. Use **Not provided** for unavailable fields.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

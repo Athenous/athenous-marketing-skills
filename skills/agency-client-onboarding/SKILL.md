@@ -85,18 +85,13 @@ Use the available evidence first. Required context to check: signed scope; clien
 
 ### Output contract
 
-Start with a concise executive answer, then include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Onboarding checklist:** include the decision-ready detail, evidence and next action.
-- **client brief:** include the decision-ready detail, evidence and next action.
-- **access matrix:** include the decision-ready detail, evidence and next action.
-- **asset register:** include the decision-ready detail, evidence and next action.
-- **measurement baseline:** include the decision-ready detail, evidence and next action.
-- **RACI:** include the decision-ready detail, evidence and next action.
-- **kickoff agenda:** include the decision-ready detail, evidence and next action.
-- **readiness plan.:** include the decision-ready detail, evidence and next action.
+- Client intake checklist with owners and dependencies.
+- Kickoff agenda and access-request inventory.
+- 30-day milestones and acceptance criteria.
 
-Also include: scope and period; sources/data coverage; assumptions and limitations; priority-ranked next actions; owner and suggested timing where known. Use tables when comparing multiple items. Mark unavailable values as **Not provided** rather than estimating them silently.
+Include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Illustrative invocation
 

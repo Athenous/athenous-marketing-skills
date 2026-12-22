@@ -81,17 +81,13 @@ Use instagram-content-planner for [brand/client]. Objective: [business goal]. Au
 
 ### Output contract
 
-Lead with the strongest recommendation. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Weekly plan:** final-ready output with rationale and practical next step.
-- **Reel scripts:** final-ready output with rationale and practical next step.
-- **carousel outline:** final-ready output with rationale and practical next step.
-- **Story sequence:** final-ready output with rationale and practical next step.
-- **caption/CTA:** final-ready output with rationale and practical next step.
-- **shot list:** final-ready output with rationale and practical next step.
-- **profile actions.:** final-ready output with rationale and practical next step.
+- Instagram content pillars and format mix.
+- Reel, carousel and story concepts with hooks.
+- Production calendar and engagement metrics.
 
-Also include audience, objective, format/specifications, CTA, assumptions, sources and approval flags. Make the output usable without additional rewriting wherever possible. Mark unknowns **Not provided**.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

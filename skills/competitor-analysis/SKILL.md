@@ -72,16 +72,16 @@ Apply competitor-analysis to [business/client]. Desired outcome: [goal]. Audienc
 
 ### Output contract
 
-Start with a concise recommendation, followed by:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Competitor matrix:** include a usable artifact, rationale and next action.
-- **evidence-backed profiles:** include a usable artifact, rationale and next action.
-- **positioning map:** include a usable artifact, rationale and next action.
-- **strategic gaps:** include a usable artifact, rationale and next action.
-- **opportunities ranked by relevance and feasibility:** include a usable artifact, rationale and next action.
-- **monitoring signals.:** include a usable artifact, rationale and next action.
+- Competitor matrix: provide the concrete artifact, supporting evidence or assumptions, and next action.
+- evidence-backed profiles: provide the concrete artifact, supporting evidence or assumptions, and next action.
+- positioning map: provide the concrete artifact, supporting evidence or assumptions, and next action.
+- strategic gaps: provide the concrete artifact, supporting evidence or assumptions, and next action.
+- opportunities ranked by relevance and feasibility: provide the concrete artifact, supporting evidence or assumptions, and next action.
+- monitoring signals.: provide the concrete artifact, supporting evidence or assumptions, and next action.
 
-Include scope, sources, assumptions, limitations and next steps. Use structured tables where they improve actionability. Mark missing information **Not provided**; do not fabricate metrics, customer statements or outcomes.
+Include relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

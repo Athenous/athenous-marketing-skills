@@ -71,15 +71,13 @@ Apply conversion-rate-analysis to [business/client]. Desired outcome: [goal]. Au
 
 ### Output contract
 
-Start with a concise recommendation, followed by:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Funnel table:** include a usable artifact, rationale and next action.
-- **segment diagnosis:** include a usable artifact, rationale and next action.
-- **opportunity range:** include a usable artifact, rationale and next action.
-- **friction hypotheses:** include a usable artifact, rationale and next action.
-- **experiment backlog.:** include a usable artifact, rationale and next action.
+- Funnel table with stage counts and conversion rates.
+- Drop-off hypotheses with evidence and caveats.
+- Prioritized experiments with primary metrics.
 
-Include scope, sources, assumptions, limitations and next steps. Use structured tables where they improve actionability. Mark missing information **Not provided**; do not fabricate metrics, customer statements or outcomes.
+Include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

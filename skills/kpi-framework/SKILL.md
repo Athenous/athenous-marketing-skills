@@ -81,16 +81,13 @@ Use kpi-framework for [brand/client]. Objective: [business goal]. Audience: [tar
 
 ### Output contract
 
-Lead with the strongest recommendation. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **KPI tree:** final-ready output with rationale and practical next step.
-- **metric dictionary:** final-ready output with rationale and practical next step.
-- **ownership matrix:** final-ready output with rationale and practical next step.
-- **target methodology:** final-ready output with rationale and practical next step.
-- **dashboard spec:** final-ready output with rationale and practical next step.
-- **review cadence.:** final-ready output with rationale and practical next step.
+- KPI tree connecting outcomes to drivers.
+- Metric dictionary with formulas and sources.
+- Reporting cadence, owners and target assumptions.
 
-Also include audience, objective, format/specifications, CTA, assumptions, sources and approval flags. Make the output usable without additional rewriting wherever possible. Mark unknowns **Not provided**.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

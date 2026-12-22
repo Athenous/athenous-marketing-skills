@@ -84,17 +84,13 @@ Run paid-media-strategy for [agency/client/account]. Goal: [specific outcome]. S
 
 ### Output contract
 
-Begin with the key finding and recommended decision. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Media plan:** evidence-backed recommendation, implementation detail and owner.
-- **channel rationale:** evidence-backed recommendation, implementation detail and owner.
-- **audience/offer matrix:** evidence-backed recommendation, implementation detail and owner.
-- **budget ranges:** evidence-backed recommendation, implementation detail and owner.
-- **KPI targets:** evidence-backed recommendation, implementation detail and owner.
-- **testing roadmap:** evidence-backed recommendation, implementation detail and owner.
-- **tracking checklist.:** evidence-backed recommendation, implementation detail and owner.
+- Channel allocation and audience strategy.
+- Campaign structure and creative requirements.
+- Measurement plan and budget scenarios.
 
-Also include data coverage, metric definitions, assumptions, limitations, risks and validation plan. Mark unknowns **Not provided** and never invent account metrics or claim causality without evidence.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

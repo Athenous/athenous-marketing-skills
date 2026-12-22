@@ -90,16 +90,13 @@ Use the available evidence first. Required context to check: approved budget; sp
 
 ### Output contract
 
-Start with a concise executive answer, then include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Pacing table:** include the decision-ready detail, evidence and next action.
-- **variance/forecast:** include the decision-ready detail, evidence and next action.
-- **cause hypotheses:** include the decision-ready detail, evidence and next action.
-- **options and risks:** include the decision-ready detail, evidence and next action.
-- **exact proposed changes:** include the decision-ready detail, evidence and next action.
-- **alert thresholds.:** include the decision-ready detail, evidence and next action.
+- Planned versus actual spend by campaign and period.
+- End-of-period forecast with assumptions.
+- Intervention queue with spend limits and approval gates.
 
-Also include: scope and period; sources/data coverage; assumptions and limitations; priority-ranked next actions; owner and suggested timing where known. Use tables when comparing multiple items. Mark unavailable values as **Not provided** rather than estimating them silently.
+Include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Illustrative invocation
 

@@ -79,15 +79,13 @@ Run repurpose-content for [agency/client/account]. Goal: [specific outcome]. Sco
 
 ### Output contract
 
-Begin with the key finding and recommended decision. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Repurposing map:** evidence-backed recommendation, implementation detail and owner.
-- **channel-specific drafts/scripts:** evidence-backed recommendation, implementation detail and owner.
-- **asset requirements:** evidence-backed recommendation, implementation detail and owner.
-- **source attribution:** evidence-backed recommendation, implementation detail and owner.
-- **review checklist.:** evidence-backed recommendation, implementation detail and owner.
+- Source asset inventory and reuse rights.
+- Channel-native derivative drafts.
+- Distribution sequence and production checklist.
 
-Also include data coverage, metric definitions, assumptions, limitations, risks and validation plan. Mark unknowns **Not provided** and never invent account metrics or claim causality without evidence.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

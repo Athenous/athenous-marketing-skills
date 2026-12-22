@@ -81,17 +81,13 @@ Use tiktok-content-strategist for [brand/client]. Business goal: [goal]. Target 
 
 ### Output contract
 
-Start with the recommended direction and why. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Concept slate:** complete usable asset/plan, rationale and next step.
-- **timestamped scripts:** complete usable asset/plan, rationale and next step.
-- **shot list:** complete usable asset/plan, rationale and next step.
-- **captions:** complete usable asset/plan, rationale and next step.
-- **CTA:** complete usable asset/plan, rationale and next step.
-- **series plan:** complete usable asset/plan, rationale and next step.
-- **test matrix.:** complete usable asset/plan, rationale and next step.
+- Native video concepts with hooks and shot lists.
+- Scripts with timing, captions and CTA.
+- Production calendar and retention metrics.
 
-Also provide platform/format specifications, hook, structure, CTA, caption or script where relevant, asset checklist, assumptions, approval flags and KPIs. Mark unknowns **Not provided**.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

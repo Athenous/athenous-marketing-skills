@@ -79,16 +79,13 @@ Use the available evidence first. Required context to check: audience insight; o
 
 ### Output contract
 
-Start with a concise executive answer, then include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Creative matrix:** include the decision-ready detail, evidence and next action.
-- **prioritized concepts:** include the decision-ready detail, evidence and next action.
-- **scripts/storyboards:** include the decision-ready detail, evidence and next action.
-- **copy/visual direction:** include the decision-ready detail, evidence and next action.
-- **production checklist:** include the decision-ready detail, evidence and next action.
-- **test plan.:** include the decision-ready detail, evidence and next action.
+- Creative concept matrix: audience, angle, hook and format.
+- Production-ready briefs with copy and asset requirements.
+- Test plan with success metrics and fatigue signals.
 
-Also include: scope and period; sources/data coverage; assumptions and limitations; priority-ranked next actions; owner and suggested timing where known. Use tables when comparing multiple items. Mark unavailable values as **Not provided** rather than estimating them silently.
+Include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Illustrative invocation
 

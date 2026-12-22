@@ -76,17 +76,13 @@ Run ideal-customer-profile for [business/client]. Objective: [measurable goal]. 
 
 ### Output contract
 
-Lead with the recommended decision and why. Then provide:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Primary and secondary ICPs:** specific, evidence-based recommendation or artifact.
-- **persona/buying committee:** specific, evidence-based recommendation or artifact.
-- **trigger events:** specific, evidence-based recommendation or artifact.
-- **pains and desired outcomes:** specific, evidence-based recommendation or artifact.
-- **qualification scorecard:** specific, evidence-based recommendation or artifact.
-- **interview plan:** specific, evidence-based recommendation or artifact.
-- **anti-ICP.:** specific, evidence-based recommendation or artifact.
+- Segment comparison with fit criteria.
+- ICP profile with buying triggers and exclusions.
+- Qualification questions and validation plan.
 
-Include scope, time horizon, source/data coverage, assumptions, risks, alternatives rejected and validation criteria. Use **Not provided** for unknowns; distinguish forecast from actual results.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

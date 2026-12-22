@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0
+- Refined output contracts across the 50 Skills with task-specific deliverables.
+- Added a reusable output-contract reference for selected workflows.
+- Retained optional MCP, manual data inputs, and Claude and ChatGPT packaging.
+
 ## 0.4.0
 - 23 Skills now offer two data sources when no data was given: a connected Athenous workspace or a pasted export.
 - The plugin includes the Athenous connection, which stays off until the user signs in.

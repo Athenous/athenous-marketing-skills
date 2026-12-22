@@ -83,17 +83,13 @@ Apply marketing-anomaly-detection to [business/client/account]. Decision needed:
 
 ### Output contract
 
-Start with the decision-ready conclusion and confidence level. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Anomaly summary:** evidence, interpretation and recommended action.
-- **severity:** evidence, interpretation and recommended action.
-- **affected segments:** evidence, interpretation and recommended action.
-- **ranked hypotheses:** evidence, interpretation and recommended action.
-- **evidence:** evidence, interpretation and recommended action.
-- **verification checklist:** evidence, interpretation and recommended action.
-- **owner/next action.:** evidence, interpretation and recommended action.
+- Anomaly register with baseline and observed deviation.
+- Data-quality checks and alternative explanations.
+- Investigation priorities and escalation criteria.
 
-Also state source coverage, period, definitions, assumptions, limitations and next validation steps. Never fabricate data, statistical significance or causal certainty. Use **Not provided** for unavailable fields.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

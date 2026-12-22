@@ -79,15 +79,13 @@ Run google-ads-optimizer for [business/client]. Objective: [measurable goal]. Au
 
 ### Output contract
 
-Lead with the recommended decision and why. Then provide:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Campaign-type audit:** specific, evidence-based recommendation or artifact.
-- **search-term actions:** specific, evidence-based recommendation or artifact.
-- **keyword/negative recommendations:** specific, evidence-based recommendation or artifact.
-- **asset and landing fixes:** specific, evidence-based recommendation or artifact.
-- **measurement gaps.:** specific, evidence-based recommendation or artifact.
+- Campaign and search-term performance diagnosis.
+- Keyword, negative keyword and ad-copy recommendations.
+- Budget and bidding test plan requiring approval.
 
-Include scope, time horizon, source/data coverage, assumptions, risks, alternatives rejected and validation criteria. Use **Not provided** for unknowns; distinguish forecast from actual results.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 

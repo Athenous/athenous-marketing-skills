@@ -80,14 +80,13 @@ Apply marketing-budget-planner to [business/client/account]. Decision needed: [q
 
 ### Output contract
 
-Start with the decision-ready conclusion and confidence level. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Budget by channel/month/objective:** evidence, interpretation and recommended action.
-- **scenario assumptions:** evidence, interpretation and recommended action.
-- **pacing rules:** evidence, interpretation and recommended action.
-- **stop/scale criteria.:** evidence, interpretation and recommended action.
+- Budget allocation table by channel and period.
+- Scenario comparison with assumptions.
+- Pacing rules and approval checkpoints.
 
-Also state source coverage, period, definitions, assumptions, limitations and next validation steps. Never fabricate data, statistical significance or causal certainty. Use **Not provided** for unavailable fields.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
