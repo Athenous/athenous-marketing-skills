@@ -70,16 +70,13 @@ Use campaign-approval-workflow as a senior specialist for [business/client]. Goa
 
 ### Output contract
 
-Lead with the answer and decision required. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **State diagram:** decision-ready content, evidence and next action.
-- **RACI:** decision-ready content, evidence and next action.
-- **approval matrix:** decision-ready content, evidence and next action.
-- **SLA/escalation:** decision-ready content, evidence and next action.
-- **change-control policy:** decision-ready content, evidence and next action.
-- **acceptance tests.:** decision-ready content, evidence and next action.
+- Approval matrix with roles and decision rights.
+- Stage gates and escalation rules.
+- Reusable approval checklist and audit trail fields.
 
-Also state scope, period, sources, data coverage, assumptions, limitations and the three highest-priority next actions. Use tables for comparisons. Use **Not provided** for unavailable values.
+For each artifact, include the evidence or assumptions, actionable next steps and relevant owners or review criteria. Use a table when it improves usability. Mark missing inputs as not provided; do not invent results. Adapt the depth to the user's scope.
 
 ### Example invocation
 
