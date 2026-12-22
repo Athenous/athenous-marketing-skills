@@ -91,7 +91,7 @@ Lead with the recommended decision and why. Deliver these task-specific artifact
 - Kickoff agenda and access-request inventory.
 - 30-day milestones and acceptance criteria.
 
-For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
+Include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Illustrative invocation
 
