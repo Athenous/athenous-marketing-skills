@@ -80,15 +80,13 @@ Use the available evidence first. Required context to check: hypothesis; primary
 
 ### Output contract
 
-Start with a concise executive answer, then include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Experiment protocol:** include the decision-ready detail, evidence and next action.
-- **sample/time estimate:** include the decision-ready detail, evidence and next action.
-- **results with justified intervals:** include the decision-ready detail, evidence and next action.
-- **validity checks:** include the decision-ready detail, evidence and next action.
-- **decision memo.:** include the decision-ready detail, evidence and next action.
+- Experiment readout: hypothesis, variants, primary metric and guardrails.
+- Effect size and uncertainty with sample-size limitations.
+- Decision: ship, iterate or continue; next test.
 
-Also include: scope and period; sources/data coverage; assumptions and limitations; priority-ranked next actions; owner and suggested timing where known. Use tables when comparing multiple items. Mark unavailable values as **Not provided** rather than estimating them silently.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Illustrative invocation
 
