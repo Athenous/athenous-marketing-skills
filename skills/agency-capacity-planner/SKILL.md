@@ -87,7 +87,7 @@ Lead with the recommended decision and why. Deliver these task-specific artifact
 - Demand forecast with utilization assumptions.
 - Staffing scenarios and bottleneck mitigation.
 
-For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
+Include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Illustrative invocation
 
