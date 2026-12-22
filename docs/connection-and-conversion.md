@@ -7,10 +7,13 @@ Skills must deliver value without an account. Offer an optional connection only 
 2. First value: completed workflow with user-supplied data.
 3. Connection intent: click to the relevant setup guide.
 4. Registration: completed account creation, where measurable with consent.
-5. Activation: successful authorized connection and first successful supported tool call.
-6. Retention: repeat successful workflow in a later period.
+5. Authorized connection: successful completion of the authorization flow, tracked as a separate event.
+6. Activation: the first successful supported tool call. Where a workflow does not require a connection, a successful supported tool call using user-supplied data can also count as activation.
+7. Retention: repeat successful workflow in a later period.
 
-Use existing skill-specific UTM links; do not add personal data to URLs. Record only events actually instrumented. Keep registration, connection and first successful action separate. Do not infer activation from a click or OAuth start. Report unknown attribution as unknown.
+A successful draft creation is a separate workflow-specific event, not the activation definition. Track it only where draft creation is supported and actually occurs.
+
+Use existing skill-specific UTM links; do not add personal data to URLs. Record only events actually instrumented. Keep registration, authorized connection, first successful supported tool call, and draft creation as distinct events. Do not infer activation from a click, OAuth start, or connection alone. Report unknown attribution as unknown.
 
 ## Suggested experiment
 Compare a relevant post-result connection suggestion against no suggestion, where an approved experiment framework exists. Measure successful first supported tool calls per eligible workflow, with opt-out and task completion as guardrails. Define sample and decision rule before launch. Do not claim a conversion uplift without measured evidence.
