@@ -82,17 +82,13 @@ Use social-media-strategy for [brand/client]. Business goal: [goal]. Target audi
 
 ### Output contract
 
-Start with the recommended direction and why. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Platform role matrix:** complete usable asset/plan, rationale and next step.
-- **pillars/formats:** complete usable asset/plan, rationale and next step.
-- **cadence:** complete usable asset/plan, rationale and next step.
-- **workflow:** complete usable asset/plan, rationale and next step.
-- **community rules:** complete usable asset/plan, rationale and next step.
-- **KPI tree:** complete usable asset/plan, rationale and next step.
-- **90-day roadmap.:** complete usable asset/plan, rationale and next step.
+- Platform role matrix and audience promise.
+- Content pillars, cadence and production workflow.
+- Community rules, KPI tree and 90-day roadmap.
 
-Also provide platform/format specifications, hook, structure, CTA, caption or script where relevant, asset checklist, assumptions, approval flags and KPIs. Mark unknowns **Not provided**.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
