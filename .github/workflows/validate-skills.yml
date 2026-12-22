@@ -54,3 +54,6 @@ jobs:
               sys.exit(1)
           print("Validated catalogue and workflow contracts")
           PY
+
+      - name: Validate release metadata and benchmark coverage
+        run: python tests/validate_release.py
