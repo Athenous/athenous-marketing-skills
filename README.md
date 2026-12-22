@@ -22,6 +22,27 @@ Each Skill is a standalone `SKILL.md` with:
 
 **Skills are instructions, not executable integrations.** They work with user-provided information without Athenous MCP. When Athenous MCP is connected, the agent must discover the tools and schemas actually exposed in that session. Installing Skills does not connect accounts, grant permissions or make unsupported platform operations possible.
 
+## From recommendations to drafts with Athenous MCP
+
+**The Skill gives Claude marketing expertise. Athenous connects it to your workspace.**
+
+| Without Athenous | With Athenous MCP |
+|---|---|
+| Export data and upload it to your assistant | Read authorized, connected workspace data where supported |
+| Ask the assistant to analyze the export | Analyze available results in the assistant |
+| Copy approved content into your publishing tool | Save supported social posts as drafts after approval |
+| Repeat the export and handoff | Continue reviewing drafts in Athenous |
+
+Start with the [Social Media Manager workflow](skills/social-media-manager/SKILL.md) and try this prompt:
+
+> Use the Social Media Manager skill for my authorized Athenous workspace. Review available social performance and scheduled posts for next week. Identify gaps and propose three posts. Show me the drafts first; do not save anything until I approve. If a required tool or data source is unavailable, explain what is missing.
+
+[Connect Athenous to Claude](https://athenous.io/integrations/mcp/claude/?utm_source=github&utm_medium=readme&utm_campaign=claude_skills_launch&utm_content=social_workflow) · [Create an account](https://app.athenous.io/register?utm_source=github&utm_medium=readme&utm_campaign=claude_skills_launch&utm_content=social_workflow)
+
+Skills remain free to use without a connection. Connected capabilities depend on your plan, permissions, available tools and linked accounts. Drafts are not published automatically. Advertising skills can also work with manual exports; do not assume ad data or campaign changes are available through MCP.
+
+See the [workflow walkthrough and demo recording guide](docs/mcp-workflows.md).
+
 ## Quick start
 
 ### Claude Code — plugin installation
