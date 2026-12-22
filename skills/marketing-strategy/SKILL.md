@@ -75,16 +75,13 @@ Use marketing-strategy for [team/client/business]. Desired result: [outcome]. Cu
 
 ### Output contract
 
-Lead with the recommended approach. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **A one-page strategy:** implementation-ready detail, owner and acceptance criteria.
-- **segment and positioning choices:** implementation-ready detail, owner and acceptance criteria.
-- **channel portfolio with rationale:** implementation-ready detail, owner and acceptance criteria.
-- **initiative roadmap with owners and effort:** implementation-ready detail, owner and acceptance criteria.
-- **KPI tree and review cadence:** implementation-ready detail, owner and acceptance criteria.
-- **assumptions and decision log.:** implementation-ready detail, owner and acceptance criteria.
+- Situation and audience assessment.
+- Strategic choices and channel priorities.
+- 90-day execution plan with KPIs and owners.
 
-Also include assumptions, risks, dependencies, open questions, rollout sequence and measurable acceptance criteria. Use **Not provided** for missing facts; never claim configuration or execution without tool confirmation.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
