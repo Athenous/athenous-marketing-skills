@@ -81,16 +81,16 @@ Apply community-engagement to [business/client]. Desired outcome: [goal]. Audien
 
 ### Output contract
 
-Start with a concise recommendation, followed by:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Community playbook:** include a usable artifact, rationale and next action.
-- **engagement calendar:** include a usable artifact, rationale and next action.
-- **response library:** include a usable artifact, rationale and next action.
-- **escalation matrix:** include a usable artifact, rationale and next action.
-- **staffing/SLA:** include a usable artifact, rationale and next action.
-- **health metrics.:** include a usable artifact, rationale and next action.
+- Community playbook: provide the concrete artifact, supporting evidence or assumptions, and next action.
+- engagement calendar: provide the concrete artifact, supporting evidence or assumptions, and next action.
+- response library: provide the concrete artifact, supporting evidence or assumptions, and next action.
+- escalation matrix: provide the concrete artifact, supporting evidence or assumptions, and next action.
+- staffing/SLA: provide the concrete artifact, supporting evidence or assumptions, and next action.
+- health metrics.: provide the concrete artifact, supporting evidence or assumptions, and next action.
 
-Include scope, sources, assumptions, limitations and next steps. Use structured tables where they improve actionability. Mark missing information **Not provided**; do not fabricate metrics, customer statements or outcomes.
+Include relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
