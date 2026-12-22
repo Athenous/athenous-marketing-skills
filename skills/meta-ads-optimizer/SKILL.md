@@ -81,16 +81,13 @@ Run meta-ads-optimizer for [agency/client/account]. Goal: [specific outcome]. Sc
 
 ### Output contract
 
-Begin with the key finding and recommended decision. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Account diagnosis:** evidence-backed recommendation, implementation detail and owner.
-- **asset performance table:** evidence-backed recommendation, implementation detail and owner.
-- **funnel decomposition:** evidence-backed recommendation, implementation detail and owner.
-- **creative refresh brief:** evidence-backed recommendation, implementation detail and owner.
-- **prioritized actions:** evidence-backed recommendation, implementation detail and owner.
-- **proposed changes.:** evidence-backed recommendation, implementation detail and owner.
+- Campaign and creative performance scorecard.
+- Audience and creative fatigue hypotheses.
+- Controlled test plan with spend guardrails.
 
-Also include data coverage, metric definitions, assumptions, limitations, risks and validation plan. Mark unknowns **Not provided** and never invent account metrics or claim causality without evidence.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
