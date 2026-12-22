@@ -74,17 +74,13 @@ Run growth-experiment-design for [business/client]. Objective: [measurable goal]
 
 ### Output contract
 
-Lead with the recommended decision and why. Then provide:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Experiment cards:** specific, evidence-based recommendation or artifact.
-- **hypotheses:** specific, evidence-based recommendation or artifact.
-- **variants:** specific, evidence-based recommendation or artifact.
-- **metrics/guardrails:** specific, evidence-based recommendation or artifact.
-- **sample caveats:** specific, evidence-based recommendation or artifact.
-- **implementation plan:** specific, evidence-based recommendation or artifact.
-- **decision rules.:** specific, evidence-based recommendation or artifact.
+- Hypothesis and experiment design card.
+- Primary metric, guardrails and sample assumptions.
+- Execution timeline and decision rules.
 
-Include scope, time horizon, source/data coverage, assumptions, risks, alternatives rejected and validation criteria. Use **Not provided** for unknowns; distinguish forecast from actual results.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
