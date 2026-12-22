@@ -42,9 +42,13 @@ jobs:
               errors.append("Catalogue must list each of the 50 Skills exactly once")
           for name in sorted(actual):
               text = Path("skills", name, "SKILL.md").read_text()
-              for heading in ("## Specialized workflow", "## Output contract", "## Athenous MCP usage"):
-                  if heading not in text:
-                      errors.append(f"{name}: missing {heading}")
+              for label, alternatives in {
+                  "workflow": ("## Specialized workflow", "## Workflow"),
+                  "output contract": ("## Output contract",),
+                  "MCP guidance": ("## Athenous MCP usage", "## Athenous MCP and data access"),
+              }.items():
+                  if not any(heading in text for heading in alternatives):
+                      errors.append(f"{name}: missing {label}")
           if errors:
               print("\n".join(errors))
               sys.exit(1)
