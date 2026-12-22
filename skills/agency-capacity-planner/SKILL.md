@@ -81,16 +81,13 @@ Use the available evidence first. Required context to check: team roles; availab
 
 ### Output contract
 
-Start with a concise executive answer, then include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Capacity forecast:** include the decision-ready detail, evidence and next action.
-- **utilization by role:** include the decision-ready detail, evidence and next action.
-- **overload map:** include the decision-ready detail, evidence and next action.
-- **staffing/scoping scenarios:** include the decision-ready detail, evidence and next action.
-- **hiring triggers:** include the decision-ready detail, evidence and next action.
-- **weekly review.:** include the decision-ready detail, evidence and next action.
+- Capacity table by role, available hours and commitments.
+- Demand forecast with utilization assumptions.
+- Staffing scenarios and bottleneck mitigation.
 
-Also include: scope and period; sources/data coverage; assumptions and limitations; priority-ranked next actions; owner and suggested timing where known. Use tables when comparing multiple items. Mark unavailable values as **Not provided** rather than estimating them silently.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Illustrative invocation
 
