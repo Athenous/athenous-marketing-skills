@@ -8,7 +8,7 @@ A collection of **50 ready-to-use AI marketing workflows** for agencies, markete
 |---|---|---|
 | Your data | You download it and paste it in each time | Your assistant reads your synced results |
 | Finished posts | You copy them over | Saved as drafts after you approve them |
-| Plan | Free | Posts: Starter or higher. Ad accounts: Agency |
+| Access | Skills work without a connection | Connected actions depend on exposed tools, plan, permissions and linked accounts |
 
 **[Connect Athenous to Claude](https://athenous.io/integrations/mcp/claude/?utm_source=github&utm_medium=readme&utm_campaign=claude_skills_launch&utm_content=library)** or **[create an Athenous account](https://app.athenous.io/register?utm_source=github&utm_medium=readme&utm_campaign=claude_skills_launch&utm_content=library)** to explore connected workflows. Draft-saving availability depends on your plan and permissions.
 
@@ -35,7 +35,7 @@ Each Skill is a standalone `SKILL.md` with:
 
 Start with the [Social Media Strategy workflow](skills/social-media-strategy/SKILL.md) and try this prompt:
 
-> Use the Social Media Manager skill for my authorized Athenous workspace. Review available social performance and scheduled posts for next week. Identify gaps and propose three posts. Show me the drafts first; do not save anything until I approve. If a required tool or data source is unavailable, explain what is missing.
+> Use the Social Media Strategy skill for my authorized Athenous workspace. Review available social performance and scheduled posts for next week. Identify gaps and propose three posts. Show me the drafts first; do not save anything until I approve. If a required tool or data source is unavailable, explain what is missing.
 
 [Connect Athenous to Claude](https://athenous.io/integrations/mcp/claude/?utm_source=github&utm_medium=readme&utm_campaign=claude_skills_launch&utm_content=social_workflow) · [Create an account](https://app.athenous.io/register?utm_source=github&utm_medium=readme&utm_campaign=claude_skills_launch&utm_content=social_workflow)
 
