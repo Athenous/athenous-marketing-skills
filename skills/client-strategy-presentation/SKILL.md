@@ -73,16 +73,13 @@ Apply client-strategy-presentation to [business/client]. Desired outcome: [goal]
 
 ### Output contract
 
-Start with a concise recommendation, followed by:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Slide storyline:** include a usable artifact, rationale and next action.
-- **headline-led titles:** include a usable artifact, rationale and next action.
-- **evidence per slide:** include a usable artifact, rationale and next action.
-- **speaker notes:** include a usable artifact, rationale and next action.
-- **visual suggestions:** include a usable artifact, rationale and next action.
-- **decision slide.:** include a usable artifact, rationale and next action.
+- Slide-by-slide narrative with key messages.
+- Evidence and visual suggestions per slide.
+- Decision requests and speaker notes.
 
-Include scope, sources, assumptions, limitations and next steps. Use structured tables where they improve actionability. Mark missing information **Not provided**; do not fabricate metrics, customer statements or outcomes.
+For each artifact, include the evidence or assumptions, actionable next steps and relevant owners or review criteria. Use a table when it improves usability. Mark missing inputs as not provided; do not invent results. Adapt the depth to the user's scope.
 
 ### Example invocation
 
