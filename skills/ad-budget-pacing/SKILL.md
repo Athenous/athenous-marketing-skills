@@ -92,11 +92,11 @@ Use the available evidence first. Required context to check: approved budget; sp
 
 Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- Planned vs actual spend and variance table.
+- Planned versus actual spend by campaign and period.
 - End-of-period forecast with assumptions.
 - Intervention queue with spend limits and approval gates.
 
-For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
+Include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Illustrative invocation
 
