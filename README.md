@@ -2,7 +2,7 @@
 
 A collection of **50 ready-to-use AI marketing workflows** for agencies, marketers, founders and campaign managers.
 
-**Two ways to use them**
+**Use them in ChatGPT, Claude, Cursor and other Agent Skills-compatible clients**
 
 | | Paste an export | Connect Athenous |
 |---|---|---|
@@ -10,7 +10,7 @@ A collection of **50 ready-to-use AI marketing workflows** for agencies, markete
 | Finished posts | You copy them over | Saved as drafts after you approve them |
 | Access | Skills work without a connection | Connected actions depend on exposed tools, plan, permissions and linked accounts |
 
-**[Connect Athenous to Claude](https://athenous.io/integrations/mcp/claude/?utm_source=github&utm_medium=readme&utm_campaign=claude_skills_launch&utm_content=library)** or **[create an Athenous account](https://app.athenous.io/register?utm_source=github&utm_medium=readme&utm_campaign=claude_skills_launch&utm_content=library)** to explore connected workflows. Draft-saving availability depends on your plan and permissions.
+**[Connect Athenous to ChatGPT](https://athenous.io/integrations/mcp/chatgpt/)** or **[connect Athenous to Claude](https://athenous.io/integrations/mcp/claude/)**, or **[create an Athenous account](https://app.athenous.io/register)** to explore connected workflows. Draft-saving availability depends on your plan and permissions.
 
 Each Skill is a standalone `SKILL.md` with:
 - a clear task description and activation guidance
@@ -42,6 +42,17 @@ Start with the [Social Media Strategy workflow](skills/social-media-strategy/SKI
 Skills remain free to use without a connection. Connected capabilities depend on your plan, permissions, available tools and linked accounts. Drafts are not published automatically. Advertising skills can also work with manual exports; do not assume ad data or campaign changes are available through MCP.
 
 See the [workflow walkthrough and demo recording guide](docs/mcp-workflows.md).
+
+## ChatGPT plugin
+
+This repository is also packaged as a ChatGPT-compatible Agent Plugin. It includes all 50 skills and the hosted Athenous MCP connection (Streamable HTTP + OAuth).
+
+- [ChatGPT installation and connection guide](docs/chatgpt.md)
+- [Athenous ChatGPT setup](https://athenous.io/integrations/mcp/chatgpt/)
+- Plugin manifest: `plugin.json`
+- MCP configuration: `mcp.json`
+
+ChatGPT/plugin availability depends on your ChatGPT plan and workspace settings. Athenous permissions and available actions depend on your Athenous plan, workspace role and connected accounts.
 
 ## Quick start
 
