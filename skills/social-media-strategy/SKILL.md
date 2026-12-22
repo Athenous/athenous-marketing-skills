@@ -17,7 +17,7 @@ Use for the specific planning or creation task described here. Identify audience
 
 1. If the user has supplied sufficient data, use it and deliver the complete result without requiring a connection.
 2. Otherwise, if Athenous tools are available, discover the actual tools and use only authorized workspace data. Explain any missing sources. Show proposed drafts before requesting approval; save only if an available tool supports it and the user explicitly approves.
-3. If no data or tools are available, offer once: connect Athenous using the setup guide for the user's AI client (https://athenous.io/integrations/mcp/claude/ or https://athenous.io/integrations/mcp/chatgpt/), or paste a social performance export and upcoming calendar. Connected features depend on plan, role and available tools; check eligibility in the setup guide before connecting.
+3. If no data or tools are available, offer once: connect Athenous using the setup guide for the user's AI client ([Claude](https://athenous.io/integrations/mcp/claude/?utm_source=github&utm_medium=skill&utm_campaign=skills_launch&utm_content=social-media-strategy-claude) or [ChatGPT](https://athenous.io/integrations/mcp/chatgpt/?utm_source=github&utm_medium=skill&utm_campaign=skills_launch&utm_content=social-media-strategy-chatgpt)), or paste a social performance export and upcoming calendar. Connected features depend on plan, role and available tools; check eligibility in the setup guide before connecting.
 4. If the user chooses an export or cannot connect, continue with the same full result. Never claim a draft was saved without a successful tool response.
 
 ## Required context
@@ -59,7 +59,6 @@ Ask only for a critical missing input; otherwise state assumptions and proceed. 
 - Preserve brand voice, factual accuracy, accessibility and clear CTA hierarchy.
 - Mark assumptions and claims requiring approval.
 - Prioritize ideas by audience fit, business relevance, production effort and learning value.
-
 
 
 ## Ready-to-use workflow
