@@ -70,6 +70,173 @@
     ]
   },
   {
+    "skill": "agency-growth-strategy",
+    "input": "Five-person agency targets local retailers; 10 active clients, capacity for two more, €500 monthly acquisition budget. Goal three new clients in 90 days.",
+    "expected_artifacts": [
+      "Agency ICP and positioning options",
+      "Acquisition experiments with costs and owners",
+      "90-day pipeline plan with conversion assumptions"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "brand-positioning",
+    "input": "A small agency offers reporting and social scheduling to local retailers. Competitor claims and customer interviews are unavailable.",
+    "expected_artifacts": [
+      "Competitive frame and audience needs",
+      "Provisional positioning statement with proof gaps",
+      "Messaging pillars and validation plan"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "campaign-approval-workflow",
+    "input": "Agency has a writer, account manager and client approver. Paid creative must be approved before launch; client is unavailable Friday.",
+    "expected_artifacts": [
+      "Approval matrix with roles and decision rights",
+      "Stage gates and escalation rules",
+      "Reusable checklist and audit trail fields"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "campaign-brief-builder",
+    "input": "Launch a fictional B2B webinar in four weeks with €1000 budget; registration goal 50, no approved creative.",
+    "expected_artifacts": [
+      "Campaign brief with audience, offer and objective",
+      "Channel and asset requirements with owners",
+      "Measurement plan, milestones and approval gates"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "campaign-performance",
+    "input": "March campaign: €1000 spend, 100 leads, 10 sales; target CPL €8. Attribution window unknown.",
+    "expected_artifacts": [
+      "Period scorecard with CPL and metric definitions",
+      "Variance analysis with attribution caveats",
+      "Prioritized actions and measurement plan"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "client-monthly-report",
+    "input": "Client A in May: target 100 leads, actual 80; social 50, search 30. No revenue data.",
+    "expected_artifacts": [
+      "Executive summary with outcomes versus targets",
+      "Channel scorecards and evidence-backed insights",
+      "Next-month action plan with owners and dates"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "client-strategy-presentation",
+    "input": "Prepare a six-slide strategy presentation for a retailer with €2000 budget and goal of 50 leads; no historical performance data.",
+    "expected_artifacts": [
+      "Slide-by-slide narrative with key messages",
+      "Evidence gaps and visual suggestions per slide",
+      "Decision requests and speaker notes"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "community-engagement",
+    "input": "A small brand receives 20 comments daily; one complaint about delivery is unresolved. One moderator available weekdays.",
+    "expected_artifacts": [
+      "Community playbook and engagement calendar",
+      "Response library and escalation matrix",
+      "Staffing SLA and health metrics"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "competitor-analysis",
+    "input": "Compare two fictional scheduling tools: A costs €20/month and supports 3 channels; B costs €35/month and supports 8. No customer interviews.",
+    "expected_artifacts": [
+      "Competitor matrix with sourced facts and unknowns",
+      "Positioning map and evidence gaps",
+      "Ranked opportunities and monitoring signals"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "content-calendar",
+    "input": "Plan one week for a bakery: LinkedIn and Instagram, three posts, no photography available yet.",
+    "expected_artifacts": [
+      "Calendar with dates, channels, hooks, CTAs, assets, owners and KPIs",
+      "Production checklist with asset dependencies"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "conversion-rate-analysis",
+    "input": "Landing page: 1000 visits, 100 signups, 20 paid customers in April; tracking change mid-month.",
+    "expected_artifacts": [
+      "Funnel table with stage counts and conversion rates",
+      "Drop-off hypotheses with tracking caveats",
+      "Prioritized experiments with primary metrics"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "funnel-strategy",
+    "input": "A consultancy gets 1000 visits, 40 leads and 8 calls monthly. Budget €500; goal 12 calls next month.",
+    "expected_artifacts": [
+      "Funnel stages with entry and exit criteria",
+      "Offer and messaging by stage",
+      "Measurement and experiment roadmap"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
     "skill": "go-to-market-plan",
     "input": "SaaS launches in France and UK with €1,500 and one marketer.",
     "expected_artifacts": [
