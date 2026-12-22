@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0
+- Added synthetic benchmark cases for all 50 Skills and release validation.
+- Added release gates, evaluation records and connection conversion measurement guidance.
+- Live client and MCP validation remains a release gate; benchmark cases are not measured results.
+
 ## 0.5.0
 - Refined output contracts across the 50 Skills with task-specific deliverables.
 - Added a reusable output-contract reference for selected workflows.
