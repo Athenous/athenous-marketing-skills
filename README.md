@@ -148,7 +148,7 @@ Learn more about [Athenous](https://athenous.io/).
 
 ## Catalogue
 
-Version **0.5.0** contains 50 Skills across five categories. See [the full catalogue](docs/catalogue.md) and [catalogue.json](catalogue.json).
+Version **1.0.0** contains 50 Skills across five categories. See [the full catalogue](docs/catalogue.md) and [catalogue.json](catalogue.json).
 
 | Category | Skills |
 |---|---:|
