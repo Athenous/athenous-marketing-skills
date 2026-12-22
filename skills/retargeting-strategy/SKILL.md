@@ -71,15 +71,13 @@ Run retargeting-strategy for [agency/client/account]. Goal: [specific outcome]. 
 
 ### Output contract
 
-Begin with the key finding and recommended decision. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Audience map:** evidence-backed recommendation, implementation detail and owner.
-- **window/exclusion matrix:** evidence-backed recommendation, implementation detail and owner.
-- **message sequence:** evidence-backed recommendation, implementation detail and owner.
-- **creative brief:** evidence-backed recommendation, implementation detail and owner.
-- **measurement/privacy checklist.:** evidence-backed recommendation, implementation detail and owner.
+- Audience segments and exclusion rules.
+- Sequence of messages and creative concepts.
+- Frequency, consent and measurement checks.
 
-Also include data coverage, metric definitions, assumptions, limitations, risks and validation plan. Mark unknowns **Not provided** and never invent account metrics or claim causality without evidence.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
