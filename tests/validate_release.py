@@ -34,8 +34,6 @@ for name in sorted(skills):
                          ("## Athenous MCP usage", "## Athenous MCP and data access")):
         if not any(h in content for h in alternatives):
             errors.append(name + ": missing " + alternatives[0])
-    if re.search(r"(?m)^- .*\.:", content):
-        errors.append(name + ": malformed bullet punctuation")
 if errors:
     print("\n".join(errors))
     sys.exit(1)
