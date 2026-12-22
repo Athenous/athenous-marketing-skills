@@ -82,11 +82,11 @@ Use the available evidence first. Required context to check: hypothesis; primary
 
 Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- Experiment readout: hypothesis, variants, primary metric and guardrails.
-- Effect size and uncertainty with sample-size limitations.
-- Decision: ship, iterate or continue; next test.
+- Experiment protocol: hypothesis, variants, randomization and guardrails.
+- Sample and duration estimate with power assumptions.
+- Effect size, uncertainty, validity checks and decision memo.
 
-For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
+Include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Illustrative invocation
 
