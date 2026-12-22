@@ -82,16 +82,13 @@ Use marketing-report-generator for [team/client/business]. Desired result: [outc
 
 ### Output contract
 
-Lead with the recommended approach. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Executive summary:** implementation-ready detail, owner and acceptance criteria.
-- **KPI dashboard:** implementation-ready detail, owner and acceptance criteria.
-- **channel insights:** implementation-ready detail, owner and acceptance criteria.
-- **decisions needed:** implementation-ready detail, owner and acceptance criteria.
-- **next-period actions:** implementation-ready detail, owner and acceptance criteria.
-- **metric appendix.:** implementation-ready detail, owner and acceptance criteria.
+- Report summary with period and data coverage.
+- KPI tables with formulas and comparisons.
+- Insights, limitations and prioritized actions.
 
-Also include assumptions, risks, dependencies, open questions, rollout sequence and measurable acceptance criteria. Use **Not provided** for missing facts; never claim configuration or execution without tool confirmation.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
