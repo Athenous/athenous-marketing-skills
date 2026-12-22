@@ -72,16 +72,13 @@ Run multi-client-workspace for [agency/client/account]. Goal: [specific outcome]
 
 ### Output contract
 
-Begin with the key finding and recommended decision. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Workspace blueprint:** evidence-backed recommendation, implementation detail and owner.
-- **role matrix:** evidence-backed recommendation, implementation detail and owner.
-- **naming standards:** evidence-backed recommendation, implementation detail and owner.
-- **template library:** evidence-backed recommendation, implementation detail and owner.
-- **lifecycle checklist:** evidence-backed recommendation, implementation detail and owner.
-- **isolation tests.:** evidence-backed recommendation, implementation detail and owner.
+- Client workspace and ownership matrix.
+- Access and separation checklist.
+- Cross-client reporting and handoff workflow.
 
-Also include data coverage, metric definitions, assumptions, limitations, risks and validation plan. Mark unknowns **Not provided** and never invent account metrics or claim causality without evidence.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
