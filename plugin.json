@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "athenous-marketing-skills",
+  "version": "0.4.0",
+  "description": "50 practical AI marketing workflows for strategy, social media, paid advertising, analytics, SEO and agency operations, with an optional connection to Athenous.",
+  "author": {
+    "name": "Athenous",
+    "url": "https://athenous.io"
+  },
+  "homepage": "https://athenous.io/skills/",
+  "repository": "https://github.com/Athenous/athenous-skills",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "marketing",
+    "social-media",
+    "advertising",
+    "analytics",
+    "seo",
+    "agency",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Athenous Marketing Skills",
+        "shortDescription": "50 AI marketing workflows",
+        "longDescription": "A collection of 50 specialist marketing workflows for agencies, marketers and founders. Use them with your own data or connect Athenous over MCP to inspect authorized workspace data and prepare approved work. Live capabilities depend on the connected account, permissions and tools available in the session.",
+        "developerName": "Athenous",
+        "defaultPrompt": [
+          "Use the most relevant Athenous marketing skill for my task. Ask only for essential missing context, distinguish evidence from assumptions, and return a complete actionable result.",
+          "Use the Social Media Strategy skill with my authorized Athenous workspace. Discover the tools actually available, review performance and next week's calendar, identify gaps, and propose three complete drafts. Show me everything before saving; do not save or publish without my explicit approval.",
+          "Use the relevant Athenous advertising skill to analyze my supplied campaign data or authorized workspace data. Do not change campaigns, budgets or live delivery."
+        ],
+        "capabilities": []
+      }
+    }
+  }
+}
