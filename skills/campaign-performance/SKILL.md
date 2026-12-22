@@ -82,16 +82,13 @@ Use campaign-performance as a senior specialist for [business/client]. Goal: [sp
 
 ### Output contract
 
-Lead with the answer and decision required. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Executive diagnosis:** decision-ready content, evidence and next action.
-- **KPI table:** decision-ready content, evidence and next action.
-- **driver decomposition:** decision-ready content, evidence and next action.
-- **segment findings:** decision-ready content, evidence and next action.
-- **caveats:** decision-ready content, evidence and next action.
-- **prioritized actions.:** decision-ready content, evidence and next action.
+- Campaign scorecard with period and metric definitions.
+- Variance analysis by channel and audience.
+- Prioritized optimization actions and measurement plan.
 
-Also state scope, period, sources, data coverage, assumptions, limitations and the three highest-priority next actions. Use tables for comparisons. Use **Not provided** for unavailable values.
+For each artifact, include the evidence or assumptions, actionable next steps and relevant owners or review criteria. Use a table when it improves usability. Mark missing inputs as not provided; do not invent results. Adapt the depth to the user's scope.
 
 ### Example invocation
 
