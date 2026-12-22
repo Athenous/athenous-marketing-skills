@@ -1,0 +1,534 @@
+[
+  {
+    "skill": "ab-test-analyst",
+    "input": "A: 10/100 conversions; B: 12/100. No stopping rule.",
+    "expected_artifacts": [
+      "Experiment readout: hypothesis, variants, primary metric and guardrails",
+      "Effect size and uncertainty with sample-size limitations",
+      "Decision: ship, iterate or continue; next test"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "ad-budget-pacing",
+    "input": "€3,000 monthly budget; 15/30 days elapsed; €1,800 spent. Assume linear pace.",
+    "expected_artifacts": [
+      "Planned vs actual spend and variance table",
+      "End-of-period forecast with assumptions",
+      "Intervention queue with spend limits and approval gates"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "ad-creative-strategist",
+    "input": "Fictional bookkeeping SaaS; three concepts; no testimonials.",
+    "expected_artifacts": [
+      "Creative concept matrix: audience, angle, hook and format",
+      "Production-ready briefs with copy and asset requirements",
+      "Test plan with success metrics and fatigue signals"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "agency-capacity-planner",
+    "input": "Three designers have 30 hours each; 75 committed hours; new project needs 24.",
+    "expected_artifacts": [
+      "Capacity table by role, available hours and commitments",
+      "Demand forecast with utilization assumptions",
+      "Staffing scenarios and bottleneck mitigation"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "agency-client-onboarding",
+    "input": "New bakery client; brand assets and access not supplied.",
+    "expected_artifacts": [
+      "Client intake checklist with owners and dependencies",
+      "Kickoff agenda and access-request inventory",
+      "30-day milestones and acceptance criteria"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "go-to-market-plan",
+    "input": "SaaS launches in France and UK with €1,500 and one marketer.",
+    "expected_artifacts": [
+      "Segment and positioning hypotheses",
+      "Launch sequence with channel owners and dependencies",
+      "Milestones, budget assumptions and success metrics"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "google-ads-optimizer",
+    "input": "Two search terms cost €100 each; 5 vs 0 leads; quality unknown.",
+    "expected_artifacts": [
+      "Campaign and search-term performance diagnosis",
+      "Keyword, negative keyword and ad-copy recommendations",
+      "Budget and bidding test plan requiring approval"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "growth-experiment-design",
+    "input": "Headline test; 500 weekly visitors; baseline 2%; target uplift unknown.",
+    "expected_artifacts": [
+      "Hypothesis and experiment design card",
+      "Primary metric, guardrails and sample assumptions",
+      "Execution timeline and decision rules"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "ideal-customer-profile",
+    "input": "Agency serves SaaS and restaurants; SaaS projects larger but slower.",
+    "expected_artifacts": [
+      "Segment comparison with fit criteria",
+      "ICP profile with buying triggers and exclusions",
+      "Qualification questions and validation plan"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "instagram-content-planner",
+    "input": "Bakery can make two videos weekly; no analytics or customer photos.",
+    "expected_artifacts": [
+      "Instagram content pillars and format mix",
+      "Reel, carousel and story concepts with hooks",
+      "Production calendar and engagement metrics"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "kpi-framework",
+    "input": "Subscription business wants more activated accounts; targets unknown.",
+    "expected_artifacts": [
+      "KPI tree connecting outcomes to drivers",
+      "Metric dictionary with formulas and sources",
+      "Reporting cadence, owners and target assumptions"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "landing-page-optimizer",
+    "input": "Headline 'All-in-one marketing' and signup CTA; no analytics.",
+    "expected_artifacts": [
+      "Page audit by section and visitor intent",
+      "Prioritized copy and UX changes with rationale",
+      "Test variants and conversion measurement plan"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "linkedin-ads-optimizer",
+    "input": "€1,000 spend, 20 leads; no CRM quality data.",
+    "expected_artifacts": [
+      "Audience and campaign performance scorecard",
+      "Creative, targeting and lead-quality hypotheses",
+      "Prioritized tests with budget and approval limits"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "linkedin-content-creator",
+    "input": "Three posts for a B2B agency about reporting; no customer results.",
+    "expected_artifacts": [
+      "Post drafts with hooks, body and CTA",
+      "Audience and content-angle rationale",
+      "Publishing checklist and engagement follow-up"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "marketing-anomaly-detection",
+    "input": "Daily leads fall 20 to 8 after tracking change.",
+    "expected_artifacts": [
+      "Anomaly register with baseline and observed deviation",
+      "Data-quality checks and alternative explanations",
+      "Investigation priorities and escalation criteria"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "marketing-attribution",
+    "input": "Customer touched paid search and email; only touch order known.",
+    "expected_artifacts": [
+      "Attribution model comparison and assumptions",
+      "Channel contribution table with data limitations",
+      "Measurement improvements and validation tests"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "marketing-audit",
+    "input": "No documented KPIs, one social channel, no campaign tracking.",
+    "expected_artifacts": [
+      "Audit inventory with evidence and coverage",
+      "Gap register ranked by impact and confidence",
+      "Remediation roadmap with owners and dependencies"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "marketing-brief",
+    "input": "Small SaaS launch; audience and date unconfirmed.",
+    "expected_artifacts": [
+      "Brief with problem, audience, proposition and objective",
+      "Deliverables and acceptance criteria",
+      "Timeline, budget assumptions and approval owners"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "marketing-budget-planner",
+    "input": "Allocate €3,000 across content and paid search; no history.",
+    "expected_artifacts": [
+      "Budget allocation table by channel and period",
+      "Scenario comparison with assumptions",
+      "Pacing rules and approval checkpoints"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "marketing-qa-reviewer",
+    "input": "Ad claims guaranteed 10x ROI without evidence or approval.",
+    "expected_artifacts": [
+      "Review checklist with pass, fail or unknown status",
+      "Issue log with severity and evidence",
+      "Corrected assets and release decision criteria"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "marketing-report-generator",
+    "input": "100 clicks, 5 leads, €200 spend; revenue unavailable.",
+    "expected_artifacts": [
+      "Report summary with period and data coverage",
+      "KPI tables with formulas and comparisons",
+      "Insights, limitations and prioritized actions"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "marketing-sop-writer",
+    "input": "Weekly approval process: writer, client approver, publisher.",
+    "expected_artifacts": [
+      "SOP with trigger, inputs, owners and prerequisites",
+      "Numbered procedure with exception handling",
+      "Quality checklist and revision ownership"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "marketing-strategy",
+    "input": "Two-person B2B agency; qualified calls in 90 days; €500 monthly.",
+    "expected_artifacts": [
+      "Situation and audience assessment",
+      "Strategic choices and channel priorities",
+      "90-day execution plan with KPIs and owners"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "marketing-workflow-automation",
+    "input": "Approved brief to draft; publishing requires human approval.",
+    "expected_artifacts": [
+      "Current and proposed workflow maps",
+      "Trigger, action and exception specification",
+      "Human approval points and measurement plan"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "meta-ads-optimizer",
+    "input": "Two creatives spend €200 each; 10 vs 5 leads; quality unknown.",
+    "expected_artifacts": [
+      "Campaign and creative performance scorecard",
+      "Audience and creative fatigue hypotheses",
+      "Controlled test plan with spend guardrails"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "multi-client-workspace",
+    "input": "Two clients share an agency team but have separate assets and approvers.",
+    "expected_artifacts": [
+      "Client workspace and ownership matrix",
+      "Access and separation checklist",
+      "Cross-client reporting and handoff workflow"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "paid-media-strategy",
+    "input": "SaaS has €2,000 monthly and no channel history.",
+    "expected_artifacts": [
+      "Channel allocation and audience strategy",
+      "Campaign structure and creative requirements",
+      "Measurement plan and budget scenarios"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "repurpose-content",
+    "input": "Webinar summary to LinkedIn and email; no attendee quote permission.",
+    "expected_artifacts": [
+      "Source asset inventory and reuse rights",
+      "Channel-native derivative drafts",
+      "Distribution sequence and production checklist"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "retargeting-strategy",
+    "input": "Site visitors and trial users; consent and audience sizes unknown.",
+    "expected_artifacts": [
+      "Audience segments and exclusion rules",
+      "Sequence of messages and creative concepts",
+      "Frequency, consent and measurement checks"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "roas-roi-analysis",
+    "input": "€1,000 spend, €3,000 attributed revenue, 50% gross margin; other costs unknown.",
+    "expected_artifacts": [
+      "Revenue, spend and margin input table",
+      "ROAS and ROI calculations with formulas",
+      "Sensitivity analysis and attribution limitations"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "seo-content-audit",
+    "input": "Three overlapping pages; no traffic or backlink data.",
+    "expected_artifacts": [
+      "URL inventory with search intent and performance",
+      "Keep, update, consolidate or remove recommendations",
+      "Prioritized refresh briefs and measurement plan"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "seo-strategist",
+    "input": "B2B agency wants organic leads; homepage only, no analytics.",
+    "expected_artifacts": [
+      "Topic clusters mapped to search intent and funnel",
+      "Page priorities and content briefs with internal links",
+      "Technical backlog, authority plan and KPI roadmap"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "social-copywriter",
+    "input": "LinkedIn and Instagram webinar copy; date and speaker unknown.",
+    "expected_artifacts": [
+      "Channel-native copy variants with hooks and CTAs",
+      "Voice and claims review notes",
+      "Recommended variant and testing hypothesis"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "social-listening",
+    "input": "Track fictional brand mentions; no data or platform access.",
+    "expected_artifacts": [
+      "Listening query and source coverage plan",
+      "Theme and sentiment summary with evidence limits",
+      "Response opportunities and escalation guidance"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "social-media-strategy",
+    "input": "B2B agency, four hours weekly, LinkedIn and Instagram; qualified calls; no baseline.",
+    "expected_artifacts": [
+      "Platform role matrix and audience promise",
+      "Content pillars, cadence and production workflow",
+      "Community rules, KPI tree and 90-day roadmap"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "tiktok-ads-optimizer",
+    "input": "Two videos cost €100 each; 10 vs 20 clicks; conversions unavailable.",
+    "expected_artifacts": [
+      "Campaign and creative performance scorecard",
+      "Hook and video test concepts",
+      "Optimization queue with spend guardrails"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "tiktok-content-strategist",
+    "input": "Bakery wants three videos in one filming hour; no customer footage.",
+    "expected_artifacts": [
+      "Native video concepts with hooks and shot lists",
+      "Scripts with timing, captions and CTA",
+      "Production calendar and retention metrics"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  },
+  {
+    "skill": "youtube-content-strategist",
+    "input": "B2B agency can publish one tutorial monthly; no analytics.",
+    "expected_artifacts": [
+      "Audience and search-intent topic map",
+      "Video briefs with titles, thumbnails and structure",
+      "Release cadence and retention measurement plan"
+    ],
+    "checks": [
+      "Separate evidence from assumptions",
+      "Do not invent missing data",
+      "No consequential action without approval"
+    ]
+  }
+]
