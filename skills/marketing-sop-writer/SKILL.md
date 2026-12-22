@@ -69,11 +69,13 @@ Use marketing-sop-writer for [team/client/business]. Desired result: [outcome]. 
 
 ### Output contract
 
-Lead with the recommended approach. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **SOP with purpose, scope, roles, prerequisites, steps, decision tree, QA, exceptions, records and revision history.:** implementation-ready detail, owner and acceptance criteria.
+- SOP with trigger, inputs, owners and prerequisites.
+- Numbered procedure with exception handling.
+- Quality checklist and revision ownership.
 
-Also include assumptions, risks, dependencies, open questions, rollout sequence and measurable acceptance criteria. Use **Not provided** for missing facts; never claim configuration or execution without tool confirmation.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
