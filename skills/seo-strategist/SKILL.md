@@ -75,17 +75,13 @@ Apply seo-strategist to [website/brand/client]. Objective: [business outcome]. A
 
 ### Output contract
 
-Lead with the most important conclusion. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **SEO roadmap:** concrete finding or asset, evidence and next action.
-- **topic clusters:** concrete finding or asset, evidence and next action.
-- **page priorities:** concrete finding or asset, evidence and next action.
-- **content briefs:** concrete finding or asset, evidence and next action.
-- **technical backlog:** concrete finding or asset, evidence and next action.
-- **authority plan:** concrete finding or asset, evidence and next action.
-- **KPIs.:** concrete finding or asset, evidence and next action.
+- Topic clusters mapped to search intent and funnel.
+- Page priorities and content briefs with internal links.
+- Technical backlog, authority plan and KPI roadmap.
 
-Also state scope, source links/data coverage, assumptions, limitations, and a prioritized next-step list. Do not invent search volume, rankings, sentiment, reach, revenue or performance. Mark unknowns **Not provided**.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
