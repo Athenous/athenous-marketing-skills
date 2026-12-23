@@ -81,6 +81,8 @@ mkdir -p .claude/skills
 cp -R athenous-marketing-skills/skills/* .claude/skills/
 ```
 
+That copy does not install `.mcp.json`. Register `https://mcp.athenous.io/mcp` in the client's MCP configuration before `/mcp` sign-in. See [docs/claude.md](docs/claude.md).
+
 ### Cursor
 
 Copy selected Skill folders into your project's `.cursor/skills/` directory (or use the Agent Skills location supported by your Cursor version):
@@ -90,6 +92,8 @@ mkdir -p .cursor/skills
 cp -R athenous-marketing-skills/skills/* .cursor/skills/
 ```
 
+Copying Skill folders does not register Athenous MCP. Add `https://mcp.athenous.io/mcp` in Cursor's MCP settings before signing in.
+
 ### Codex and other Agent Skills-compatible clients
 
 Copy selected Skill folders into the `.agents/skills/` directory supported by your project/client:
@@ -98,6 +102,8 @@ Copy selected Skill folders into the `.agents/skills/` directory supported by yo
 mkdir -p .agents/skills
 cp -R athenous-marketing-skills/skills/* .agents/skills/
 ```
+
+Copy-only installs do not register Athenous. Add the hosted server `https://mcp.athenous.io/mcp` in that client's MCP configuration before sign-in.
 
 Client support and discovery paths can change. Check your AI client's current Skills documentation if it does not automatically discover the files. The Skill content is plain Markdown and can also be opened and used manually.
 
