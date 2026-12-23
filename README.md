@@ -2,7 +2,7 @@
 
 A collection of **50 ready-to-use AI marketing workflows** for agencies, marketers, founders and campaign managers.
 
-**Use them in ChatGPT, Claude, Cursor and other Agent Skills-compatible clients**
+**Designed for use with ChatGPT, Claude, Cursor and other Agent Skills-compatible clients**
 
 | | Paste an export | Connect Athenous |
 |---|---|---|
@@ -45,7 +45,7 @@ See the [workflow walkthrough and demo recording guide](docs/mcp-workflows.md), 
 
 ## ChatGPT plugin
 
-This repository is also packaged as a ChatGPT-compatible Agent Plugin. It includes all 50 skills and the hosted Athenous MCP connection (Streamable HTTP + OAuth).
+The repository includes an Agent Plugin manifest, 50 Skill folders and an optional hosted Athenous MCP configuration intended for compatible ChatGPT environments. This confirms the files are packaged; it does **not** by itself verify installation, Skill discovery, OAuth connection or runtime execution in ChatGPT. See the [benchmark status and protocol](docs/benchmarking.md) for what has and has not been tested.
 
 - [ChatGPT installation and connection guide](docs/chatgpt.md)
 - [Athenous ChatGPT setup](https://athenous.io/integrations/mcp/chatgpt/)
