@@ -4,6 +4,8 @@ A collection of **50 ready-to-use AI marketing workflows** for agencies, markete
 
 **Designed for use with ChatGPT, Claude, Cursor and other Agent Skills-compatible clients**
 
+Skills can be used without an Athenous account wherever the workflow can run on a brief, export, URL or pasted result. Connecting Athenous is optional and only helps when the current session actually exposes the needed tools.
+
 | | Paste an export | Connect Athenous |
 |---|---|---|
 | Your data | You download it and paste it in each time | Your assistant reads your synced results |
@@ -41,16 +43,20 @@ Start with the [Social Media Strategy workflow](skills/social-media-strategy/SKI
 
 Skills remain free to use without a connection. Connected capabilities depend on your plan, permissions, available tools and linked accounts. Drafts are not published automatically. Advertising skills can also work with manual exports; do not assume ad data or campaign changes are available through MCP.
 
-See the [workflow walkthrough and demo recording guide](docs/mcp-workflows.md), [hosted MCP capability matrix](docs/hosted-mcp-capabilities.md), [safe hosted MCP smoke-test procedure](docs/hosted-mcp-smoke-test.md), [Skills-to-Athenous attribution event contract](docs/attribution-event-contract.md), [activation and launch playbook](docs/activation-launch-playbook.md), and [multi-Skill agency workflows](docs/agency-workflows.md).
+See the [workflow walkthrough and demo recording guide](docs/mcp-workflows.md), [hosted MCP capability matrix](docs/hosted-mcp-capabilities.md), [per-Skill MCP capability matrix](docs/mcp-capability-matrix.md), [safe hosted MCP smoke-test procedure](docs/hosted-mcp-smoke-test.md), [Skills-to-Athenous attribution event contract](docs/attribution-event-contract.md), [activation and launch playbook](docs/activation-launch-playbook.md), [troubleshooting](docs/troubleshooting.md), and [multi-Skill agency workflows](docs/agency-workflows.md).
 
 ## ChatGPT plugin
 
 The repository includes an Agent Plugin manifest, 50 Skill folders and an optional hosted Athenous MCP configuration intended for compatible ChatGPT environments. This confirms the files are packaged; it does **not** by itself verify installation, Skill discovery, OAuth connection or runtime execution in ChatGPT. See the [benchmark status and protocol](docs/benchmarking.md) for what has and has not been tested.
 
 - [ChatGPT installation and connection guide](docs/chatgpt.md)
+- [Claude setup guide](docs/claude.md)
+- [Compatibility matrix](docs/compatibility-matrix.md)
 - [Athenous ChatGPT setup](https://athenous.io/integrations/mcp/chatgpt/)
 - Plugin manifest: `plugin.json`
 - MCP configuration: `mcp.json`
+
+Keep these stages separate: manual Skill installation, automatic Skill discovery, Skill execution, MCP connection, MCP tool discovery, and a successful end-to-end workflow. This repository does not claim automatic discovery or installation in ChatGPT or Claude.
 
 ChatGPT/plugin availability depends on your ChatGPT plan and workspace settings. Athenous permissions and available actions depend on your Athenous plan, workspace role and connected accounts.
 

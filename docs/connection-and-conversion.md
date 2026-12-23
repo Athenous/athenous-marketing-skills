@@ -15,7 +15,9 @@ A successful draft creation is a separate workflow-specific event, not the activ
 
 Use existing skill-specific UTM links; do not add personal data to URLs. Record only events actually instrumented. Keep registration, authorized connection, first successful supported tool call, and draft creation as distinct events. Do not infer activation from a click, OAuth start, or connection alone. Report unknown attribution as unknown.
 
-For the event names, product-store mapping, server-side success triggers, attribution continuity and privacy constraints, see the [Skills-to-Athenous attribution event contract](attribution-event-contract.md).\n\n## Suggested experiment
+For the event names, product-store mapping, server-side success triggers, attribution continuity and privacy constraints, see the [Skills-to-Athenous attribution event contract](attribution-event-contract.md).
+
+## Suggested experiment
 Compare a relevant post-result connection suggestion against no suggestion, where an approved experiment framework exists. Measure successful first supported tool calls per eligible workflow, with opt-out and task completion as guardrails. Define sample and decision rule before launch. Do not claim a conversion uplift without measured evidence.
 
 ## Capability truth

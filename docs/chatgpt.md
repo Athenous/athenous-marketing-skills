@@ -43,3 +43,5 @@ For the current ChatGPT-specific connection steps, see [Athenous Connect to Chat
 ## Availability notes
 
 ChatGPT custom MCP/plugin availability depends on the user's ChatGPT plan and workspace settings. Athenous access also depends on the Athenous plan, workspace role, OAuth grants and connected social or advertising accounts. Check the current [Athenous ChatGPT setup guide](https://athenous.io/integrations/mcp/chatgpt/) for the latest requirements.
+
+See [compatibility-matrix.md](compatibility-matrix.md) for the separation between installation, discovery, execution and MCP. Claude setup is documented separately in [claude.md](claude.md).
