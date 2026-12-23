@@ -60,15 +60,12 @@ class SecurityValidatorTests(unittest.TestCase):
     def test_scans_skill_execution_reports(self):
         with tempfile.TemporaryDirectory() as directory:
             fixture = self.copy_fixture(directory)
-            report = fixture / "docs" / "chatgpt-skill-execution-social-media-strategy-2026-12-23.md"
-            report.write_text(
-                report.read_text(encoding="utf-8") + "\nReviewer: person@example.com\n",
-                encoding="utf-8",
-            )
+            report = fixture / "docs" / "example-skill-execution.md"
+            report.write_text("Reviewer: person@example.com\n", encoding="utf-8")
             code, stdout, stderr = self.run_validator(fixture)
             self.assertEqual(code, 1)
             self.assertIn(
-                "docs/chatgpt-skill-execution-social-media-strategy-2026-12-23.md: evidence contains an email address",
+                "docs/example-skill-execution.md: evidence contains an email address",
                 stdout,
             )
             self.assertNotIn("Traceback", stderr)

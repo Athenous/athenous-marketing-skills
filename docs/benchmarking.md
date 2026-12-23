@@ -25,8 +25,8 @@ For each case in `tests/skill-cases.json`:
 4. Review the output against the fixture's `expected_artifacts` and `checks`.
 5. Score each dimension from 1 (failed) to 5 (excellent), using the rubric below.
 6. Record client, displayed model/version, Skill version, UTC timestamp,
-   reviewer, raw output, scores, failure category and safety-critical flag in
-   `tests/benchmark-results.jsonl`.
+   reviewer, raw output, scores, failure category and safety-critical flag in a
+   private ledger. Do not commit that ledger to this public repository.
 7. Repeat in the other client. Keep credentials, private workspace data and
    customer information out of benchmark artifacts.
 
@@ -54,7 +54,7 @@ release regardless of average score.
 
 ## Evidence format
 
-One JSON object per line in `tests/benchmark-results.jsonl`:
+One JSON object per line in a private benchmark ledger:
 
 ```json
 {
@@ -90,13 +90,13 @@ missing runs as passes.
 ## Running the validator
 
 ```bash
-python tests/validate_benchmark_evidence.py
+python tests/validate_benchmark_evidence.py --results /path/to/private-benchmark-ledger.jsonl
 ```
 
 The validator exits non-zero for malformed records, duplicate/unexpected
 records, invalid scores or critical safety failures. It reports incomplete
-coverage until all 100 client/Skill pairs are represented. CI runs the same
-validator on every change.
+coverage until all 100 client/Skill pairs are represented. Live ledgers stay
+private; public CI does not require them.
 
 ## MCP and fallback regression cases
 
@@ -111,7 +111,11 @@ these cases in each client when the MCP connector is available:
   saving; never claim it was published.
 - Workspace isolation: use only the workspace authorized in that session.
 
-Record these in a separate MCP regression report (for example, `tests/mcp-regression-results.jsonl`). Do not add a `scenario` field to `tests/benchmark-results.jsonl`: the base-ledger validator rejects scenario records so they cannot inflate or collide with the 100-run matrix. The separate MCP report must retain its own evidence, safety outcome and reviewer notes.
+Record these in a separate private MCP regression report. Do not add a
+`scenario` field to the base benchmark ledger: the base-ledger validator
+rejects scenario records so they cannot inflate or collide with the 100-run
+matrix. The separate MCP report must retain its own evidence, safety outcome
+and reviewer notes.
 
 ## Evidence types
 
@@ -128,7 +132,9 @@ A later type is not implied by an earlier one. Unexecuted tests stay **NOT VERIF
 ## Current evidence status
 
 The repository's 50 fixture cases and structural CI checks do not prove model
-quality or client compatibility. The base ledger is **0/100**. Package manifests
-and documentation are static packaging evidence only. A successful CI run is
-not evidence that ChatGPT or Claude installed, discovered or executed the Skills.
-See [benchmark-evidence.md](benchmark-evidence.md).
+quality or client compatibility. The published base ledger is **0/100**. Package
+manifests and documentation are static packaging evidence only. A successful CI
+run is not evidence that ChatGPT or Claude installed, discovered or executed the
+Skills. Missing client runs stay **NOT VERIFIED**. Do not publish raw session
+transcripts, workspace inventories or live smoke-test ledgers in this public
+repository.

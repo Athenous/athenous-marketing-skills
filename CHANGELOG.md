@@ -9,6 +9,7 @@
 - Added capability, documentation, security and smoke-ledger validators.
 - Recorded a second sanitized Cursor hosted-MCP smoke test, including error paths. Claude execution and the 100-run benchmark remain unverified.
 - Closed Copilot review gaps: regeneration now reads the audited capability map, validators reject category drift and incomplete smoke records, secret scans cover workflows and environment files, and copy-only installs document MCP registration.
+- Removed internal audit reports, launch playbooks, attribution contracts and live smoke-test evidence from this public repository. Public CI no longer requires unpublished live ledgers.
 
 ## 1.0.0
 - Added synthetic benchmark cases for all 50 Skills and release validation.
