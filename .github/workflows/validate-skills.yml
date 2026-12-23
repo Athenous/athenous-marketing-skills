@@ -64,6 +64,12 @@ jobs:
       - name: Validate per-Skill hosted tool maps
         run: python tests/validate_skill_capabilities.py
 
+      - name: Validate live MCP test harness interfaces
+        run: |
+          python -m py_compile tests/live_mcp_smoke.py tests/validate_client_smoke_evidence.py
+          python tests/live_mcp_smoke.py --help
+          python tests/validate_client_smoke_evidence.py --help
+
       - name: Validate security, privacy and license checks
         run: python tests/validate_security.py
 
