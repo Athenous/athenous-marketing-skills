@@ -61,6 +61,12 @@ def main():
             errors.append(f"line {line_no}: missing {', '.join(missing_fields)}")
             continue
 
+        # The base matrix contains exactly one offline/manual execution per Skill/client.
+        # MCP regression scenarios have a separate report and must never inflate coverage.
+        if "scenario" in row:
+            errors.append(f"line {line_no}: scenario records belong in the separate MCP regression report, not the base benchmark ledger")
+            continue
+
         if not isinstance(row["skill"], str) or not isinstance(row["client"], str):
             errors.append(f"line {line_no}: skill and client must be strings")
             continue
