@@ -4,7 +4,7 @@
 **Client/model:** ChatGPT / GPT-6  
 **Skill under test:** `social-media-strategy` (repository version 1.0.0)  
 **Scenario:** hosted MCP discovery, read-only workspace access and content-generation path  
-**Result:** <badge>partial pass</badge> — read path passed; generation path returned HTTP 502.
+**Result:** PARTIAL PASS — read path passed; generation path returned HTTP 502.
 
 ## What was actually tested
 
