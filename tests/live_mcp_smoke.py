@@ -275,6 +275,27 @@ def main() -> int:
         }
         report["tools"] = sorted(names)
 
+        # A deliberately unknown, non-mutating tool name verifies that protocol
+        # errors are surfaced and classified rather than mistaken for success.
+        try:
+            invalid_result, _ = client.rpc("tools/call", {
+                "name": "__athenous_smoke_test_unknown_tool__", "arguments": {},
+            })
+            if isinstance(invalid_result, dict) and invalid_result.get("isError"):
+                report["checks"]["error_handling"] = {
+                    "status": "pass", "observation": "unknown tool returned an MCP error",
+                }
+            else:
+                report["checks"]["error_handling"] = {
+                    "status": "fail", "observation": "unknown tool request did not return an error",
+                }
+        except Exception as exc:
+            category = classify_tool_error(exc)
+            report["checks"]["error_handling"] = {
+                "status": "pass" if category == "tool_not_found" else "fail",
+                "error_category": category,
+            }
+
         by_name = {tool["name"]: tool for tool in tools if isinstance(tool.get("name"), str)}
         args_by_tool = load_args()
         selected = [
