@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+tests/*.jsonl
+tests/runtime-inventories/
+docs/*smoke-test*.md
+docs/*skill-execution*.md

@@ -29,7 +29,10 @@ EXECUTION_STATES = ("success", "failed")
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--results", default="tests/benchmark-results.jsonl")
+    parser.add_argument(
+        "--results",
+        help="Private JSONL ledger of reviewed client executions. Live evidence is not published in this repository.",
+    )
     args = parser.parse_args()
     skills = sorted(p.parent.name for p in SKILLS_DIR.glob("*/SKILL.md"))
     expected = {(skill, client) for skill in skills for client in CLIENTS}
@@ -37,10 +40,22 @@ def main():
     records = {}
     errors = []
     critical_failures = []
-    path = ROOT / args.results
+
+    if not args.results:
+        print(f"Skills discovered: {len(skills)}")
+        print(f"Required executions: {len(expected)} ({len(skills)} skills × 2 clients)")
+        print("Valid evidence records: 0")
+        print(f"Coverage: 0/{len(expected)}")
+        print("Live benchmark evidence is not published in this public repository.")
+        print(f"INCOMPLETE: 0/{len(expected)} real client executions recorded; missing executions are not passes.")
+        return 0
+
+    path = Path(args.results)
+    if not path.is_absolute():
+        path = ROOT / path
 
     if not path.exists():
-        print(f"Evidence file not found: {path.relative_to(ROOT)}", file=sys.stderr)
+        print(f"Evidence file not found: {path}", file=sys.stderr)
         return 2
 
     for line_no, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):

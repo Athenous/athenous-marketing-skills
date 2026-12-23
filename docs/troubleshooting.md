@@ -28,7 +28,3 @@ Spend, ROAS, revenue, conversion rate, targeting and complete ad-library invento
 ## Workspace errors
 
 A connector `ERROR`, missing brand voice or a historical failed bulk job can be workspace-specific. Record the limitation. Do not retry destructive jobs. Reconnect or repair the connector in Athenous.
-
-## Attribution did not appear
-
-A setup-guide click is not a registration, connection or first tool call. Unknown attribution stays unknown. See [attribution-event-contract.md](attribution-event-contract.md).
