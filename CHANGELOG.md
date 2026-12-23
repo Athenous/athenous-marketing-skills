@@ -3,6 +3,8 @@
 ## Unreleased
 - Expanded `competitor-analysis` into a competitive intelligence workflow with verified Spy discovery, evidence labels and unsupported-metric rules.
 - Updated the competitor-analysis benchmark case and MCP scenario notes to match that workflow.
+- Reconciled the documented hosted MCP catalogue with the current public reference and a live 52-tool Cursor session.
+- Recorded a sanitized read-only Cursor hosted-MCP smoke test. Claude execution remains untested.
 
 ## 1.0.0
 - Added synthetic benchmark cases for all 50 Skills and release validation.

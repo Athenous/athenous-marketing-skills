@@ -37,8 +37,8 @@ for path in ("plugin.json", ".claude-plugin/plugin.json", ".claude-plugin/market
 
 mcp_inventory = load("docs/hosted-mcp-tools.json")
 documented_tools = mcp_inventory.get("tools", [])
-if not isinstance(documented_tools, list) or len(documented_tools) != 36 or len(set(documented_tools)) != 36:
-    errors.append("docs/hosted-mcp-tools.json: expected 36 unique documented hosted tools")
+if not isinstance(documented_tools, list) or len(documented_tools) != 52 or len(set(documented_tools)) != 52:
+    errors.append("docs/hosted-mcp-tools.json: expected 52 unique documented hosted tools")
 
 catalogue_doc = read("docs/catalogue.md")
 if not re.search(r"(?m)^Version 1\.0\.0\.", catalogue_doc):

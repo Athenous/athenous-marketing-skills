@@ -52,9 +52,12 @@ def main():
         print(f"Runtime tools: {len(runtime)}")
         print(f"Only in runtime: {', '.join(missing_from_docs) if missing_from_docs else 'none'}")
         print(f"Only in docs: {', '.join(missing_from_runtime) if missing_from_runtime else 'none'}")
-        if missing_from_docs or missing_from_runtime:
-            print("INVENTORY DRIFT: reconcile with the MCP/backend owners before changing Skill capability claims.")
+        if missing_from_docs:
+            print("INVENTORY DRIFT: runtime exposed undocumented tools. Reconcile with the MCP/backend owners before changing Skill capability claims.")
             return 1
+        if missing_from_runtime:
+            print("SESSION SUBSET: documented tools absent from this session. Plan, role, scopes or consent can hide tools. Runtime discovery remains authoritative.")
+            return 0
         print("Inventory matches.")
         return 0
     except (OSError, json.JSONDecodeError, ValueError) as exc:
