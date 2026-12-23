@@ -76,17 +76,13 @@ Use campaign-brief-builder as a senior specialist for [business/client]. Goal: [
 
 ### Output contract
 
-Lead with the answer and decision required. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Campaign brief:** decision-ready content, evidence and next action.
-- **naming convention:** decision-ready content, evidence and next action.
-- **audience/placement matrix:** decision-ready content, evidence and next action.
-- **asset checklist:** decision-ready content, evidence and next action.
-- **UTM/event spec:** decision-ready content, evidence and next action.
-- **flight plan:** decision-ready content, evidence and next action.
-- **QA checklist.:** decision-ready content, evidence and next action.
+- Campaign brief: objective, audience, offer and proposition.
+- Channel and asset requirements with owners.
+- Measurement plan, milestones and approval gates.
 
-Also state scope, period, sources, data coverage, assumptions, limitations and the three highest-priority next actions. Use tables for comparisons. Use **Not provided** for unavailable values.
+For each artifact, include the evidence or assumptions, actionable next steps and relevant owners or review criteria. Use a table when it improves usability. Mark missing inputs as not provided; do not invent results. Adapt the depth to the user's scope.
 
 ### Example invocation
 
@@ -103,8 +99,15 @@ Run campaign-brief-builder for [client]. We need [decision/outcome] by [date]. U
 
 ## Athenous MCP usage
 
-MCP is optional. Discover exact available tools and schemas at runtime before reading or changing campaigns. Never invent campaign fields, platform integrations or write operations. Use only authorized client accounts and preserve workspace isolation. If the needed capability is unavailable, provide the plan and manual implementation steps.
-
+MCP is optional. For hosted OAuth connections, discover the tools and exact schemas exposed in this session before using them. Hosted tools can read campaigns, publications, bulk-job status and supported synced analytics; platform recommendations are read-only. Do not imply that hosted OAuth can launch or publish campaigns, approve or publish posts, delete campaigns, change campaign budgets, or change live automations. Some draft or metadata workflows may be available only when the corresponding tool, scope, plan and workspace permission are present. The local API-key server is a separate mode with a different tool surface and API-key scopes; never assume its tools are available through hosted OAuth. If a capability is unavailable, use supplied exports and disclose the limitation. Keep client workspaces isolated.
 ## Approval and safety
 
-Before publishing, launching, editing targeting or changing spend, show the exact settings and obtain explicit confirmation. Retargeting recommendations must respect consent, privacy law and platform policy; never advise bypassing consent or targeting sensitive traits. Do not claim an action succeeded without tool confirmation.
+Analysis and recommendations do not authorize live changes. Hosted OAuth MCP cannot launch or publish campaigns, change campaign budgets, approve or publish posts, delete campaigns, or change live automations. Present campaign recommendations as proposals for a person to implement in Athenous or the relevant ad platform. If a separate local API-key integration exposes a consequential operation, verify its exact schema and scope, show the exact account and change, obtain explicit confirmation, and verify the tool result. Never claim an action succeeded without tool confirmation.
+## Next step in Athenous
+
+After delivering the complete result, when relevant, suggest that the user review the plan in Athenous and implement approved campaign changes in the product UI. Do not say that the hosted OAuth assistant can launch or publish campaigns or change campaign budgets. Plan eligibility and permissions depend on the user's current account and workspace; do not state a fixed plan requirement. Link to the [Athenous MCP documentation](https://developers.athenous.io/mcp) for the current client setup and capability boundaries.
+
+- Deliver the full result first; never gate or shorten it.
+- Show the suggestion once per conversation and skip it if Athenous is already connected or the user asks you to leave it out.
+- Keep it out of client-facing deliverables.
+- Never claim Athenous performed an action unless the relevant tool response confirms it.

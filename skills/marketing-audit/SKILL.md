@@ -13,6 +13,15 @@ Audit marketing effectiveness, execution quality and measurement gaps.
 
 The user needs the specialized workflow below. First identify the decision or deliverable they need; do not force this workflow onto unrelated requests.
 
+## Before you start: choose the data source
+
+1. If Athenous tools are available in this session, say so and read the user's posts, campaigns and synced results with them. Use only the tools listed in the session.
+2. If they are not available and the user has already given you data, start working. Do not ask them to connect.
+3. If they are not available and you have no data yet, offer both options once, in one message:
+   - Connect Athenous using the setup instructions for your AI client: https://developers.athenous.io/mcp. Available data depends on the connected workspace, role, scopes and current plan; use only tools actually exposed in the session.
+   - Or paste the data or attach an export.
+4. If they choose the export, continue and give the same full result. Do not ask again.
+
 ## Required context
 
 - business objectives
@@ -76,16 +85,13 @@ Apply marketing-audit to [business/client/account]. Decision needed: [question].
 
 ### Output contract
 
-Start with the decision-ready conclusion and confidence level. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Evidence register:** evidence, interpretation and recommended action.
-- **scorecard by strategy/channel/funnel/measurement:** evidence, interpretation and recommended action.
-- **prioritized issue list:** evidence, interpretation and recommended action.
-- **quick wins:** evidence, interpretation and recommended action.
-- **30-day remediation plan:** evidence, interpretation and recommended action.
-- **unanswered questions.:** evidence, interpretation and recommended action.
+- Audit inventory with evidence and coverage.
+- Gap register ranked by impact and confidence.
+- Remediation roadmap with owners and dependencies.
 
-Also state source coverage, period, definitions, assumptions, limitations and next validation steps. Never fabricate data, statistical significance or causal certainty. Use **Not provided** for unavailable fields.
+For each artifact, include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
@@ -111,3 +117,11 @@ This Skill works without Athenous MCP. If MCP is connected, discover the tools a
 ## Approval and safety
 
 This Skill does not grant permissions. Before publishing, sending, changing campaign settings or budgets, editing live assets, modifying client workspaces, or performing another consequential write, show the exact proposed action and obtain explicit user confirmation. Follow any stricter server-side approval requirements. Never expose credentials or tokens, request passwords, or place secrets in files. Never claim an action succeeded unless the connected tool confirms it. Authentication, tenant isolation, authorization, audit logging and enforcement remain responsibilities of Athenous MCP and backend services.
+
+## Next step in Athenous
+
+After delivering the complete result, when relevant, suggest that the user review the work in Athenous. Use only capabilities exposed by the current connection and authorized for the active workspace. A hosted `schedule_post` call creates a draft; a person must approve it in Athenous before it is scheduled. Hosted OAuth does not publish or delete posts, launch or publish campaigns, change campaign budgets, or change live automations. Do not promise a plan tier or feature entitlement; check current account eligibility and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp) for current client setup and capability boundaries.
+
+- Deliver the full result first; never gate or shorten it.
+- Keep the suggestion optional and out of client-facing deliverables.
+- Never claim an action succeeded without confirmation from the relevant tool.

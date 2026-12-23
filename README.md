@@ -2,6 +2,16 @@
 
 A collection of **50 ready-to-use AI marketing workflows** for agencies, marketers, founders and campaign managers.
 
+**Designed for use with ChatGPT, Claude, Cursor and other Agent Skills-compatible clients**
+
+| | Paste an export | Connect Athenous |
+|---|---|---|
+| Your data | You download it and paste it in each time | Your assistant reads your synced results |
+| Finished posts | You copy them over | The assistant can create a draft where supported; a person approves it in Athenous before scheduling |
+| Access | Skills work without a connection | Connected actions depend on exposed tools, plan, permissions and linked accounts |
+
+**[Connect Athenous to ChatGPT](https://athenous.io/integrations/mcp/chatgpt/)** or **[connect Athenous to Claude](https://athenous.io/integrations/mcp/claude/)**, or **[create an Athenous account](https://app.athenous.io/register)** to explore connected workflows. Draft-saving availability depends on your plan and permissions.
+
 Each Skill is a standalone `SKILL.md` with:
 - a clear task description and activation guidance
 - required inputs and a missing-information strategy
@@ -12,6 +22,38 @@ Each Skill is a standalone `SKILL.md` with:
 
 **Skills are instructions, not executable integrations.** They work with user-provided information without Athenous MCP. When Athenous MCP is connected, the agent must discover the tools and schemas actually exposed in that session. Installing Skills does not connect accounts, grant permissions or make unsupported platform operations possible.
 
+## From recommendations to drafts with Athenous MCP
+
+**The Skill gives your assistant marketing expertise. Athenous connects it to your authorized workspace.**
+
+| Without Athenous | With Athenous MCP |
+|---|---|
+| Export data and upload it to your assistant | Read authorized, connected workspace data where supported |
+| Ask the assistant to analyze the export | Analyze available results in the assistant |
+| Copy approved content into your publishing tool | Save supported social posts as drafts after approval |
+| Repeat the export and handoff | Continue reviewing drafts in Athenous |
+
+Start with the [Social Media Strategy workflow](skills/social-media-strategy/SKILL.md) and try this prompt:
+
+> Use the Social Media Strategy skill for my authorized Athenous workspace. Review available social performance and scheduled posts for next week. Identify gaps and propose three posts. Show me the drafts first; do not save anything until I approve. If a required tool or data source is unavailable, explain what is missing.
+
+[Connect Athenous to Claude](https://athenous.io/integrations/mcp/claude/?utm_source=github&utm_medium=readme&utm_campaign=claude_skills_launch&utm_content=social_workflow) · [Create an account](https://app.athenous.io/register?utm_source=github&utm_medium=readme&utm_campaign=claude_skills_launch&utm_content=social_workflow)
+
+Skills remain free to use without a connection. Connected capabilities depend on your plan, permissions, available tools and linked accounts. Drafts are not published automatically. Advertising skills can also work with manual exports; do not assume ad data or campaign changes are available through MCP.
+
+See the [workflow walkthrough and demo recording guide](docs/mcp-workflows.md), [hosted MCP capability matrix](docs/hosted-mcp-capabilities.md), [safe hosted MCP smoke-test procedure](docs/hosted-mcp-smoke-test.md), [Skills-to-Athenous attribution event contract](docs/attribution-event-contract.md), [activation and launch playbook](docs/activation-launch-playbook.md), and [multi-Skill agency workflows](docs/agency-workflows.md).
+
+## ChatGPT plugin
+
+The repository includes an Agent Plugin manifest, 50 Skill folders and an optional hosted Athenous MCP configuration intended for compatible ChatGPT environments. This confirms the files are packaged; it does **not** by itself verify installation, Skill discovery, OAuth connection or runtime execution in ChatGPT. See the [benchmark status and protocol](docs/benchmarking.md) for what has and has not been tested.
+
+- [ChatGPT installation and connection guide](docs/chatgpt.md)
+- [Athenous ChatGPT setup](https://athenous.io/integrations/mcp/chatgpt/)
+- Plugin manifest: `plugin.json`
+- MCP configuration: `mcp.json`
+
+ChatGPT/plugin availability depends on your ChatGPT plan and workspace settings. Athenous permissions and available actions depend on your Athenous plan, workspace role and connected accounts.
+
 ## Quick start
 
 ### Claude Code — plugin installation
@@ -19,16 +61,18 @@ Each Skill is a standalone `SKILL.md` with:
 From a Claude Code session:
 
 ```bash
-/plugin marketplace add Athenous/athenous-skills
-/plugin install athenous-marketing-skills@athenous-skills
+/plugin marketplace add Athenous/athenous-marketing-skills
+/plugin install athenous-marketing-skills@athenous-marketing-skills
 ```
+
+The plugin includes the Athenous connection. It stays off until you sign in to Athenous: type `/mcp` in Claude Code. The Skills work without it.
 
 If you prefer direct installation, clone the repository and copy the selected Skill folders into your project's `.claude/skills/` directory:
 
 ```bash
-git clone https://github.com/Athenous/athenous-skills.git
+git clone https://github.com/Athenous/athenous-marketing-skills.git
 mkdir -p .claude/skills
-cp -R athenous-skills/skills/* .claude/skills/
+cp -R athenous-marketing-skills/skills/* .claude/skills/
 ```
 
 ### Cursor
@@ -37,7 +81,7 @@ Copy selected Skill folders into your project's `.cursor/skills/` directory (or 
 
 ```bash
 mkdir -p .cursor/skills
-cp -R athenous-skills/skills/* .cursor/skills/
+cp -R athenous-marketing-skills/skills/* .cursor/skills/
 ```
 
 ### Codex and other Agent Skills-compatible clients
@@ -46,7 +90,7 @@ Copy selected Skill folders into the `.agents/skills/` directory supported by yo
 
 ```bash
 mkdir -p .agents/skills
-cp -R athenous-skills/skills/* .agents/skills/
+cp -R athenous-marketing-skills/skills/* .agents/skills/
 ```
 
 Client support and discovery paths can change. Check your AI client's current Skills documentation if it does not automatically discover the files. The Skill content is plain Markdown and can also be opened and used manually.
@@ -69,6 +113,10 @@ Here are the campaign and ad-level exports: [attach files].
 Audit performance, identify the biggest bottlenecks and return prioritized
 recommendations. Do not change live campaigns.
 ```
+
+## What the Skills say about Athenous
+
+Every Skill works on its own and gives you the complete result. When a Skill needs data and you haven't given it any, it offers two choices once: connect Athenous or paste an export. After the result, the Skill asks your assistant to add one short suggestion for a next step in Athenous. It stays out of client-facing files, and you can tell your assistant to leave it out. The links include the Skill's name so we can see which Skills are useful.
 
 ## Connect Athenous MCP (optional)
 
@@ -100,7 +148,7 @@ Learn more about [Athenous](https://athenous.io/).
 
 ## Catalogue
 
-Version **0.3.0** contains 50 Skills across five categories. See [the full catalogue](docs/catalogue.md) and [catalogue.json](catalogue.json).
+Version **1.0.0** contains 50 Skills across five categories. See [the full catalogue](docs/catalogue.md) and [catalogue.json](catalogue.json).
 
 | Category | Skills |
 |---|---:|
@@ -130,4 +178,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidance and [SECURITY.m
 
 Example attribution for a modified Skill (replace the example change with your own):
 
-> Adapted from [Meta Ads Optimizer](https://github.com/Athenous/athenous-skills/tree/main/skills/meta-ads-optimizer), © 2026 Athenous, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: translated the prompts into French.
+> Adapted from [Meta Ads Optimizer](https://github.com/Athenous/athenous-marketing-skills/tree/main/skills/meta-ads-optimizer), © 2026 Athenous, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: translated the prompts into French.

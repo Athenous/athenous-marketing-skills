@@ -80,15 +80,13 @@ Use the available evidence first. Required context to check: hypothesis; primary
 
 ### Output contract
 
-Start with a concise executive answer, then include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Experiment protocol:** include the decision-ready detail, evidence and next action.
-- **sample/time estimate:** include the decision-ready detail, evidence and next action.
-- **results with justified intervals:** include the decision-ready detail, evidence and next action.
-- **validity checks:** include the decision-ready detail, evidence and next action.
-- **decision memo.:** include the decision-ready detail, evidence and next action.
+- Experiment protocol: hypothesis, variants, randomization and guardrails.
+- Sample and duration estimate with power assumptions.
+- Effect size, uncertainty, validity checks and decision memo.
 
-Also include: scope and period; sources/data coverage; assumptions and limitations; priority-ranked next actions; owner and suggested timing where known. Use tables when comparing multiple items. Mark unavailable values as **Not provided** rather than estimating them silently.
+Include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Illustrative invocation
 
@@ -111,3 +109,11 @@ MCP is optional. Discover exact available analytics, reporting or content tools 
 ## Safety
 
 Protect personal and customer data. Do not change live pages, metadata, budgets or campaigns without presenting the exact change and receiving explicit confirmation. Never claim a change or test outcome without tool confirmation.
+
+## Next step in Athenous
+
+After delivering the complete result, when relevant, suggest that the user review the work in Athenous. Use only capabilities exposed by the current connection and authorized for the active workspace. A hosted `schedule_post` call creates a draft; a person must approve it in Athenous before it is scheduled. Hosted OAuth does not publish or delete posts, launch or publish campaigns, change campaign budgets, or change live automations. Do not promise a plan tier or feature entitlement; check current account eligibility and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp) for current client setup and capability boundaries.
+
+- Deliver the full result first; never gate or shorten it.
+- Keep the suggestion optional and out of client-facing deliverables.
+- Never claim an action succeeded without confirmation from the relevant tool.

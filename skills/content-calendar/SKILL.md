@@ -13,6 +13,15 @@ Create a realistic editorial calendar with channel-native assets and owners.
 
 Use for the specific planning or creation task described here. Identify audience, objective and channel before drafting.
 
+## Before you start: choose the data source
+
+1. If Athenous tools are available in this session, say so and read the user's existing posts, post results and brand voice, and save drafts they approve with them. Use only the tools listed in the session.
+2. If they are not available and the user has already given you data, start working. Do not ask them to connect.
+3. If they are not available and you have no data yet, offer both options once, in one message:
+   - Connect Athenous using the setup instructions for your AI client: https://developers.athenous.io/mcp. The hosted session may expose authorized post, analytics and brand-voice reads, plus draft preparation where supported; access depends on workspace, role, scopes and current plan.
+   - Or paste the data or attach an export.
+4. If they choose the export, continue and give the same full result. Do not ask again.
+
 ## Required context
 
 - campaign dates
@@ -68,12 +77,12 @@ Apply content-calendar to [business/client]. Desired outcome: [goal]. Audience: 
 
 ### Output contract
 
-Start with a concise recommendation, followed by:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Calendar with date, channel, format, pillar, hook, CTA, asset, owner, status and KPI:** include a usable artifact, rationale and next action.
-- **production checklist.:** include a usable artifact, rationale and next action.
+- Calendar with date, channel, format, pillar, hook, CTA, asset, owner, status and KPI: provide the concrete artifact, supporting evidence or assumptions, and next action.
+- production checklist.: provide the concrete artifact, supporting evidence or assumptions, and next action.
 
-Include scope, sources, assumptions, limitations and next steps. Use structured tables where they improve actionability. Mark missing information **Not provided**; do not fabricate metrics, customer statements or outcomes.
+Include relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
@@ -95,3 +104,11 @@ MCP is optional. If connected, discover actual tools and exact schemas at runtim
 ## Approval and safety
 
 Before scheduling or publishing, show the exact account, channel, asset, caption, timing and other material settings and obtain explicit confirmation. Follow stricter server-side rules. Never expose credentials or claim publication succeeded without a confirming tool response. Athenous backend remains responsible for authentication, tenant isolation, authorization and audit logging.
+
+## Next step in Athenous
+
+After delivering the complete result, when relevant, suggest that the user review the content in Athenous. Use only capabilities exposed by the current connection and authorized for the active workspace. A hosted `schedule_post` call creates a draft; a person must approve it in Athenous before it is scheduled. Hosted OAuth does not publish or delete posts, launch or publish campaigns, change campaign budgets, or change live automations. Do not promise a plan tier or feature entitlement; check current account eligibility and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp) for current client setup and capability boundaries.
+
+- Deliver the full result first; never gate or shorten it.
+- Keep the suggestion optional and out of client-facing deliverables.
+- Never claim an action succeeded without confirmation from the relevant tool.

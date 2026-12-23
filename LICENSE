@@ -1,18 +1,25 @@
 © 2026 Athenous
 
-Athenous licenses the written instructions in the 50 Skill files of this
-repository under the Creative Commons Attribution 4.0 International license
-(CC BY 4.0):
+## License scope
+
+The Creative Commons Attribution 4.0 International license (CC BY 4.0)
+applies only to the written instructions contained in these 50 Skill files:
 
   skills/*/SKILL.md
 
-License terms: https://creativecommons.org/licenses/by/4.0/legalcode.en
-License summary: https://creativecommons.org/licenses/by/4.0/
-Source: https://github.com/Athenous/athenous-skills
+This is a file-level license grant, not a license for the repository or
+package as a whole. It does not apply to manifests (including plugin.json),
+documentation, examples, source code, tests, images, logos, other assets,
+trademarks, or hosted services. Those materials remain subject to their
+respective copyright and license notices. Unless a file contains its own
+license notice or a separate written permission applies, no license to those
+materials is granted by this notice.
 
-You may share and adapt these instructions, including commercially. When
-sharing, credit Athenous, retain the applicable notices and source link,
-link to the license, and indicate any changes. Do not imply endorsement.
-The full license terms linked above govern.
+For the covered Skill instructions, you may share and adapt them, including
+commercially. When sharing, credit Athenous, retain applicable notices and
+the source link, link to the license, and indicate any changes. Do not imply
+endorsement. The full license terms linked below govern.
 
-This grant does not cover other files, trademarks, or hosted services.
+License: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en
+Source: https://github.com/Athenous/athenous-marketing-skills
