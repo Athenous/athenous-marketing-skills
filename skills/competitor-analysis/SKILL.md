@@ -23,7 +23,7 @@ Use for competitor websites, landing pages, positioning, offers, messaging, save
 ## Required context
 
 - user's company or product
-- competitor names or URLs
+- competitor names, URLs, captures, exports or supplied descriptions
 - market and geographic scope
 - product or service category
 - target customer segment
@@ -35,7 +35,7 @@ Ask only for a critical missing input. Infer what public pages can reasonably su
 
 ### Stage A — Understand the competitive question
 
-Record the company, competitors, market, geography, category, segment and decision the report must support. If a competitor URL is missing, ask for it or for a discovery criterion. Do not invent competitor identities.
+Record the company, competitors, market, geography, category, segment and decision the report must support. First inventory the evidence the user has already supplied. User-provided descriptions, captures and exports are valid inputs even when they have no URL; attribute them to the user and do not present them as independently verified public facts. If that evidence is sufficient for the requested comparison, proceed without asking for URLs or discovery criteria. Ask for a URL or discovery criterion only when additional evidence is necessary to answer the business question. If evidence is insufficient, provide the useful comparison that can be supported, state the limitations, and ask only for the specific missing evidence needed to go further. Do not invent competitor identities or facts.
 
 ### Stage B — Discover Athenous Spy capabilities
 
