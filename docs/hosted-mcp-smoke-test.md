@@ -15,15 +15,17 @@ This procedure verifies the hosted OAuth integration without mutating customer d
 1. **Authentication:** connect using the provider's current instructions; record pass/fail and client name.
 2. **Workspace binding:** call `whoami` and `list_workspaces`; confirm the session is bound to the intended demo workspace. Do not copy workspace IDs into committed artifacts.
 3. **Tool discovery:** capture every exposed tool name and its complete input schema from the client. Store only sanitized tool names/schemas; do not include credentials or workspace-specific data.
-4. **Inventory comparison:** compare the runtime names against `docs/hosted-mcp-tools.json` with `python tests/validate_mcp_inventory.py --runtime-inventory path/to/runtime-tools.json`. The expected list reflects the public docs, not an assertion that all clients must expose the same inventory.
+4. **Inventory comparison:** compare the runtime names against `docs/hosted-mcp-tools.json` with `python tests/validate_mcp_inventory.py --runtime-inventory path/to/runtime-tools.json`. Extra runtime tools that are not in the public catalogue are drift. A session subset is allowed, because plan, role, scopes or consent can hide tools.
 5. **Safe read checks:** execute only the read-only tools below when present and authorized:
    - `list_connectors`, `list_ad_accounts`;
    - `list_posts`, `get_post` using a known demo post;
    - `post_analytics_summary`, `automation_analytics_summary`;
    - `list_campaigns`, `get_campaign` and `get_campaign_publications` using known demo records;
    - `list_campaign_bulk_jobs`, `get_campaign_bulk_job` for inspection only;
+   - `get_campaign_platform_recommendations` when a demo campaign exists;
    - `get_brand_voice`;
-   - `spy_list_analyses`, `spy_list_watchlists`, `spy_list_reports`, `spy_list_campaign_briefs`.
+   - `list_inbox`, `get_inbox_item`, `inbox_stats` when those tools are listed;
+   - `spy_list_analyses`, `spy_get_analysis`, `spy_list_watchlists`, `spy_list_adapters`, `spy_list_competitors`, `spy_list_reports`, `spy_list_campaign_briefs`.
 6. **Missing-data behavior:** verify that absent brand voice, empty reports, zero automation runs, unavailable metrics and denied permissions are described as missing/unavailable rather than fabricated or treated as product-wide failures.
 7. **Client parity:** repeat in Claude and ChatGPT. Record differences; do not infer one client's result from the other.
 
@@ -51,9 +53,9 @@ Allowed `result` values: `pass`, `fail`, `skipped`, `not_tested`. Record a missi
 
 A connector in ERROR, a stale campaign identifier, a failed historical bulk job, missing brand voice or zero automation runs may be workspace-specific. Record the signal and its evidence, then reproduce it with a clean demo workspace before treating it as a product defect. Do not retry destructive jobs automatically. Product/backend remediation belongs in the relevant Athenous application repository; this Skills repository should document the safe diagnostic and fallback behavior only.
 
-## Current known reconciliation item
+## Current inventory notes
 
-A 23 December 2026 ChatGPT test report stated that the connected session exposed 48 tools, while the public MCP reference currently lists 36. This is a documented inventory discrepancy to reconcile with the MCP/backend owners. Until reconciled, Skills must use runtime discovery and must not claim that every tool in either list is universally available.
+The public MCP reference documents 52 hosted OAuth tools. Session inventories can be smaller. Keep the ChatGPT 48-tool capture and the Cursor 52-tool capture as dated evidence. Skills must still use runtime discovery and must not claim that every documented tool is present in every session.
 
 ## Release evidence
 

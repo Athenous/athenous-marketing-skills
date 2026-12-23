@@ -18,11 +18,14 @@ The hosted server at `https://mcp.athenous.io/mcp` uses OAuth. It does not accep
 | Automation analytics | `automation_analytics_summary` | Read-only summary. |
 | Campaigns | `list_campaigns`, `get_campaign`, `get_campaign_publications` | Read-only campaign inspection. |
 | Campaign bulk jobs | `list_campaign_bulk_jobs`, `get_campaign_bulk_job` | Read-only; does not publish, retry or spend. |
+| Campaign plan validation | `validate_campaign_plan` | Read-only publishability check. Does not create a job, a provider object or spend. |
 | Campaign analytics | `sync_campaign_analytics` | Pulls supported metrics. |
 | Platform recommendations | `get_campaign_platform_recommendations` | Read-only; live recommendations are documented for Meta, Google Ads, YouTube and OpenAI Ads. Other networks may return `live: false`. |
 | Brand voice | `get_brand_voice`, `save_brand_voice` | Save is a confirmed metadata write and subject to permission/plan limits. |
 | Captions and social strategy | `generate_captions`, `prepare_social_strategy` | Caption generation does not create a post; confirmed social-strategy batches may save drafts. No publishing. |
-| Athenous Spy | `spy_list_analyses`, `spy_get_analysis`, `spy_analyze_url`, `spy_analyze_landing_page`, `spy_save_analysis`, `spy_list_watchlists`, `spy_get_watchlist_activity`, `spy_create_watchlist`, `spy_list_adapters`, `spy_compare_analyses`, `spy_list_reports`, `spy_create_report`, `spy_list_campaign_briefs`, `spy_generate_campaign_brief` | Public-URL analysis and confirmed saves/reports/briefs, subject to availability and permissions. Do not invent unavailable ad-library metrics. |
+| Optional Lab generation | `generate_seo_metadata`, `generate_content_calendar`, `generate_marketing_copy` | Suggestions only. Requires generation consent. Does not crawl, rank, save, schedule or publish. |
+| Inbox | `list_inbox`, `get_inbox_item`, `inbox_stats`, `update_post_draft`, `update_inbox_item`, `save_inbox_note` | Reads need inbox consent. Draft and inbox writes need confirmation. Hosted OAuth does not reply, publish or delete. |
+| Athenous Spy | `spy_list_analyses`, `spy_get_analysis`, `spy_analyze_url`, `spy_analyze_landing_page`, `spy_save_analysis`, `spy_list_watchlists`, `spy_get_watchlist_activity`, `spy_create_watchlist`, `spy_list_competitors`, `spy_get_competitor`, `spy_analyze_ad`, `spy_analyze_creative`, `spy_analyze_social_post`, `spy_compare_competitors`, `spy_list_adapters`, `spy_compare_analyses`, `spy_list_reports`, `spy_create_report`, `spy_list_campaign_briefs`, `spy_generate_campaign_brief` | Public-URL analysis, saved-capture review and confirmed saves/reports/briefs, subject to availability and permissions. Saved competitor names are not a market ranking. Do not invent unavailable ad-library metrics. |
 | Setup | `mcp_setup_hint` | Setup guidance; does not return credentials. |
 
 ### Hosted OAuth operations that are not available
@@ -52,9 +55,14 @@ The local server is a separate deployment and authentication mode. It uses an AP
 
 Never describe these as available through the hosted OAuth connection. A local API-key tool is not available merely because a Skill mentions it; verify the active server, exact schema, API-key scope and user confirmation.
 
-## Runtime inventory drift
+## Runtime inventory
 
-The public reference page currently documents 36 hosted tool names in `hosted-mcp-tools.json`. A live ChatGPT GPT-6 session on 23 December 2026 exposed 48 tools. All 36 documented names were present, plus these 12 additional runtime tools: `list_inbox`, `get_inbox_item`, `inbox_stats`, `update_post_draft`, `update_inbox_item`, `save_inbox_note`, `spy_list_competitors`, `spy_get_competitor`, `spy_analyze_ad`, `spy_analyze_creative`, `spy_analyze_social_post`, and `spy_compare_competitors`. The sanitized observed list is preserved in [the ChatGPT runtime inventory](../tests/runtime-inventories/chatgpt-2026-12-23.json). This is evidence from one authorized session only; it does not guarantee every client, account or workspace receives the same tools. The public reference and runtime inventory should be reconciled with the MCP/backend owners before these additional tools are described as universally available.
+The public reference and `hosted-mcp-tools.json` document the 52-tool hosted OAuth catalogue. A live session can expose a subset:
+
+- A 23 December 2026 ChatGPT GPT-6 session exposed 48 tools. That capture is preserved in [the ChatGPT runtime inventory](../tests/runtime-inventories/chatgpt-2026-12-23.json). It included inbox and extra Spy tools, and it did not include `validate_campaign_plan` or the three optional Lab generation tools.
+- A later 23 December 2026 Cursor hosted OAuth session exposed all 52 documented tools. That capture is preserved in [the Cursor runtime inventory](../tests/runtime-inventories/cursor-hosted-2026-12-23.json).
+
+These are session observations, not a guarantee that every client, account, plan or consent grant receives the same tools. Skills must discover the tools listed in the current session.
 
 ## Rules for every Skill
 
