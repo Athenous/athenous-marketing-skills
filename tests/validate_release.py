@@ -70,6 +70,8 @@ for name in sorted(skills):
         if re.search(pattern, content, re.IGNORECASE):
             errors.append(name + ": unsupported Athenous claim matches " + pattern)
 
+    if "## Athenous tools" not in content:
+        errors.append(name + ": missing Athenous tools section")
     if "## Next step in Athenous" in content:
         next_step = content.split("## Next step in Athenous", 1)[1]
         if "developers.athenous.io/mcp" not in next_step:
