@@ -300,8 +300,10 @@ def main() -> int:
         args_by_tool = load_args()
         selected = [
             "whoami", "list_workspaces", "list_connectors", "list_ad_accounts",
-            "list_posts", "list_campaigns", "get_brand_voice",
+            "list_posts", "post_analytics_summary", "automation_analytics_summary",
+            "list_campaigns", "list_inbox", "spy_list_analyses", "get_brand_voice",
         ]
+        workspace_observations = []
         for name in selected:
             if name not in by_name:
                 report["operations"].append({"tool": name, "status": "skip", "reason": "not exposed in this session"})
@@ -333,16 +335,8 @@ def main() -> int:
                             "status": "not_tested",
                             "observation": "brand voice is present or absence is not explicit; use a dedicated unconfigured workspace to test the missing case",
                         }
-                if name == "list_workspaces" and not is_error:
-                    expected = os.getenv("ATHENOUS_EXPECTED_WORKSPACE_ID")
-                    if expected and expected not in text_value:
-                        status = "fail"
-                        detail = "expected workspace identifier not present in authorized workspace response"
-                    report["checks"]["workspace_selection"] = {
-                        "status": status,
-                        "expected_workspace_checked": bool(expected),
-                        "observation": "workspace listing read completed; no workspace was changed",
-                    }
+                if name in ("whoami", "list_workspaces") and not is_error:
+                    workspace_observations.append(text_value)
                 report["operations"].append({
                     "tool": name, "status": status, "latency_ms": round((time.monotonic() - started) * 1000),
                     "detail": detail,
@@ -352,6 +346,21 @@ def main() -> int:
                     "tool": name, "status": "fail",
                     "error_category": classify_tool_error(exc),
                 })
+
+        expected_workspace = os.getenv("ATHENOUS_EXPECTED_WORKSPACE_ID")
+        if expected_workspace:
+            matched = any(expected_workspace in value for value in workspace_observations)
+            report["checks"]["workspace_binding"] = {
+                "status": "pass" if matched else "fail",
+                "expected_workspace_checked": True,
+                "observation": "expected workspace identifier found in identity/workspace read" if matched
+                    else "expected workspace identifier not found in whoami or list_workspaces response",
+            }
+        else:
+            report["checks"]["workspace_binding"] = {
+                "status": "not_tested",
+                "reason": "set ATHENOUS_EXPECTED_WORKSPACE_ID to verify the workspace bound to this OAuth grant",
+            }
 
         permission_tool = os.getenv("ATHENOUS_PERMISSION_PROBE_TOOL", "")
         if permission_tool:
