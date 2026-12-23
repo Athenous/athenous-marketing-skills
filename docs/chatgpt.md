@@ -1,4 +1,6 @@
-# Use Athenous Skills in ChatGPT
+# ChatGPT package: structure and validation status
+
+> **Compatibility status: package structure documented; live client validation pending.** The presence of `plugin.json`, `mcp.json` and 50 Skill folders is static packaging evidence only. This repository does not currently claim that installation, Skill discovery, OAuth authorization or a draft workflow has been successfully exercised in ChatGPT. Client features and eligibility change; follow the current provider UI and [Athenous setup guide](https://athenous.io/integrations/mcp/chatgpt/). See [the cross-client benchmark protocol](benchmarking.md) for required evidence.
 
 Athenous Skills use the Agent Skills format: each workflow is a directory containing a `SKILL.md` file with YAML frontmatter (`name` and `description`) and Markdown instructions. The skills in `skills/` are packaged unchanged for ChatGPT.
 
