@@ -13,6 +13,8 @@ Create a sustainable search strategy aligned with audience demand and business v
 
 Use when building a search strategy from audience demand, site evidence and business value.
 
+Not for auditing existing pages; use `seo-content-audit` for that.
+
 ## Required context
 
 - site/business

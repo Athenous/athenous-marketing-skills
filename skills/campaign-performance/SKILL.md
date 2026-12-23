@@ -13,6 +13,8 @@ Explain what drove campaign outcomes and what should happen next.
 
 Use when explaining campaign results, diagnosing drivers, or recommending next actions from dated performance data.
 
+Not for a formatted report for stakeholders; use `marketing-report-generator`, or `client-monthly-report` for clients.
+
 ## Before you start: choose the data source
 
 1. If Athenous tools are available in this session, say so and read the user's campaigns and synced ad results with them. Use only the tools listed in the session.

@@ -13,6 +13,8 @@ Create a transparent client review that connects performance to decisions.
 
 Use when preparing a client-facing monthly marketing report from supplied or authorized results.
 
+Not for internal diagnosis without a client-facing deliverable; use `campaign-performance` instead.
+
 ## Before you start: choose the data source
 
 1. If Athenous tools are available in this session, say so and read the user's posts, campaigns and synced results with them. Use only the tools listed in the session.

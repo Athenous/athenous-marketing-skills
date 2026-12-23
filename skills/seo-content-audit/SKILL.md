@@ -13,6 +13,8 @@ Audit content quality, search intent coverage and on-page SEO signals.
 
 Use when auditing existing pages for search intent, on-page quality and content gaps.
 
+Not for building a search strategy from scratch; use `seo-strategist` for that.
+
 ## Required context
 
 - site URLs/crawl

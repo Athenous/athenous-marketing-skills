@@ -13,6 +13,8 @@ Turn business goals into a prioritized, measurable marketing operating plan.
 
 Use when turning business goals into a prioritized, measurable marketing operating plan.
 
+Not for planning client acquisition or retention for an agency; use `agency-growth-strategy` instead.
+
 ## Required context
 
 - business model, offer and margins

@@ -13,6 +13,8 @@ Diagnose Meta campaign delivery, structure, creative and conversion performance.
 
 Use when diagnosing Meta campaign delivery, structure, creative or conversion performance.
 
+Not for choosing channels or building a cross-channel plan; use `paid-media-strategy` first, then this skill for Meta diagnosis.
+
 ## Before you start: choose the data source
 
 1. If Athenous tools are available in this session, say so and read the user's campaigns and synced ad results with them. Use only the tools listed in the session.

@@ -13,6 +13,8 @@ Improve B2B LinkedIn campaigns against qualified pipeline, not vanity leads.
 
 Use when diagnosing LinkedIn Ads campaign structure, targeting evidence or conversion performance.
 
+Not for drafting posts or content series; use `linkedin-content-creator` instead.
+
 ## Before you start: choose the data source
 
 1. If Athenous tools are available in this session, say so and read the user's campaigns and synced ad results with them. Use only the tools listed in the session.

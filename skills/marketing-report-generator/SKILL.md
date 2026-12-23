@@ -13,6 +13,8 @@ Turn verified marketing data into a concise, decision-oriented report.
 
 Use when turning dated marketing results into a structured performance report.
 
+Not for explaining why results moved or what to do next; use `campaign-performance` for that.
+
 ## Before you start: choose the data source
 
 1. If Athenous tools are available in this session, say so and read the user's posts, campaigns and synced results with them. Use only the tools listed in the session.

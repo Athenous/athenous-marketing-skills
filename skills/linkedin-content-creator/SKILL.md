@@ -13,6 +13,8 @@ Write credible LinkedIn posts for a defined professional audience.
 
 Use when drafting LinkedIn posts, articles or a LinkedIn content series.
 
+Not for diagnosing LinkedIn Ads campaigns; use `linkedin-ads-optimizer` instead.
+
 ## Before you start: choose the data source
 
 1. If Athenous tools are available in this session, say so and read the user's existing posts, post results and brand voice, and save drafts they approve with them. Use only the tools listed in the session.

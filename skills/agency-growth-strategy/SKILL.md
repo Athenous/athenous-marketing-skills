@@ -13,6 +13,8 @@ Build an agency growth plan around niche, positioning, pipeline and delivery eco
 
 Use when planning how an agency will acquire, retain or expand clients.
 
+Not for an internal marketing operating plan; use `marketing-strategy` instead.
+
 ## Required context
 
 - agency size

@@ -13,6 +13,8 @@ Design a cross-channel paid acquisition plan with measurable economics.
 
 Use when choosing paid channels, objectives, budget logic and measurement for a media plan.
 
+Not for diagnosing an existing Meta campaign; use `meta-ads-optimizer` for that.
+
 ## Before you start: choose the data source
 
 1. If Athenous tools are available in this session, say so and read the user's campaigns and synced ad results with them. Use only the tools listed in the session.
