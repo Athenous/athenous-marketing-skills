@@ -50,6 +50,31 @@ class McpInventoryValidatorTests(unittest.TestCase):
             {"list_posts"},
         )
 
+    def test_runtime_subset_is_allowed_and_undocumented_tools_fail(self):
+        documented = {
+            "source": "https://developers.athenous.io/mcp",
+            "tools": ["list_posts", "list_connectors"],
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            inventory = Path(directory) / "hosted-mcp-tools.json"
+            inventory.write_text(json.dumps(documented), encoding="utf-8")
+            subset = Path(directory) / "subset.json"
+            subset.write_text(json.dumps({"tools": ["list_posts"]}), encoding="utf-8")
+            extra = Path(directory) / "extra.json"
+            extra.write_text(json.dumps({"tools": ["list_posts", "publish_post"]}), encoding="utf-8")
+            stdout = io.StringIO()
+            with patch.object(VALIDATOR, "DOCUMENTED", inventory), patch(
+                "sys.argv", ["validate_mcp_inventory.py", "--runtime-inventory", str(subset)]
+            ), contextlib.redirect_stdout(stdout):
+                self.assertEqual(VALIDATOR.main(), 0)
+            self.assertIn("SESSION SUBSET", stdout.getvalue())
+            stdout = io.StringIO()
+            with patch.object(VALIDATOR, "DOCUMENTED", inventory), patch(
+                "sys.argv", ["validate_mcp_inventory.py", "--runtime-inventory", str(extra)]
+            ), contextlib.redirect_stdout(stdout):
+                self.assertEqual(VALIDATOR.main(), 1)
+            self.assertIn("INVENTORY DRIFT", stdout.getvalue())
+
 
 if __name__ == "__main__":
     unittest.main()
