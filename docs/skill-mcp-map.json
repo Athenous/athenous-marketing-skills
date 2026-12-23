@@ -1,0 +1,1083 @@
+{
+  "version": "1.0.0",
+  "source": "https://developers.athenous.io/mcp",
+  "note": "Per-Skill hosted OAuth tools. Runtime discovery remains authoritative. Writes need explicit approval and the tool confirmation flow.",
+  "skills": {
+    "marketing-strategy": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "post_analytics_summary",
+        "sync_post_analytics",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "sync_campaign_analytics",
+        "automation_analytics_summary",
+        "list_connectors",
+        "get_brand_voice"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [
+        "sync_post_analytics",
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "marketing-audit": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "post_analytics_summary",
+        "sync_post_analytics",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "sync_campaign_analytics",
+        "automation_analytics_summary",
+        "list_connectors",
+        "get_brand_voice"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [
+        "sync_post_analytics",
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "competitor-analysis": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "spy_list_adapters",
+        "spy_list_analyses",
+        "spy_get_analysis",
+        "spy_analyze_url",
+        "spy_analyze_landing_page",
+        "spy_save_analysis",
+        "spy_list_watchlists",
+        "spy_get_watchlist_activity",
+        "spy_create_watchlist",
+        "spy_list_competitors",
+        "spy_get_competitor",
+        "spy_analyze_ad",
+        "spy_analyze_creative",
+        "spy_analyze_social_post",
+        "spy_compare_competitors",
+        "spy_compare_analyses",
+        "spy_list_reports",
+        "spy_create_report",
+        "spy_list_campaign_briefs",
+        "spy_generate_campaign_brief"
+      ],
+      "writes": [
+        "spy_save_analysis",
+        "spy_create_watchlist",
+        "spy_create_report",
+        "spy_generate_campaign_brief"
+      ],
+      "fallback": "Work from supplied URLs, captures, exports and public pages. Deliver the complete competitive intelligence report without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "ideal-customer-profile": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "get_brand_voice",
+        "list_inbox"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "brand-positioning": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "get_brand_voice",
+        "list_posts"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "go-to-market-plan": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_posts",
+        "list_campaigns",
+        "get_brand_voice"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "marketing-budget-planner": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_ad_accounts",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "list_campaign_bulk_jobs",
+        "get_campaign_bulk_job",
+        "validate_campaign_plan",
+        "sync_campaign_analytics",
+        "get_campaign_platform_recommendations"
+      ],
+      "writes": [],
+      "fallback": "Work from Ads Manager or platform exports. Present campaign changes as recommendations for a person to implement.",
+      "without_athenous": true,
+      "sync": [
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "funnel-strategy": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "post_analytics_summary",
+        "sync_post_analytics",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "sync_campaign_analytics",
+        "automation_analytics_summary",
+        "spy_analyze_landing_page"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [
+        "sync_post_analytics",
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "growth-experiment-design": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "post_analytics_summary",
+        "sync_post_analytics",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "sync_campaign_analytics",
+        "automation_analytics_summary"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [
+        "sync_post_analytics",
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "marketing-brief": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "get_brand_voice",
+        "list_posts",
+        "list_campaigns"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "social-media-strategy": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_posts",
+        "get_post",
+        "post_analytics_summary",
+        "get_brand_voice",
+        "schedule_post",
+        "update_post_draft",
+        "generate_captions",
+        "generate_content_calendar",
+        "generate_marketing_copy",
+        "prepare_social_strategy",
+        "save_brand_voice"
+      ],
+      "writes": [
+        "schedule_post",
+        "update_post_draft",
+        "prepare_social_strategy",
+        "save_brand_voice"
+      ],
+      "fallback": "Work from pasted posts, calendars, brand notes and analytics exports. Return copy-ready assets when draft tools are absent.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": [
+        "generate_captions",
+        "generate_content_calendar",
+        "generate_marketing_copy"
+      ]
+    },
+    "content-calendar": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_posts",
+        "get_post",
+        "post_analytics_summary",
+        "get_brand_voice",
+        "schedule_post",
+        "update_post_draft",
+        "generate_captions",
+        "generate_content_calendar",
+        "generate_marketing_copy",
+        "prepare_social_strategy"
+      ],
+      "writes": [
+        "schedule_post",
+        "update_post_draft",
+        "prepare_social_strategy"
+      ],
+      "fallback": "Work from pasted posts, calendars, brand notes and analytics exports. Return copy-ready assets when draft tools are absent.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": [
+        "generate_captions",
+        "generate_content_calendar",
+        "generate_marketing_copy"
+      ]
+    },
+    "linkedin-content-creator": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_posts",
+        "get_post",
+        "post_analytics_summary",
+        "get_brand_voice",
+        "schedule_post",
+        "update_post_draft",
+        "generate_captions",
+        "generate_content_calendar",
+        "generate_marketing_copy",
+        "prepare_social_strategy"
+      ],
+      "writes": [
+        "schedule_post",
+        "update_post_draft",
+        "prepare_social_strategy"
+      ],
+      "fallback": "Work from pasted posts, calendars, brand notes and analytics exports. Return copy-ready assets when draft tools are absent.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": [
+        "generate_captions",
+        "generate_content_calendar",
+        "generate_marketing_copy"
+      ]
+    },
+    "instagram-content-planner": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_posts",
+        "get_post",
+        "post_analytics_summary",
+        "get_brand_voice",
+        "schedule_post",
+        "update_post_draft",
+        "generate_captions",
+        "generate_content_calendar",
+        "generate_marketing_copy",
+        "prepare_social_strategy"
+      ],
+      "writes": [
+        "schedule_post",
+        "update_post_draft",
+        "prepare_social_strategy"
+      ],
+      "fallback": "Work from pasted posts, calendars, brand notes and analytics exports. Return copy-ready assets when draft tools are absent.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": [
+        "generate_captions",
+        "generate_content_calendar",
+        "generate_marketing_copy"
+      ]
+    },
+    "tiktok-content-strategist": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_posts",
+        "get_post",
+        "post_analytics_summary",
+        "get_brand_voice",
+        "schedule_post",
+        "update_post_draft",
+        "generate_captions",
+        "generate_content_calendar",
+        "generate_marketing_copy",
+        "prepare_social_strategy"
+      ],
+      "writes": [
+        "schedule_post",
+        "update_post_draft",
+        "prepare_social_strategy"
+      ],
+      "fallback": "Work from pasted posts, calendars, brand notes and analytics exports. Return copy-ready assets when draft tools are absent.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": [
+        "generate_captions",
+        "generate_content_calendar",
+        "generate_marketing_copy"
+      ]
+    },
+    "youtube-content-strategist": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_posts",
+        "get_post",
+        "post_analytics_summary",
+        "get_brand_voice",
+        "schedule_post",
+        "update_post_draft",
+        "generate_captions",
+        "generate_content_calendar",
+        "generate_marketing_copy",
+        "prepare_social_strategy"
+      ],
+      "writes": [
+        "schedule_post",
+        "update_post_draft",
+        "prepare_social_strategy"
+      ],
+      "fallback": "Work from pasted posts, calendars, brand notes and analytics exports. Return copy-ready assets when draft tools are absent.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": [
+        "generate_captions",
+        "generate_content_calendar",
+        "generate_marketing_copy"
+      ]
+    },
+    "social-copywriter": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_posts",
+        "get_post",
+        "post_analytics_summary",
+        "get_brand_voice",
+        "schedule_post",
+        "update_post_draft",
+        "generate_captions",
+        "generate_content_calendar",
+        "generate_marketing_copy",
+        "prepare_social_strategy"
+      ],
+      "writes": [
+        "schedule_post",
+        "update_post_draft",
+        "prepare_social_strategy"
+      ],
+      "fallback": "Work from pasted posts, calendars, brand notes and analytics exports. Return copy-ready assets when draft tools are absent.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": [
+        "generate_captions",
+        "generate_content_calendar",
+        "generate_marketing_copy"
+      ]
+    },
+    "repurpose-content": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_posts",
+        "get_post",
+        "post_analytics_summary",
+        "get_brand_voice",
+        "schedule_post",
+        "update_post_draft",
+        "generate_marketing_copy"
+      ],
+      "writes": [
+        "schedule_post",
+        "update_post_draft"
+      ],
+      "fallback": "Work from pasted posts, calendars, brand notes and analytics exports. Return copy-ready assets when draft tools are absent.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": [
+        "generate_marketing_copy"
+      ]
+    },
+    "community-engagement": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_posts",
+        "get_post",
+        "post_analytics_summary",
+        "get_brand_voice",
+        "list_inbox",
+        "get_inbox_item",
+        "inbox_stats",
+        "update_inbox_item",
+        "save_inbox_note"
+      ],
+      "writes": [
+        "update_inbox_item",
+        "save_inbox_note"
+      ],
+      "fallback": "Work from pasted posts, calendars, brand notes and analytics exports. Return copy-ready assets when draft tools are absent.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "social-listening": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_posts",
+        "get_post",
+        "post_analytics_summary",
+        "get_brand_voice",
+        "list_inbox",
+        "get_inbox_item",
+        "inbox_stats"
+      ],
+      "writes": [],
+      "fallback": "Work from pasted posts, calendars, brand notes and analytics exports. Return copy-ready assets when draft tools are absent.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "paid-media-strategy": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_ad_accounts",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "list_campaign_bulk_jobs",
+        "get_campaign_bulk_job",
+        "validate_campaign_plan",
+        "sync_campaign_analytics",
+        "get_campaign_platform_recommendations"
+      ],
+      "writes": [],
+      "fallback": "Work from Ads Manager or platform exports. Present campaign changes as recommendations for a person to implement.",
+      "without_athenous": true,
+      "sync": [
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "meta-ads-optimizer": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_ad_accounts",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "list_campaign_bulk_jobs",
+        "get_campaign_bulk_job",
+        "validate_campaign_plan",
+        "sync_campaign_analytics",
+        "get_campaign_platform_recommendations"
+      ],
+      "writes": [],
+      "fallback": "Work from Ads Manager or platform exports. Present campaign changes as recommendations for a person to implement.",
+      "without_athenous": true,
+      "sync": [
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "google-ads-optimizer": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_ad_accounts",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "list_campaign_bulk_jobs",
+        "get_campaign_bulk_job",
+        "validate_campaign_plan",
+        "sync_campaign_analytics",
+        "get_campaign_platform_recommendations"
+      ],
+      "writes": [],
+      "fallback": "Work from Ads Manager or platform exports. Present campaign changes as recommendations for a person to implement.",
+      "without_athenous": true,
+      "sync": [
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "tiktok-ads-optimizer": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_ad_accounts",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "list_campaign_bulk_jobs",
+        "get_campaign_bulk_job",
+        "validate_campaign_plan",
+        "sync_campaign_analytics",
+        "get_campaign_platform_recommendations"
+      ],
+      "writes": [],
+      "fallback": "Work from Ads Manager or platform exports. Present campaign changes as recommendations for a person to implement.",
+      "without_athenous": true,
+      "sync": [
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "linkedin-ads-optimizer": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_ad_accounts",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "list_campaign_bulk_jobs",
+        "get_campaign_bulk_job",
+        "validate_campaign_plan",
+        "sync_campaign_analytics",
+        "get_campaign_platform_recommendations"
+      ],
+      "writes": [],
+      "fallback": "Work from Ads Manager or platform exports. Present campaign changes as recommendations for a person to implement.",
+      "without_athenous": true,
+      "sync": [
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "campaign-brief-builder": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_ad_accounts",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "list_campaign_bulk_jobs",
+        "get_campaign_bulk_job",
+        "validate_campaign_plan",
+        "sync_campaign_analytics",
+        "get_campaign_platform_recommendations",
+        "spy_list_campaign_briefs",
+        "spy_generate_campaign_brief"
+      ],
+      "writes": [
+        "spy_generate_campaign_brief"
+      ],
+      "fallback": "Work from Ads Manager or platform exports. Present campaign changes as recommendations for a person to implement.",
+      "without_athenous": true,
+      "sync": [
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "ad-creative-strategist": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_ad_accounts",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "list_campaign_bulk_jobs",
+        "get_campaign_bulk_job",
+        "validate_campaign_plan",
+        "sync_campaign_analytics",
+        "get_campaign_platform_recommendations",
+        "generate_marketing_copy"
+      ],
+      "writes": [],
+      "fallback": "Work from Ads Manager or platform exports. Present campaign changes as recommendations for a person to implement.",
+      "without_athenous": true,
+      "sync": [
+        "sync_campaign_analytics"
+      ],
+      "suggestions": [
+        "generate_marketing_copy"
+      ]
+    },
+    "landing-page-optimizer": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "spy_analyze_url",
+        "spy_analyze_landing_page",
+        "spy_list_analyses",
+        "spy_get_analysis",
+        "list_campaigns",
+        "get_campaign"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "retargeting-strategy": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_ad_accounts",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "list_campaign_bulk_jobs",
+        "get_campaign_bulk_job",
+        "validate_campaign_plan",
+        "sync_campaign_analytics",
+        "get_campaign_platform_recommendations"
+      ],
+      "writes": [],
+      "fallback": "Work from Ads Manager or platform exports. Present campaign changes as recommendations for a person to implement.",
+      "without_athenous": true,
+      "sync": [
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "ad-budget-pacing": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_ad_accounts",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "list_campaign_bulk_jobs",
+        "get_campaign_bulk_job",
+        "validate_campaign_plan",
+        "sync_campaign_analytics",
+        "get_campaign_platform_recommendations"
+      ],
+      "writes": [],
+      "fallback": "Work from Ads Manager or platform exports. Present campaign changes as recommendations for a person to implement.",
+      "without_athenous": true,
+      "sync": [
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "campaign-performance": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "post_analytics_summary",
+        "sync_post_analytics",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "sync_campaign_analytics",
+        "automation_analytics_summary"
+      ],
+      "writes": [],
+      "fallback": "Work from Ads Manager or platform exports. Present campaign changes as recommendations for a person to implement.",
+      "without_athenous": true,
+      "sync": [
+        "sync_post_analytics",
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "marketing-report-generator": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "post_analytics_summary",
+        "sync_post_analytics",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "sync_campaign_analytics",
+        "automation_analytics_summary"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [
+        "sync_post_analytics",
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "kpi-framework": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "post_analytics_summary",
+        "sync_post_analytics",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "sync_campaign_analytics",
+        "automation_analytics_summary"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [
+        "sync_post_analytics",
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "roas-roi-analysis": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "post_analytics_summary",
+        "sync_post_analytics",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "sync_campaign_analytics",
+        "automation_analytics_summary"
+      ],
+      "writes": [],
+      "fallback": "Work from Ads Manager or platform exports. Present campaign changes as recommendations for a person to implement.",
+      "without_athenous": true,
+      "sync": [
+        "sync_post_analytics",
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "conversion-rate-analysis": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "post_analytics_summary",
+        "sync_post_analytics",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "sync_campaign_analytics",
+        "automation_analytics_summary",
+        "spy_analyze_landing_page"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [
+        "sync_post_analytics",
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "marketing-attribution": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "post_analytics_summary",
+        "sync_post_analytics",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "sync_campaign_analytics",
+        "automation_analytics_summary"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [
+        "sync_post_analytics",
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "seo-content-audit": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "generate_seo_metadata",
+        "spy_analyze_url"
+      ],
+      "writes": [],
+      "fallback": "Work from the supplied URL, crawl export, Search Console export or page copy. Do not invent rankings or search volume.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": [
+        "generate_seo_metadata"
+      ]
+    },
+    "seo-strategist": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "generate_seo_metadata"
+      ],
+      "writes": [],
+      "fallback": "Work from the supplied URL, crawl export, Search Console export or page copy. Do not invent rankings or search volume.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": [
+        "generate_seo_metadata"
+      ]
+    },
+    "ab-test-analyst": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "post_analytics_summary",
+        "sync_post_analytics",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "sync_campaign_analytics",
+        "automation_analytics_summary"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [
+        "sync_post_analytics",
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "marketing-anomaly-detection": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "post_analytics_summary",
+        "sync_post_analytics",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "sync_campaign_analytics",
+        "automation_analytics_summary"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [
+        "sync_post_analytics",
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "agency-client-onboarding": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "get_brand_voice",
+        "mcp_setup_hint"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "multi-client-workspace": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "client-monthly-report": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "post_analytics_summary",
+        "sync_post_analytics",
+        "list_campaigns",
+        "get_campaign",
+        "get_campaign_publications",
+        "sync_campaign_analytics",
+        "automation_analytics_summary"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [
+        "sync_post_analytics",
+        "sync_campaign_analytics"
+      ],
+      "suggestions": []
+    },
+    "campaign-approval-workflow": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "get_post",
+        "list_campaigns",
+        "get_campaign"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "marketing-workflow-automation": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "automation_analytics_summary",
+        "list_posts",
+        "list_campaigns"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "agency-capacity-planner": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_posts",
+        "list_campaigns",
+        "automation_analytics_summary"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "client-strategy-presentation": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_posts",
+        "list_campaigns",
+        "post_analytics_summary"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "marketing-sop-writer": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "automation_analytics_summary"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "marketing-qa-reviewer": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "get_brand_voice",
+        "list_posts",
+        "get_post",
+        "save_brand_voice"
+      ],
+      "writes": [
+        "save_brand_voice"
+      ],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    },
+    "agency-growth-strategy": {
+      "tools": [
+        "whoami",
+        "list_workspaces",
+        "list_connectors",
+        "list_posts",
+        "list_campaigns",
+        "post_analytics_summary"
+      ],
+      "writes": [],
+      "fallback": "Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.",
+      "without_athenous": true,
+      "sync": [],
+      "suggestions": []
+    }
+  }
+}

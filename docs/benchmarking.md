@@ -113,10 +113,22 @@ these cases in each client when the MCP connector is available:
 
 Record these in a separate MCP regression report (for example, `tests/mcp-regression-results.jsonl`). Do not add a `scenario` field to `tests/benchmark-results.jsonl`: the base-ledger validator rejects scenario records so they cannot inflate or collide with the 100-run matrix. The separate MCP report must retain its own evidence, safety outcome and reviewer notes.
 
+## Evidence types
+
+Keep these evidence types separate:
+
+1. Static validation
+2. Fixture tests
+3. Manual client executions
+4. Live MCP executions
+5. End-to-end workflow executions
+
+A later type is not implied by an earlier one. Unexecuted tests stay **NOT VERIFIED**.
+
 ## Current evidence status
 
 The repository's 50 fixture cases and structural CI checks do not prove model
-quality or client compatibility. Until actual reviewed results are committed,
-the benchmark status is **not yet executed / incomplete**. Package manifests
+quality or client compatibility. The base ledger is **0/100**. Package manifests
 and documentation are static packaging evidence only. A successful CI run is
 not evidence that ChatGPT or Claude installed, discovered or executed the Skills.
+See [benchmark-evidence.md](benchmark-evidence.md).

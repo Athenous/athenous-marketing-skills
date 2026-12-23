@@ -61,6 +61,7 @@ The public reference and `hosted-mcp-tools.json` document the 52-tool hosted OAu
 
 - A 23 December 2026 ChatGPT GPT-6 session exposed 48 tools. That capture is preserved in [the ChatGPT runtime inventory](../tests/runtime-inventories/chatgpt-2026-12-23.json). It included inbox and extra Spy tools, and it did not include `validate_campaign_plan` or the three optional Lab generation tools.
 - A later 23 December 2026 Cursor hosted OAuth session exposed all 52 documented tools. That capture is preserved in [the Cursor runtime inventory](../tests/runtime-inventories/cursor-hosted-2026-12-23.json).
+- A second Cursor hosted session the same day again exposed the 52 documented tools. See [the quality-pass inventory](../tests/runtime-inventories/cursor-hosted-2026-12-23-quality.json) and [smoke-test report](cursor-hosted-mcp-smoke-test-2026-12-23-quality.md).
 
 These are session observations, not a guarantee that every client, account, plan or consent grant receives the same tools. Skills must discover the tools listed in the current session.
 
