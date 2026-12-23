@@ -5,7 +5,7 @@
 
 ## Secrets and credentials
 
-- No API keys, OAuth tokens, private keys or `.env` files are committed.
+- No API keys, OAuth tokens, private keys or `.env` files are committed. CI scans workflow files and rejects committed environment files.
 - `mcp_setup_hint` documentation states that the tool does not return a key.
 - Smoke-test artifacts omit emails, workspace IDs, connector IDs, post bodies and account metrics.
 
