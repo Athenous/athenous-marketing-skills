@@ -301,7 +301,8 @@ def main() -> int:
         selected = [
             "whoami", "list_workspaces", "list_connectors", "list_ad_accounts",
             "list_posts", "post_analytics_summary", "automation_analytics_summary",
-            "list_campaigns", "list_inbox", "spy_list_analyses", "get_brand_voice",
+            "list_campaigns", "list_campaign_bulk_jobs", "get_campaign_bulk_job",
+            "list_inbox", "spy_list_analyses", "get_brand_voice",
         ]
         workspace_observations = []
         for name in selected:
@@ -324,6 +325,10 @@ def main() -> int:
                 text_value = result_text(result)
                 status = "fail" if is_error else "pass"
                 detail = "tool returned an MCP error" if is_error else "read completed"
+                error_category = classify_tool_error(Exception(text_value)) if is_error else None
+                if is_error and error_category == "permission_denied":
+                    status = "skip"
+                    detail = "read requires a permission or consent not granted to this identity"
                 if name == "get_brand_voice" and not is_error:
                     lowered = text_value.lower()
                     if any(marker in lowered for marker in BRAND_VOICE_MISSING_MARKERS):
@@ -340,6 +345,7 @@ def main() -> int:
                 report["operations"].append({
                     "tool": name, "status": status, "latency_ms": round((time.monotonic() - started) * 1000),
                     "detail": detail,
+                    **({"error_category": error_category} if error_category else {}),
                 })
             except Exception as exc:  # report categories, never raw server payloads
                 report["operations"].append({
@@ -361,6 +367,15 @@ def main() -> int:
                 "status": "not_tested",
                 "reason": "set ATHENOUS_EXPECTED_WORKSPACE_ID to verify the workspace bound to this OAuth grant",
             }
+
+        # Summarize health signals without retaining customer identifiers or payloads.
+        connector_reads = [item for item in report["operations"] if item.get("tool") == "list_connectors" and item.get("status") == "pass"]
+        bulk_reads = [item for item in report["operations"] if item.get("tool") in ("list_campaign_bulk_jobs", "get_campaign_bulk_job") and item.get("status") == "pass"]
+        report["workspace_health_signals"] = {
+            "connector_inventory_read": bool(connector_reads),
+            "bulk_job_inventory_read": bool(bulk_reads),
+            "note": "Detailed connector states and job diagnostics must be reviewed in the authorized workspace; this public-safe report intentionally omits raw records and IDs.",
+        }
 
         permission_tool = os.getenv("ATHENOUS_PERMISSION_PROBE_TOOL", "")
         if permission_tool:
