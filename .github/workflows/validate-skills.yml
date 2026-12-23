@@ -61,6 +61,18 @@ jobs:
       - name: Validate documented hosted MCP inventory
         run: python tests/validate_mcp_inventory.py
 
+      - name: Validate per-Skill hosted tool maps
+        run: python tests/validate_skill_capabilities.py
+
+      - name: Validate security, privacy and license checks
+        run: python tests/validate_security.py
+
+      - name: Validate required documentation and links
+        run: python tests/validate_docs.py
+
+      - name: Validate sanitized MCP smoke-test ledgers
+        run: python tests/validate_smoke_evidence.py
+
       - name: Test benchmark evidence validator regressions
         run: python -m unittest discover -s tests -p 'test_*.py'
 
