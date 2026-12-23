@@ -1,11 +1,11 @@
 {
-  "name": "athenous-skills",
+  "name": "athenous-marketing-skills",
   "owner": {
     "name": "Athenous"
   },
   "metadata": {
     "description": "Practical AI marketing Skills for agencies, marketers and campaign managers.",
-    "version": "0.3.0"
+    "version": "1.0.0"
   },
   "plugins": [
     {

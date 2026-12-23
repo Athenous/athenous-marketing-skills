@@ -1,0 +1,192 @@
+{
+  "ab-test-analyst": [
+    "Experiment readout: hypothesis, variants, primary metric and guardrails",
+    "Effect size and uncertainty with sample-size limitations",
+    "Decision: ship, iterate or continue; next test"
+  ],
+  "ad-budget-pacing": [
+    "Planned vs actual spend and variance table",
+    "End-of-period forecast with assumptions",
+    "Intervention queue with spend limits and approval gates"
+  ],
+  "ad-creative-strategist": [
+    "Creative concept matrix: audience, angle, hook and format",
+    "Production-ready briefs with copy and asset requirements",
+    "Test plan with success metrics and fatigue signals"
+  ],
+  "agency-capacity-planner": [
+    "Capacity table by role, available hours and commitments",
+    "Demand forecast with utilization assumptions",
+    "Staffing scenarios and bottleneck mitigation"
+  ],
+  "agency-client-onboarding": [
+    "Client intake checklist with owners and dependencies",
+    "Kickoff agenda and access-request inventory",
+    "30-day milestones and acceptance criteria"
+  ],
+  "go-to-market-plan": [
+    "Segment and positioning hypotheses",
+    "Launch sequence with channel owners and dependencies",
+    "Milestones, budget assumptions and success metrics"
+  ],
+  "google-ads-optimizer": [
+    "Campaign and search-term performance diagnosis",
+    "Keyword, negative keyword and ad-copy recommendations",
+    "Budget and bidding test plan requiring approval"
+  ],
+  "growth-experiment-design": [
+    "Hypothesis and experiment design card",
+    "Primary metric, guardrails and sample assumptions",
+    "Execution timeline and decision rules"
+  ],
+  "ideal-customer-profile": [
+    "Segment comparison with fit criteria",
+    "ICP profile with buying triggers and exclusions",
+    "Qualification questions and validation plan"
+  ],
+  "instagram-content-planner": [
+    "Instagram content pillars and format mix",
+    "Reel, carousel and story concepts with hooks",
+    "Production calendar and engagement metrics"
+  ],
+  "kpi-framework": [
+    "KPI tree connecting outcomes to drivers",
+    "Metric dictionary with formulas and sources",
+    "Reporting cadence, owners and target assumptions"
+  ],
+  "landing-page-optimizer": [
+    "Page audit by section and visitor intent",
+    "Prioritized copy and UX changes with rationale",
+    "Test variants and conversion measurement plan"
+  ],
+  "linkedin-ads-optimizer": [
+    "Audience and campaign performance scorecard",
+    "Creative, targeting and lead-quality hypotheses",
+    "Prioritized tests with budget and approval limits"
+  ],
+  "linkedin-content-creator": [
+    "Post drafts with hooks, body and CTA",
+    "Audience and content-angle rationale",
+    "Publishing checklist and engagement follow-up"
+  ],
+  "marketing-anomaly-detection": [
+    "Anomaly register with baseline and observed deviation",
+    "Data-quality checks and alternative explanations",
+    "Investigation priorities and escalation criteria"
+  ],
+  "marketing-attribution": [
+    "Attribution model comparison and assumptions",
+    "Channel contribution table with data limitations",
+    "Measurement improvements and validation tests"
+  ],
+  "marketing-audit": [
+    "Audit inventory with evidence and coverage",
+    "Gap register ranked by impact and confidence",
+    "Remediation roadmap with owners and dependencies"
+  ],
+  "marketing-brief": [
+    "Brief with problem, audience, proposition and objective",
+    "Deliverables and acceptance criteria",
+    "Timeline, budget assumptions and approval owners"
+  ],
+  "marketing-budget-planner": [
+    "Budget allocation table by channel and period",
+    "Scenario comparison with assumptions",
+    "Pacing rules and approval checkpoints"
+  ],
+  "marketing-qa-reviewer": [
+    "Review checklist with pass, fail or unknown status",
+    "Issue log with severity and evidence",
+    "Corrected assets and release decision criteria"
+  ],
+  "marketing-report-generator": [
+    "Report summary with period and data coverage",
+    "KPI tables with formulas and comparisons",
+    "Insights, limitations and prioritized actions"
+  ],
+  "marketing-sop-writer": [
+    "SOP with trigger, inputs, owners and prerequisites",
+    "Numbered procedure with exception handling",
+    "Quality checklist and revision ownership"
+  ],
+  "marketing-strategy": [
+    "Situation and audience assessment",
+    "Strategic choices and channel priorities",
+    "90-day execution plan with KPIs and owners"
+  ],
+  "marketing-workflow-automation": [
+    "Current and proposed workflow maps",
+    "Trigger, action and exception specification",
+    "Human approval points and measurement plan"
+  ],
+  "meta-ads-optimizer": [
+    "Campaign and creative performance scorecard",
+    "Audience and creative fatigue hypotheses",
+    "Controlled test plan with spend guardrails"
+  ],
+  "multi-client-workspace": [
+    "Client workspace and ownership matrix",
+    "Access and separation checklist",
+    "Cross-client reporting and handoff workflow"
+  ],
+  "paid-media-strategy": [
+    "Channel allocation and audience strategy",
+    "Campaign structure and creative requirements",
+    "Measurement plan and budget scenarios"
+  ],
+  "repurpose-content": [
+    "Source asset inventory and reuse rights",
+    "Channel-native derivative drafts",
+    "Distribution sequence and production checklist"
+  ],
+  "retargeting-strategy": [
+    "Audience segments and exclusion rules",
+    "Sequence of messages and creative concepts",
+    "Frequency, consent and measurement checks"
+  ],
+  "roas-roi-analysis": [
+    "Revenue, spend and margin input table",
+    "ROAS and ROI calculations with formulas",
+    "Sensitivity analysis and attribution limitations"
+  ],
+  "seo-content-audit": [
+    "URL inventory with search intent and performance",
+    "Keep, update, consolidate or remove recommendations",
+    "Prioritized refresh briefs and measurement plan"
+  ],
+  "seo-strategist": [
+    "Topic clusters mapped to search intent and funnel",
+    "Page priorities and content briefs with internal links",
+    "Technical backlog, authority plan and KPI roadmap"
+  ],
+  "social-copywriter": [
+    "Channel-native copy variants with hooks and CTAs",
+    "Voice and claims review notes",
+    "Recommended variant and testing hypothesis"
+  ],
+  "social-listening": [
+    "Listening query and source coverage plan",
+    "Theme and sentiment summary with evidence limits",
+    "Response opportunities and escalation guidance"
+  ],
+  "social-media-strategy": [
+    "Platform role matrix and audience promise",
+    "Content pillars, cadence and production workflow",
+    "Community rules, KPI tree and 90-day roadmap"
+  ],
+  "tiktok-ads-optimizer": [
+    "Campaign and creative performance scorecard",
+    "Hook and video test concepts",
+    "Optimization queue with spend guardrails"
+  ],
+  "tiktok-content-strategist": [
+    "Native video concepts with hooks and shot lists",
+    "Scripts with timing, captions and CTA",
+    "Production calendar and retention metrics"
+  ],
+  "youtube-content-strategist": [
+    "Audience and search-intent topic map",
+    "Video briefs with titles, thumbnails and structure",
+    "Release cadence and retention measurement plan"
+  ]
+}

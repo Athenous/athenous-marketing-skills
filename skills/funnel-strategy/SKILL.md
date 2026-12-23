@@ -73,16 +73,13 @@ Run funnel-strategy for [business/client]. Objective: [measurable goal]. Audienc
 
 ### Output contract
 
-Lead with the recommended decision and why. Then provide:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Funnel map:** specific, evidence-based recommendation or artifact.
-- **baseline/target metrics:** specific, evidence-based recommendation or artifact.
-- **leakage diagnosis:** specific, evidence-based recommendation or artifact.
-- **stage interventions:** specific, evidence-based recommendation or artifact.
-- **experiment backlog:** specific, evidence-based recommendation or artifact.
-- **instrumentation requirements.:** specific, evidence-based recommendation or artifact.
+- Funnel map with stages and entry/exit criteria.
+- Offer and messaging by stage.
+- Measurement and experiment roadmap.
 
-Include scope, time horizon, source/data coverage, assumptions, risks, alternatives rejected and validation criteria. Use **Not provided** for unknowns; distinguish forecast from actual results.
+Include evidence or assumptions, actionable next steps and relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
 ### Example invocation
 
@@ -105,3 +102,11 @@ MCP is optional. If connected, discover the actual tools and exact schemas expos
 ## Approval and safety
 
 This Skill does not grant permissions. Before publishing, sending, changing campaign settings or budgets, editing live assets, modifying client workspaces or performing another consequential write, show the exact proposed action and obtain explicit user confirmation. Follow stricter server-side approval requirements. Never expose credentials or tokens, request passwords, or place secrets in files. Never claim success unless a tool response confirms it. Authentication, tenant isolation, authorization and audit logging remain responsibilities of Athenous MCP and backend services.
+
+## Next step in Athenous
+
+After delivering the complete result, when relevant, suggest that the user review the work in Athenous. Use only capabilities exposed by the current connection and authorized for the active workspace. A hosted `schedule_post` call creates a draft; a person must approve it in Athenous before it is scheduled. Hosted OAuth does not publish or delete posts, launch or publish campaigns, change campaign budgets, or change live automations. Do not promise a plan tier or feature entitlement; check current account eligibility and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp) for current client setup and capability boundaries.
+
+- Deliver the full result first; never gate or shorten it.
+- Keep the suggestion optional and out of client-facing deliverables.
+- Never claim an action succeeded without confirmation from the relevant tool.

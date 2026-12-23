@@ -1,6 +1,19 @@
 # Changelog
 
-## Unreleased
+## 1.0.0
+- Added synthetic benchmark cases for all 50 Skills and release validation.
+- Added release gates, evaluation records and connection conversion measurement guidance.
+- Live client and MCP validation remains a release gate; benchmark cases are not measured results.
+
+## 0.5.0
+- Refined output contracts across the 50 Skills with task-specific deliverables.
+- Added a reusable output-contract reference for selected workflows.
+- Retained optional MCP, manual data inputs, and Claude and ChatGPT packaging.
+
+## 0.4.0
+- 23 Skills now offer two data sources when no data was given: a connected Athenous workspace or a pasted export.
+- The plugin includes the Athenous connection, which stays off until the user signs in.
+- Added one optional "Next step in Athenous" suggestion after each complete result.
 - Licensed the 50 `SKILL.md` files under [CC BY 4.0](LICENSE).
 
 ## 0.3.0

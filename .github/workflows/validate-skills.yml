@@ -28,3 +28,44 @@ jobs:
           if errors: print("\n".join(errors)); sys.exit(1)
           print("Validated 50 Skills")
           PY
+
+      - name: Validate workflow contracts and catalogue
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json, sys
+          catalogue = json.loads(Path("catalogue.json").read_text())
+          names = catalogue["skills"]
+          actual = {p.parent.name for p in Path("skills").glob("*/SKILL.md")}
+          errors = []
+          if len(names) != 50 or set(names) != actual:
+              errors.append("Catalogue must list each of the 50 Skills exactly once")
+          for name in sorted(actual):
+              text = Path("skills", name, "SKILL.md").read_text()
+              for label, alternatives in {
+                  "workflow": ("## Specialized workflow", "## Workflow"),
+                  "output contract": ("## Output contract",),
+                  "MCP guidance": ("## Athenous MCP usage", "## Athenous MCP and data access"),
+              }.items():
+                  if not any(heading in text for heading in alternatives):
+                      errors.append(f"{name}: missing {label}")
+          if errors:
+              print("\n".join(errors))
+              sys.exit(1)
+          print("Validated catalogue and workflow contracts")
+          PY
+
+      - name: Validate release metadata and benchmark fixture coverage
+        run: python tests/validate_release.py
+
+      - name: Validate documented hosted MCP inventory
+        run: python tests/validate_mcp_inventory.py
+
+      - name: Test benchmark evidence validator regressions
+        run: python -m unittest discover -s tests -p 'test_*.py'
+
+      - name: Validate sanitized ChatGPT compatibility evidence
+        run: python tests/validate_chatgpt_evidence.py
+
+      - name: Validate real-client benchmark evidence ledger (coverage reported separately)
+        run: python tests/validate_benchmark_evidence.py

@@ -1,0 +1,66 @@
+# Athenous MCP capability matrix
+
+**Source of truth:** [Athenous MCP reference](https://developers.athenous.io/mcp). Reviewed 23 December 2026. Runtime discovery, workspace binding, scopes, role and plan remain authoritative.
+
+This repository documents Skills and their safe use; it does not grant Athenous access. A Skill must discover the tools and schemas exposed in the current client session and must fall back to user-provided exports when needed.
+
+## Hosted OAuth server
+
+The hosted server at `https://mcp.athenous.io/mcp` uses OAuth. It does not accept API keys.
+
+| Capability | Hosted OAuth behavior | Guardrail |
+|---|---|---|
+| Identity and workspace | `whoami`, `list_workspaces` | Use only the workspace bound to the connection. |
+| Connected sources | `list_connectors`, `list_ad_accounts` | Never expose tokens or assume an account is linked. |
+| Organic posts | `list_posts`, `get_post` | Read only. |
+| Draft creation | `schedule_post` | Creates a draft. A person approves it in Athenous; the tool does not publish. |
+| Post analytics | `sync_post_analytics`, `post_analytics_summary` | Sync/read metrics only. |
+| Automation analytics | `automation_analytics_summary` | Read-only summary. |
+| Campaigns | `list_campaigns`, `get_campaign`, `get_campaign_publications` | Read-only campaign inspection. |
+| Campaign bulk jobs | `list_campaign_bulk_jobs`, `get_campaign_bulk_job` | Read-only; does not publish, retry or spend. |
+| Campaign analytics | `sync_campaign_analytics` | Pulls supported metrics. |
+| Platform recommendations | `get_campaign_platform_recommendations` | Read-only; live recommendations are documented for Meta, Google Ads, YouTube and OpenAI Ads. Other networks may return `live: false`. |
+| Brand voice | `get_brand_voice`, `save_brand_voice` | Save is a confirmed metadata write and subject to permission/plan limits. |
+| Captions and social strategy | `generate_captions`, `prepare_social_strategy` | Caption generation does not create a post; confirmed social-strategy batches may save drafts. No publishing. |
+| Athenous Spy | `spy_list_analyses`, `spy_get_analysis`, `spy_analyze_url`, `spy_analyze_landing_page`, `spy_save_analysis`, `spy_list_watchlists`, `spy_get_watchlist_activity`, `spy_create_watchlist`, `spy_list_adapters`, `spy_compare_analyses`, `spy_list_reports`, `spy_create_report`, `spy_list_campaign_briefs`, `spy_generate_campaign_brief` | Public-URL analysis and confirmed saves/reports/briefs, subject to availability and permissions. Do not invent unavailable ad-library metrics. |
+| Setup | `mcp_setup_hint` | Setup guidance; does not return credentials. |
+
+### Hosted OAuth operations that are not available
+
+A connected hosted assistant cannot:
+
+- approve or publish an organic post;
+- delete an organic post;
+- launch or publish an ad campaign;
+- delete campaigns;
+- change campaign status or budgets;
+- import or export campaigns;
+- cancel or retry campaign bulk jobs;
+- change a live automation.
+
+Do not write Skill copy that implies hosted OAuth can perform these operations. Campaign plans and optimizations must be presented as recommendations for a person to implement in Athenous or the relevant platform.
+
+## Local API-key server
+
+The local server is a separate deployment and authentication mode. It uses an API key and the key's scopes. The public reference lists local-only tools including:
+
+- `delete_post`, `publish_post`;
+- `delete_campaigns`, `set_campaign_status`, `publish_campaigns`;
+- `import_campaigns`, `import_campaigns_csv`, `export_campaigns`, `export_campaigns_csv`;
+- `campaign_import_limits`, `campaign_csv_template`;
+- `cancel_campaign_bulk_job`, `retry_campaign_bulk_job`.
+
+Never describe these as available through the hosted OAuth connection. A local API-key tool is not available merely because a Skill mentions it; verify the active server, exact schema, API-key scope and user confirmation.
+
+## Runtime inventory drift
+
+The public reference page currently documents 36 hosted tool names in `hosted-mcp-tools.json`. A live ChatGPT GPT-6 session on 23 December 2026 exposed 48 tools. All 36 documented names were present, plus these 12 additional runtime tools: `list_inbox`, `get_inbox_item`, `inbox_stats`, `update_post_draft`, `update_inbox_item`, `save_inbox_note`, `spy_list_competitors`, `spy_get_competitor`, `spy_analyze_ad`, `spy_analyze_creative`, `spy_analyze_social_post`, and `spy_compare_competitors`. The sanitized observed list is preserved in [the ChatGPT runtime inventory](../tests/runtime-inventories/chatgpt-2026-12-23.json). This is evidence from one authorized session only; it does not guarantee every client, account or workspace receives the same tools. The public reference and runtime inventory should be reconciled with the MCP/backend owners before these additional tools are described as universally available.
+
+## Rules for every Skill
+
+1. Work with user-provided data without MCP.
+2. Discover runtime tools, schemas, scopes and bound workspace before using connected data.
+3. Distinguish hosted OAuth from the local API-key server.
+4. Never infer plan eligibility from a generic Skill file; ask the user to check current account requirements.
+5. Present consequential writes for explicit approval; verify tool results before claiming success.
+6. Treat a missing tool, denied permission or missing metric as unavailable—not as a zero or a successful action.

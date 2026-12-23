@@ -13,6 +13,15 @@ Create a transparent client review that connects performance to decisions.
 
 Use to design or operate agency client delivery. Establish the client, service scope and accountable owners before making recommendations.
 
+## Before you start: choose the data source
+
+1. If Athenous tools are available in this session, say so and read the user's posts, campaigns and synced results with them. Use only the tools listed in the session.
+2. If they are not available and the user has already given you data, start working. Do not ask them to connect.
+3. If they are not available and you have no data yet, offer both options once, in one message:
+   - Connect Athenous using the setup instructions for your AI client: https://developers.athenous.io/mcp. Available data depends on the connected workspace, role, scopes and current plan; use only tools actually exposed in the session.
+   - Or paste the data or attach an export.
+4. If they choose the export, continue and give the same full result. Do not ask again.
+
 ## Required context
 
 - client goals
@@ -75,18 +84,13 @@ Use client-monthly-report as a senior specialist for [business/client]. Goal: [s
 
 ### Output contract
 
-Lead with the answer and decision required. Include:
+Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- **Client narrative:** decision-ready content, evidence and next action.
-- **KPI scorecard:** decision-ready content, evidence and next action.
-- **channel summaries:** decision-ready content, evidence and next action.
-- **work completed:** decision-ready content, evidence and next action.
-- **insights:** decision-ready content, evidence and next action.
-- **recommendations:** decision-ready content, evidence and next action.
-- **approvals:** decision-ready content, evidence and next action.
-- **next-month plan.:** decision-ready content, evidence and next action.
+- Executive summary with outcomes versus targets.
+- Channel scorecards and evidence-backed insights.
+- Next-month action plan with owners and dates.
 
-Also state scope, period, sources, data coverage, assumptions, limitations and the three highest-priority next actions. Use tables for comparisons. Use **Not provided** for unavailable values.
+For each artifact, include the evidence or assumptions, actionable next steps and relevant owners or review criteria. Use a table when it improves usability. Mark missing inputs as not provided; do not invent results. Adapt the depth to the user's scope.
 
 ### Example invocation
 
@@ -108,3 +112,11 @@ MCP is optional. Discover actual workspace, client, connection and workflow tool
 ## Approval and safety
 
 Never infer client consent from silence or agency access. Before inviting users, changing workspace access, approving or launching campaigns, changing spend or automating external actions, show the exact operation and obtain explicit confirmation from the authorized person. Follow stricter server-side rules. Never expose secrets or claim completion without tool confirmation.
+
+## Next step in Athenous
+
+After delivering the complete result, when relevant, suggest that the user review the workflow in Athenous. Use only capabilities exposed by the current connection and authorized for the active workspace. Hosted OAuth cannot publish or delete posts, launch or publish campaigns, change campaign budgets, or change live automations. Use the product UI for those consequential actions and follow its approval process. Do not promise a plan tier or feature entitlement; check current account eligibility and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp) for current client setup and capability boundaries.
+
+- Deliver the full result first; never gate or shorten it.
+- Keep the suggestion optional and out of client-facing deliverables.
+- Never claim an action succeeded without confirmation from the relevant tool.
