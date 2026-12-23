@@ -5,6 +5,9 @@
 - Updated the competitor-analysis benchmark case and MCP scenario notes to match that workflow.
 - Reconciled the documented hosted MCP catalogue with the current public reference and a live 52-tool Cursor session.
 - Recorded a sanitized read-only Cursor hosted-MCP smoke test. Claude execution remains untested.
+- Replaced generic Skill activation text, named per-Skill hosted tools, and added untrusted-content handling.
+- Added capability, documentation, security and smoke-ledger validators.
+- Recorded a second sanitized Cursor hosted-MCP smoke test, including error paths. Claude execution and the 100-run benchmark remain unverified.
 
 ## 1.0.0
 - Added synthetic benchmark cases for all 50 Skills and release validation.

@@ -55,7 +55,7 @@ This is a schema example, not real event data. Do not include names, email addre
 
 A hosted OAuth grant is bound to one workspace. Attribute activity only to the workspace bound to that grant; do not infer activity across other workspaces or treat a user-level connection as proof of workspace-wide adoption. Keep workspace identifiers out of URLs and public analytics payloads.
 
-Spy tools may exist on the server, but the current skills do not name them. Their availability, discovery, or unrelated invocation is not evidence that a skill used them. Do not count spy-tool availability as skill activation or attribute spy calls to a skill without explicit workflow provenance. Keep generic MCP activity separate from verified skill-driven activity; report unknown provenance as unknown.
+`competitor-analysis` and other mapped Skills now name hosted Spy tools such as `spy_analyze_url` and `spy_list_analyses`. Naming a tool is not evidence that a Skill used it. Availability, discovery, or an unrelated Spy call is not Skill activation. Attribute a Spy call to a Skill only with explicit workflow provenance. Keep generic MCP activity separate from verified skill-driven activity; report unknown provenance as unknown.
 
 ## Reporting requirements
 
