@@ -281,9 +281,18 @@ def main() -> int:
             if not isinstance(schema, dict) or schema.get("type") != "object":
                 schema_errors.append(tool.get("name"))
                 continue
-            if not isinstance(schema.get("properties", {}), dict):
+            properties = schema.get("properties", {})
+            required = schema.get("required", [])
+            if not isinstance(properties, dict) or any(
+                not isinstance(key, str) or not key or not isinstance(value, dict)
+                for key, value in properties.items()
+            ):
                 schema_errors.append(tool.get("name"))
-            if not isinstance(schema.get("required", []), list):
+            if (
+                not isinstance(required, list)
+                or any(not isinstance(key, str) for key in required)
+                or not set(required).issubset(set(properties) if isinstance(properties, dict) else set())
+            ):
                 schema_errors.append(tool.get("name"))
         duplicates = sorted({name for name in names if names.count(name) > 1})
         report["checks"]["tool_discovery"] = {
