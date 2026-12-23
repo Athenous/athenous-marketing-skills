@@ -13,7 +13,7 @@ The product store keeps its existing event names. The issue names map as follows
 | `mcp_connection_started` | `mcp_connection_started` | A signed-in user reached the MCP consent screen | An OAuth button click alone |
 | `registration_completed` / `user_registered` | `registration_completed` | Registration successfully persisted | Registration form opened or submitted with validation errors |
 | `mcp_oauth_authorization_completed` / `mcp_connection_succeeded` | `mcp_connection_completed` | Authorization code exchanged and tokens issued | OAuth button click, consent screen opened, OAuth start, or a failed callback |
-| `mcp_first_tool_call_succeeded` | `first_task_completed` | First MCP `/v1` response 200–299 other than `GET /v1/me` | OAuth completion, tool discovery, a failed call or an unavailable tool |
+| `mcp_first_tool_call_succeeded` | `first_task_completed` | First MCP `/v1` response 200–299 other than `GET /v1/me` (current product proxy; not proof of a skill workflow) | OAuth completion, tool discovery, a failed call or an unavailable tool |
 | `mcp_draft_saved` / `mcp_first_draft_saved` | `first_draft_saved` | First MCP `POST /v1/posts` with 200–299 after the draft is committed | Draft preview, proposed text, a failed call or a post later approved/published |
 | `skill_workflow_repeated` / `skill_user_returned` | `skill_user_returned` | A later successful MCP task at least 24 hours after the first task and on a later UTC date | Page refreshes, same-day repeats, or repeated clicks |
 
@@ -47,9 +47,15 @@ This is a schema example, not real event data. Do not include names, email addre
 3. Carry that visitor through registration using the consented attribution cookie. Missing attribution must not block registration or OAuth.
 4. Emit `registration_completed` only after account creation succeeds.
 5. Emit `mcp_connection_completed` only after the authorization-code exchange and token issue succeed.
-6. Emit `first_task_completed` from the server after the first supported tool call returns success. Deduplicate by stable event key.
+6. The current product proxy emits `first_task_completed` after a successful MCP `/v1` request other than `GET /v1/me`. This is not proof of skill execution, a particular tool invocation, or first value: workspace discovery and other reads may qualify. Only report skill-specific activation when the originating skill and qualifying workflow are independently evidenced. Deduplicate by stable event key.
 7. Emit `first_draft_saved` only after `POST /v1/posts` confirms a persisted draft.
 8. If consent is denied, attribution expires or the chain cannot be joined, leave the event unattributed. Do not infer attribution.
+
+## Workspace and tool evidence
+
+A hosted OAuth grant is bound to one workspace. Attribute activity only to the workspace bound to that grant; do not infer activity across other workspaces or treat a user-level connection as proof of workspace-wide adoption. Keep workspace identifiers out of URLs and public analytics payloads.
+
+Spy tools may exist on the server, but the current skills do not name them. Their availability, discovery, or unrelated invocation is not evidence that a skill used them. Do not count spy-tool availability as skill activation or attribute spy calls to a skill without explicit workflow provenance. Keep generic MCP activity separate from verified skill-driven activity; report unknown provenance as unknown.
 
 ## Reporting requirements
 
