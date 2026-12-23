@@ -4,7 +4,7 @@ These sequences work with supplied data or authorized connected tools. They are 
 
 ## 1. Agency acquisition sprint
 1. Run `ideal-customer-profile` with your service offer, geography and client history. Select one segment and document exclusions.
-2. Run `competitor-analysis` on named alternatives; verify sources and dates.
+2. Run `competitor-analysis` on named alternatives; verify sources and dates. Do not invent spend, ROAS or conversion rates.
 3. Run `brand-positioning` with the selected segment and verified evidence.
 4. Run `funnel-strategy` to define offer, landing page, qualification and measurement.
 5. Run `growth-experiment-design` to define a two-week test and decision rules.
