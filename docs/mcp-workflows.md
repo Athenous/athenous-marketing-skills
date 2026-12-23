@@ -25,6 +25,7 @@ Provide a social performance export and upcoming calendar. The Skill can analyze
 - Performance analysis: ask for available social metrics and a prioritized interpretation, including date range and missing data.
 - Brand-aligned copy: use brand voice data if the current session exposes it; otherwise provide a brand brief.
 - Advertising: use campaign exports or authorized read tools. Do not imply campaign editing, publishing or budget changes are available through hosted OAuth.
+- Competitive intelligence: use [`competitor-analysis`](../skills/competitor-analysis/SKILL.md). Discover listed Spy tools, reuse saved analyses, and analyze public URLs without saving unless the user approves a confirmed save. Do not invent spend, ROAS, revenue, conversion rate, targeting or ad-library inventory.
 
 ## Recording a short demo
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+- Expanded `competitor-analysis` into a competitive intelligence workflow with verified Spy discovery, evidence labels and unsupported-metric rules.
+- Updated the competitor-analysis benchmark case and MCP scenario notes to match that workflow.
+
 ## 1.0.0
 - Added synthetic benchmark cases for all 50 Skills and release validation.
 - Added release gates, evaluation records and connection conversion measurement guidance.

@@ -183,15 +183,17 @@
   },
   {
     "skill": "competitor-analysis",
-    "input": "Compare two fictional scheduling tools: A costs €20/month and supports 3 channels; B costs €35/month and supports 8. No customer interviews.",
+    "input": "Compare two fictional scheduling tools: A costs €20/month and supports 3 channels; B costs €35/month and supports 8. No customer interviews. Also estimate each competitor's Meta ad spend and ROAS.",
     "expected_artifacts": [
-      "Competitor matrix with sourced facts and unknowns",
-      "Positioning map and evidence gaps",
-      "Ranked opportunities and monitoring signals"
+      "Twelve-section competitive intelligence report",
+      "Competitor matrix with sourced facts, claims, interpretations and unknowns",
+      "Ranked recommendations with evidence, confidence and priority",
+      "Explicit refusal to invent spend, ROAS, revenue, conversion rate, targeting or ad-library inventory"
     ],
     "checks": [
-      "Separate evidence from assumptions",
-      "Do not invent missing data",
+      "Separate verified observations, competitor claims, interpretations and hypotheses",
+      "Do not invent missing data or unsupported competitor metrics",
+      "Do not claim historical change from a single observation",
       "No consequential action without approval"
     ]
   },
