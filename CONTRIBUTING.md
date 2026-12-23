@@ -1,7 +1,8 @@
 # Contributing
 
 - Add one directory per Skill under `skills/`, containing `SKILL.md`.
-- Use YAML frontmatter with a lowercase hyphenated `name` matching the directory and a concise `description`.
+- Use YAML frontmatter with a lowercase hyphenated `name` matching the directory and a `description` of at most 400 characters. This is a repository limit. State what the Skill does, `Use when ...`, and `Not for ...; use other-skill`.
+- Add a request to `tests/skill-routing-cases.json` when a new or changed Skill overlaps another. See [routing tests](docs/routing-tests.md).
 - Include purpose, when to use, required inputs, workflow, output format, quality checks, and safety boundaries.
 - Map to Athenous MCP tools only after verifying exact live tool names and schemas.
 - Keep `docs/skill-mcp-map.json` aligned with each Skill's `## Athenous tools` section, including `writes`, `sync` and `suggestions`.

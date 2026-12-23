@@ -220,7 +220,7 @@ Before saving an analysis, creating a watchlist, report or brief, show the exact
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once that the user review saved Spy analyses in Athenous. Skip this if Athenous is already connected or the user declines, and keep it out of client-facing deliverables. Hosted OAuth can save drafts where supported, but cannot publish posts, launch campaigns or change budgets or live automations. Do not promise a plan tier or feature. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review saved Spy analyses in Athenous. Hosted OAuth can save an analysis, watchlist, report or brief after confirmation where supported, but cannot change posts or campaigns. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
 
 ## Connected competitive intelligence workflow
 

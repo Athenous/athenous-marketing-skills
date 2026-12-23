@@ -2,9 +2,10 @@
 
 ## Unreleased
 - Rewrote all 50 Skill descriptions to say when to use the Skill and which Skill to use instead, because clients select Skills from the description.
-- Removed the duplicated quality check from 49 Skills and shortened the repeated Athenous connection and next-step text.
-- Replaced mismatched shared quality rules in 11 Skills with rules specific to the task.
-- Added regression tests for descriptions and duplicated quality rules.
+- Removed the duplicated quality check from 49 Skills and replaced mismatched shared quality rules in 11 Skills.
+- Replaced generic Athenous text with guidance for each workflow: what its listed tools can and cannot provide, and what to use instead. Draft saving is mentioned only in the eight Skills that map `schedule_post`.
+- Corrected `community-engagement`, which offered draft saving although it only maps inbox updates and notes.
+- Added offline tests for descriptions, routing metadata, cross-references and Athenous capability text, plus a [live routing protocol](docs/routing-tests.md). Live ChatGPT and Claude routing has not been measured.
 - Expanded `competitor-analysis` into a competitive intelligence workflow with verified Spy discovery, evidence labels and unsupported-metric rules.
 - Updated the competitor-analysis benchmark case and MCP scenario notes to match that workflow.
 - Reconciled the documented hosted MCP catalogue with the current public reference and a live 52-tool Cursor session.
