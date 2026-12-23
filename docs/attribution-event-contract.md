@@ -1,6 +1,6 @@
 # Skills-to-Athenous attribution event contract
 
-**Status:** repository-side contract, mapped onto the Athenous product store. Product-side capture lives in the Athenous application. This repository does not emit those events. Keep [issue #15](https://github.com/Athenous/athenous-marketing-skills/issues/15) open until the product changes are deployed and an end-to-end test traces a real skill-originated user.
+**Status:** repository-side contract, mapped onto the Athenous product store. Product-side capture lives in the Athenous application and is deployed. Automated product tests cover registration, OAuth success and failure, first task, first draft save and return. This repository does not emit those events. Keep [issue #15](https://github.com/Athenous/athenous-marketing-skills/issues/15) open until a consented skill-originated user is traced end to end in production. `skill_value_delivered` remains unmeasured because Skill runtime is outside Athenous.
 
 ## Event names and definitions
 
@@ -69,4 +69,4 @@ Spy tools may exist on the server, but the current skills do not name them. Thei
 
 ## Implementation ownership and acceptance
 
-The GitHub Skills repository defines event names, semantics and privacy-safe examples. The registration flow, OAuth callback, MCP `/v1` request log, event storage, dashboards and attribution tests belong in the Athenous application. Keep this issue open until those product-side changes are deployed and an end-to-end test proves attribution continuity.
+The GitHub Skills repository defines event names, semantics and privacy-safe examples. The registration flow, OAuth callback, MCP `/v1` request log, event storage, dashboards and attribution tests belong in the Athenous application. Product-side capture is deployed. Keep this issue open until a production end-to-end trace of a real skill-originated user exists.
