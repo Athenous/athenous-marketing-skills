@@ -6,7 +6,7 @@ Version 1.0.0. Each linked Skill now includes a copy/paste starter prompt, execu
 |---|---|---|
 | Marketing strategy | Marketing Strategy Planner | [`marketing-strategy`](../skills/marketing-strategy/SKILL.md) |
 | Marketing strategy | Marketing Audit | [`marketing-audit`](../skills/marketing-audit/SKILL.md) |
-| Marketing strategy | Competitor Analysis | [`competitor-analysis`](../skills/competitor-analysis/SKILL.md) |
+| Marketing strategy | Competitor Analysis / Competitive Intelligence | [`competitor-analysis`](../skills/competitor-analysis/SKILL.md) |
 | Marketing strategy | Ideal Customer Profile Builder | [`ideal-customer-profile`](../skills/ideal-customer-profile/SKILL.md) |
 | Marketing strategy | Brand Positioning Strategist | [`brand-positioning`](../skills/brand-positioning/SKILL.md) |
 | Marketing strategy | Go-to-Market Planner | [`go-to-market-plan`](../skills/go-to-market-plan/SKILL.md) |
