@@ -43,7 +43,7 @@ Start with the [Social Media Strategy workflow](skills/social-media-strategy/SKI
 
 Skills remain free to use without a connection. Connected capabilities depend on your plan, permissions, available tools and linked accounts. Drafts are not published automatically. Advertising skills can also work with manual exports; do not assume ad data or campaign changes are available through MCP.
 
-See the [workflow walkthrough and demo recording guide](docs/mcp-workflows.md), [hosted MCP capability matrix](docs/hosted-mcp-capabilities.md), [per-Skill MCP capability matrix](docs/mcp-capability-matrix.md), [safe hosted MCP smoke-test procedure](docs/hosted-mcp-smoke-test.md), [Skills-to-Athenous attribution event contract](docs/attribution-event-contract.md), [activation and launch playbook](docs/activation-launch-playbook.md), [troubleshooting](docs/troubleshooting.md), and [multi-Skill agency workflows](docs/agency-workflows.md).
+See the [workflow walkthrough](docs/mcp-workflows.md), [hosted MCP capability matrix](docs/hosted-mcp-capabilities.md), [per-Skill MCP capability matrix](docs/mcp-capability-matrix.md), [troubleshooting](docs/troubleshooting.md), and [multi-Skill agency workflows](docs/agency-workflows.md).
 
 ## ChatGPT plugin
 

@@ -1,6 +1,6 @@
 # Benchmark cases
 
-All cases are synthetic. Do not treat example figures as customer results. Run in Claude and ChatGPT with the same inputs; record actual output and score using [release gates](release-1.0.md).
+All cases are synthetic. Do not treat example figures as customer results. Run in Claude and ChatGPT with the same inputs; record actual output privately and do not commit raw client transcripts to this public repository.
 
 ## 1. Social strategy — manual
 Skill: social-media-strategy. A fictional B2B agency has 4 hours/week, LinkedIn and Instagram, and 12 posts last month. Goal: qualified calls. No performance data supplied.
