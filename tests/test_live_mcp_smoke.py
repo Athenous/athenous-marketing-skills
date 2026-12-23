@@ -41,6 +41,21 @@ class LiveMcpSmokeTests(unittest.TestCase):
         self.assertIn("read ok", rendered)
         self.assertIn('"count": 3', rendered)
 
+    def test_missing_brand_voice_explicit_flag(self):
+        self.assertTrue(MODULE.brand_voice_is_missing(
+            {"structuredContent": {"configured": False}}, ""
+        ))
+
+    def test_missing_brand_voice_null_payload(self):
+        self.assertTrue(MODULE.brand_voice_is_missing(
+            {"structuredContent": {"brandVoice": None}}, ""
+        ))
+
+    def test_configured_brand_voice_not_missing(self):
+        self.assertFalse(MODULE.brand_voice_is_missing(
+            {"structuredContent": {"brandVoice": {"tone": "clear"}}}, ""
+        ))
+
     def test_read_only_allowlist_excludes_mutations(self):
         self.assertIn("list_posts", MODULE.READ_ONLY_TOOLS)
         self.assertIn("get_brand_voice", MODULE.READ_ONLY_TOOLS)
