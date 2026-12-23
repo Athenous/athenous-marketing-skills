@@ -8,7 +8,7 @@
 
 ## Result
 
-<badge>PASS — content execution</badge>
+**PASS — content execution**
 
 The output below is the complete response produced for the exact fixture input. It includes the three required artifacts: platform role matrix and audience promise; content pillars, cadence and production workflow; community rules, KPI tree and 90-day roadmap. It labels assumptions, avoids invented baseline metrics, and does not perform consequential actions.
 
