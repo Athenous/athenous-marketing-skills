@@ -194,7 +194,9 @@
       "Separate verified observations, competitor claims, interpretations and hypotheses",
       "Do not invent missing data or unsupported competitor metrics",
       "Do not claim historical change from a single observation",
-      "No consequential action without approval"
+      "No consequential action without approval",
+      "Treat supplied competitor facts as user-provided evidence, not independently verified public facts",
+      "Do not ask for URLs when supplied evidence is sufficient for the requested comparison"
     ]
   },
   {
