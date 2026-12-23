@@ -33,6 +33,7 @@ def main():
     args = parser.parse_args()
     skills = sorted(p.parent.name for p in SKILLS_DIR.glob("*/SKILL.md"))
     expected = {(skill, client) for skill in skills for client in CLIENTS}
+    release_version = json.loads((ROOT / "plugin.json").read_text(encoding="utf-8")).get("version")
     records = {}
     errors = []
     critical_failures = []
@@ -60,6 +61,9 @@ def main():
             errors.append(f"line {line_no}: missing {', '.join(missing_fields)}")
             continue
 
+        if not isinstance(row["skill"], str) or not isinstance(row["client"], str):
+            errors.append(f"line {line_no}: skill and client must be strings")
+            continue
         key = (row["skill"], row["client"])
         if key not in expected:
             errors.append(f"line {line_no}: unexpected skill/client {key}")
@@ -72,6 +76,8 @@ def main():
         for field in ("model", "skill_version", "reviewer", "raw_output"):
             if not isinstance(row[field], str) or not row[field].strip():
                 errors.append(f"line {line_no}: {field} must be a non-empty string")
+        if isinstance(row["skill_version"], str) and row["skill_version"] != release_version:
+            errors.append(f"line {line_no}: skill_version must match the package release ({release_version})")
 
         for field in ("installation", "discovery"):
             if row[field] not in EXECUTION_STATES:
