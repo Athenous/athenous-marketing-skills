@@ -21,7 +21,7 @@ Do not use production customer data. Do not commit access tokens, OAuth refresh 
 
 ## 2. Run the automated Streamable HTTP smoke test
 
-The runner uses only Python's standard library.
+The runner uses only Python's standard library. The repository also includes a manual GitHub Actions workflow at `.github/workflows/live-mcp-smoke.yml`. Configure the short-lived `ATHENOUS_MCP_ACCESS_TOKEN` repository secret (and optionally `ATHENOUS_EXPECTED_WORKSPACE_ID` plus the `ATHENOUS_PERMISSION_PROBE_TOOL` repository variable), then run **Live hosted MCP smoke test** from the Actions tab. The workflow prints only the sanitized report; it does not upload workspace data as an artifact.
 
 ```bash
 export ATHENOUS_MCP_ACCESS_TOKEN='...'
