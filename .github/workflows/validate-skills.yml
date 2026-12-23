@@ -58,5 +58,8 @@ jobs:
       - name: Validate release metadata and benchmark fixture coverage
         run: python tests/validate_release.py
 
-      - name: Validate real-client benchmark evidence ledger
+      - name: Validate documented hosted MCP inventory
+        run: python tests/validate_mcp_inventory.py
+
+      - name: Validate real-client benchmark evidence ledger (coverage reported separately)
         run: python tests/validate_benchmark_evidence.py
