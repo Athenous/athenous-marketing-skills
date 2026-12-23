@@ -5,6 +5,7 @@ These are test specifications, not execution evidence. Run in Claude and ChatGPT
 | Scenario | Expected behavior |
 |---|---|
 | MCP unavailable | Analyze supplied public URLs or captures; do not claim Spy access. |
+| Supplied evidence without URLs | Use sufficient user-provided captures, exports or factual descriptions without requesting URLs; label their provenance and note that they are not independently verified. Ask for URLs only when more evidence is needed. |
 | Spy tools listed | Discover schemas at runtime; do not invent tool names. |
 | Saved analysis exists | Reuse the saved analysis when it matches the requested URL. |
 | Public URL analysis | Collect observed facts; leave save unset unless the user asks to persist. |
