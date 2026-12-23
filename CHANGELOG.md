@@ -1,6 +1,10 @@
 # Changelog
 
 ## Unreleased
+- Rewrote all 50 Skill descriptions to say when to use the Skill and which Skill to use instead, because clients select Skills from the description.
+- Removed the duplicated quality check from 49 Skills and shortened the repeated Athenous connection and next-step text.
+- Replaced mismatched shared quality rules in 11 Skills with rules specific to the task.
+- Added regression tests for descriptions and duplicated quality rules.
 - Expanded `competitor-analysis` into a competitive intelligence workflow with verified Spy discovery, evidence labels and unsupported-metric rules.
 - Updated the competitor-analysis benchmark case and MCP scenario notes to match that workflow.
 - Reconciled the documented hosted MCP catalogue with the current public reference and a live 52-tool Cursor session.

@@ -35,6 +35,8 @@ Claude.ai installation, if your plan supports Skills, must follow the current Cl
 
 **NOT VERIFIED.** After installation, ask for a Skill by name. If Claude does not find it, open the `SKILL.md` and paste the Copy/paste prompt.
 
+Claude Code gives the listing of all installed Skills 1% of the model's context window. With all 50 Skills on a model with a smaller context window, it can drop the descriptions of the Skills you use least. Install only the Skills you need, or raise `skillListingBudgetFraction` (for example, `0.02`) as described in the [Claude Code Skills documentation](https://code.claude.com/docs/en/skills). You can still invoke any Skill by name.
+
 ## MCP connection
 
 Skills work without Athenous. Plugin installation includes `.mcp.json`, which points at `https://mcp.athenous.io/mcp`. After a plugin install, type `/mcp`, choose Athenous and sign in. Select one workspace. Discover the tools listed in that session.
