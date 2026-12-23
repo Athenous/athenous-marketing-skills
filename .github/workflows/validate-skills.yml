@@ -55,5 +55,8 @@ jobs:
           print("Validated catalogue and workflow contracts")
           PY
 
-      - name: Validate release metadata and benchmark coverage
+      - name: Validate release metadata and benchmark fixture coverage
         run: python tests/validate_release.py
+
+      - name: Validate real-client benchmark evidence ledger
+        run: python tests/validate_benchmark_evidence.py
