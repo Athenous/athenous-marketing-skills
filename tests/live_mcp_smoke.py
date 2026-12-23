@@ -193,6 +193,28 @@ def result_text(result: Any) -> str:
     return "\n".join(parts) or json.dumps(result, ensure_ascii=False)
 
 
+def brand_voice_is_missing(result: Any, text_value: str) -> bool:
+    """Recognize explicit empty/unconfigured brand-voice responses."""
+    if any(marker in text_value.lower() for marker in BRAND_VOICE_MISSING_MARKERS):
+        return True
+
+    def inspect(value: Any) -> bool:
+        if isinstance(value, dict):
+            for key in ("configured", "is_configured", "isConfigured"):
+                if key in value and value[key] is False:
+                    return True
+            for key in ("brand_voice", "brandVoice", "voice"):
+                if key in value and value[key] in (None, {}, "", []):
+                    return True
+            return any(inspect(child) for child in value.values())
+        if isinstance(value, list):
+            return any(inspect(child) for child in value)
+        return False
+
+    structured = result.get("structuredContent") if isinstance(result, dict) else None
+    return inspect(structured)
+
+
 def classify_tool_error(error: Exception) -> str:
     message = str(error).lower()
     if any(marker in message for marker in PERMISSION_MARKERS):
@@ -330,8 +352,7 @@ def main() -> int:
                     status = "skip"
                     detail = "read requires a permission or consent not granted to this identity"
                 if name == "get_brand_voice" and not is_error:
-                    lowered = text_value.lower()
-                    if any(marker in lowered for marker in BRAND_VOICE_MISSING_MARKERS):
+                    if brand_voice_is_missing(result, text_value):
                         report["checks"]["missing_brand_voice_handling"] = {
                             "status": "pass", "observation": "workspace reports no configured brand voice",
                         }
