@@ -9,3 +9,4 @@
 - Never include credentials, customer data, or unsupported product claims.
 - Test normal, incomplete-input, and unsupported-capability cases.
 - Do not mark unexecuted Claude, ChatGPT or MCP runs as passed.
+- Keep live smoke-test reports, runtime inventories, raw client transcripts and internal audit or launch documents out of this public repository.

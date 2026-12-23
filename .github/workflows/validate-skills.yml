@@ -70,14 +70,5 @@ jobs:
       - name: Validate required documentation and links
         run: python tests/validate_docs.py
 
-      - name: Validate sanitized MCP smoke-test ledgers
-        run: python tests/validate_smoke_evidence.py
-
-      - name: Test benchmark evidence validator regressions
+      - name: Test validator regressions
         run: python -m unittest discover -s tests -p 'test_*.py'
-
-      - name: Validate sanitized ChatGPT compatibility evidence
-        run: python tests/validate_chatgpt_evidence.py
-
-      - name: Validate real-client benchmark evidence ledger (coverage reported separately)
-        run: python tests/validate_benchmark_evidence.py

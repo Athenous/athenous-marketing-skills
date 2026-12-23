@@ -51,6 +51,19 @@ class BenchmarkEvidenceValidatorTests(unittest.TestCase):
                 check=False,
             )
 
+    def test_missing_public_ledger_is_incomplete_not_a_pass(self):
+        result = subprocess.run(
+            [sys.executable, str(VALIDATOR)],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("Coverage: 0/100", result.stdout)
+        self.assertIn("Live benchmark evidence is not published", result.stdout)
+        self.assertIn("missing executions are not passes", result.stdout)
+
     def test_scenario_record_is_rejected_and_does_not_inflate_base_coverage(self):
         base = valid_record()
         scenario = valid_record(scenario="mcp-connected-read")
