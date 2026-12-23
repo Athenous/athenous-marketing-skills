@@ -54,7 +54,7 @@ Never describe these as available through the hosted OAuth connection. A local A
 
 ## Runtime inventory drift
 
-The public reference page currently documents 36 hosted tool names in `hosted-mcp-tools.json`. A 23 December 2026 ChatGPT smoke-test report in [issue #13](https://github.com/Athenous/athenous-marketing-skills/issues/13) stated that its session exposed 48 tools. That difference is a real documentation/runtime reconciliation task, not proof that any one of the additional tools is safe or supported. Record the exact runtime names and schemas in a dedicated demo workspace, compare them with the documented list, and resolve differences with the MCP/backend owners before expanding Skill claims.
+The public reference page currently documents 36 hosted tool names in `hosted-mcp-tools.json`. A live ChatGPT GPT-6 session on 23 December 2026 exposed 48 tools. All 36 documented names were present, plus these 12 additional runtime tools: `list_inbox`, `get_inbox_item`, `inbox_stats`, `update_post_draft`, `update_inbox_item`, `save_inbox_note`, `spy_list_competitors`, `spy_get_competitor`, `spy_analyze_ad`, `spy_analyze_creative`, `spy_analyze_social_post`, and `spy_compare_competitors`. The sanitized observed list is preserved in [the ChatGPT runtime inventory](../tests/runtime-inventories/chatgpt-2026-12-23.json). This is evidence from one authorized session only; it does not guarantee every client, account or workspace receives the same tools. The public reference and runtime inventory should be reconciled with the MCP/backend owners before these additional tools are described as universally available.
 
 ## Rules for every Skill
 
