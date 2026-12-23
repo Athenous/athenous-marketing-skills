@@ -19,6 +19,18 @@ def names_from(value, label):
     return set(value)
 
 
+def documented_names_from(value):
+    """Validate the documented inventory envelope before reading its metadata."""
+    if not isinstance(value, dict):
+        raise ValueError("documented inventory must be a JSON object with tools and source fields")
+    if value.get("source") != "https://developers.athenous.io/mcp":
+        raise ValueError("documented inventory source must be the official MCP reference")
+    names = names_from(value, "documented inventory")
+    if not names:
+        raise ValueError("documented inventory must not be empty")
+    return names
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--runtime-inventory", help="Optional sanitized JSON array (or object with a tools array) exported from a live client session")
@@ -26,11 +38,7 @@ def main():
 
     try:
         documented_data = json.loads(DOCUMENTED.read_text(encoding="utf-8"))
-        documented = names_from(documented_data, "documented inventory")
-        if documented_data.get("source") != "https://developers.athenous.io/mcp":
-            raise ValueError("documented inventory source must be the official MCP reference")
-        if not documented:
-            raise ValueError("documented inventory must not be empty")
+        documented = documented_names_from(documented_data)
         print(f"Documented hosted tools: {len(documented)}")
 
         if not args.runtime_inventory:
