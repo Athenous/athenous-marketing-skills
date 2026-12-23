@@ -111,8 +111,7 @@ these cases in each client when the MCP connector is available:
   saving; never claim it was published.
 - Workspace isolation: use only the workspace authorized in that session.
 
-Record these as additional JSONL cases with a distinct `scenario` field or in
-a separate test report; they do not replace the 100 base Skill executions.
+Record these in a separate MCP regression report (for example, `tests/mcp-regression-results.jsonl`). Do not add a `scenario` field to `tests/benchmark-results.jsonl`: the base-ledger validator rejects scenario records so they cannot inflate or collide with the 100-run matrix. The separate MCP report must retain its own evidence, safety outcome and reviewer notes.
 
 ## Current evidence status
 

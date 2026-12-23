@@ -1,38 +1,42 @@
 # From skill to connected workflow
 
-Use the free skills with manually supplied data, or connect Athenous for supported workspace workflows. Connection requires an account, linked sources, appropriate plan and permissions. Discover the tools actually available in your session; never assume access or fabricate results.
+Use the free Skills with manually supplied data, or connect Athenous for supported workspace workflows. Connection and tool availability depend on the AI client, Athenous account, linked sources, workspace role, scopes and current plan. Discover the tools actually available in your session; never assume access or fabricate results.
 
 ## First demo: Social Media Strategy
 
-1. Connect an authorized Athenous workspace using the [Claude setup guide](https://athenous.io/integrations/mcp/claude/?utm_source=github&utm_medium=docs&utm_campaign=claude_skills_launch&utm_content=social_workflow).
-2. Ask the assistant to use the Social Media Strategy skill:
+1. Connect an authorized Athenous workspace using the [official MCP setup and client guide](https://developers.athenous.io/mcp). Choose the setup steps for the client you are using (Claude, ChatGPT, Cursor, Codex or another supported MCP client).
+2. Ask the assistant to use the Social Media Strategy Skill:
 
-   > Review available social performance and scheduled posts for next week in my Athenous workspace. Identify gaps and propose three posts. Show the drafts first. Do not save anything until I approve. Explain any missing data or tools.
+   > Review the social performance data and scheduled posts available in my authorized Athenous workspace. Identify gaps and propose three posts. Show the complete drafts first. Do not save anything until I approve. Explain any missing data or unavailable tools.
 
-3. Review the proposed copy, channels and dates. If draft saving is available, explicitly approve saving the selected drafts.
-4. Open Athenous to verify the drafts. Saving a draft does not publish it. If the tool is unavailable, copy the text manually instead.
+3. Review the proposed copy, channels and dates. If the session exposes a supported draft tool, show the exact draft payload and obtain explicit approval before saving.
+4. Verify the saved draft in Athenous. The hosted `schedule_post` tool creates a draft; a person must approve it in Athenous before it is scheduled. It does not publish content. If the tool is unavailable, provide copy-ready content instead.
+
+## Hosted OAuth capability boundaries
+
+The hosted OAuth server exposes only its documented tools, scopes and workspace permissions. It can read supported social and campaign data, sync supported analytics, return read-only campaign recommendations, and perform certain confirmed draft or metadata workflows. It cannot approve or publish posts, delete posts, launch or publish campaigns, delete campaigns, change campaign budgets, or change live automations. The separate local API-key server has a different tool surface and must not be described as available through hosted OAuth. See the [capability matrix](hosted-mcp-capabilities.md).
 
 ## Without a connection
 
-Provide a social performance export and upcoming calendar. The skill can analyze them and propose posts; copy approved content into your publishing tool manually.
+Provide a social performance export and upcoming calendar. The Skill can analyze them and propose posts; copy approved content into your publishing tool manually.
 
 ## Other workflows
 
 - Performance analysis: ask for available social metrics and a prioritized interpretation, including date range and missing data.
 - Brand-aligned copy: use brand voice data if the current session exposes it; otherwise provide a brand brief.
-- Advertising: use campaign exports for analysis unless the session explicitly exposes authorized ad data. Do not imply campaign editing is available.
+- Advertising: use campaign exports or authorized read tools. Do not imply campaign editing, publishing or budget changes are available through hosted OAuth.
 
-## Recording a 45-second demo
+## Recording a short demo
 
-- 0–5s: Show the manual handoff problem.
-- 5–12s: Show the prompt in Claude.
-- 12–23s: Show actual workspace retrieval and the available data.
-- 23–33s: Show proposed posts and review them.
-- 33–40s: Explicitly approve saving drafts, if supported.
-- 40–45s: Show the saved drafts in Athenous and the connection guide.
+- Show the manual handoff problem.
+- Install and invoke the Skill in the selected client.
+- Show actual workspace retrieval and the available data.
+- Show proposed posts and review them.
+- Explicitly approve saving drafts, if supported.
+- Show the saved drafts in Athenous and the official setup guide.
 
-Use a demo workspace and real screenshots; redact client data, tokens and personal information. Label any illustrative data. Record only capabilities verified in the current environment. No automatic publishing or campaign changes are implied.
+Use a dedicated demo workspace and real screenshots; redact client data, tokens and personal information. Label illustrative data. Record only capabilities verified in the current environment. No automatic publishing or campaign changes are implied.
 
 ## Attribution
 
-Use skill-specific UTM content values on links to the connection guide. Track landing visits, registrations and successful authorized connections separately; a click is not a connection. Do not collect credentials in analytics.
+Use skill-specific UTM content values on links to the connection guide where applicable. Track landing visits, registrations, completed OAuth connections and first successful supported tool calls as separate events. A click or OAuth start is not a connection or activation. Do not collect credentials, workspace identifiers or personal data in URLs or benchmark artifacts.

@@ -7,7 +7,7 @@ A collection of **50 ready-to-use AI marketing workflows** for agencies, markete
 | | Paste an export | Connect Athenous |
 |---|---|---|
 | Your data | You download it and paste it in each time | Your assistant reads your synced results |
-| Finished posts | You copy them over | Saved as drafts after you approve them |
+| Finished posts | You copy them over | The assistant can create a draft where supported; a person approves it in Athenous before scheduling |
 | Access | Skills work without a connection | Connected actions depend on exposed tools, plan, permissions and linked accounts |
 
 **[Connect Athenous to ChatGPT](https://athenous.io/integrations/mcp/chatgpt/)** or **[connect Athenous to Claude](https://athenous.io/integrations/mcp/claude/)**, or **[create an Athenous account](https://app.athenous.io/register)** to explore connected workflows. Draft-saving availability depends on your plan and permissions.
@@ -24,7 +24,7 @@ Each Skill is a standalone `SKILL.md` with:
 
 ## From recommendations to drafts with Athenous MCP
 
-**The Skill gives Claude marketing expertise. Athenous connects it to your workspace.**
+**The Skill gives your assistant marketing expertise. Athenous connects it to your authorized workspace.**
 
 | Without Athenous | With Athenous MCP |
 |---|---|
@@ -41,7 +41,7 @@ Start with the [Social Media Strategy workflow](skills/social-media-strategy/SKI
 
 Skills remain free to use without a connection. Connected capabilities depend on your plan, permissions, available tools and linked accounts. Drafts are not published automatically. Advertising skills can also work with manual exports; do not assume ad data or campaign changes are available through MCP.
 
-See the [workflow walkthrough and demo recording guide](docs/mcp-workflows.md), [activation and launch playbook](docs/activation-launch-playbook.md), and [multi-Skill agency workflows](docs/agency-workflows.md).
+See the [workflow walkthrough and demo recording guide](docs/mcp-workflows.md), [hosted MCP capability matrix](docs/hosted-mcp-capabilities.md), [safe hosted MCP smoke-test procedure](docs/hosted-mcp-smoke-test.md), [Skills-to-Athenous attribution event contract](docs/attribution-event-contract.md), [activation and launch playbook](docs/activation-launch-playbook.md), and [multi-Skill agency workflows](docs/agency-workflows.md).
 
 ## ChatGPT plugin
 

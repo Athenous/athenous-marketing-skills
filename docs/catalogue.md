@@ -1,6 +1,6 @@
 # Athenous Skills Catalogue
 
-Version 0.4.0. Each linked Skill now includes a copy/paste starter prompt, execution checklist, output contract, example invocation and quality check. See the [installation and usage guide](../README.md).
+Version 1.0.0. Each linked Skill now includes a copy/paste starter prompt, execution checklist, output contract, example invocation and quality check. See the [installation and usage guide](../README.md).
 
 | Category | Skill | Directory |
 |---|---|---|
