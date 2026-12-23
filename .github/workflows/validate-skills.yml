@@ -64,5 +64,8 @@ jobs:
       - name: Test benchmark evidence validator regressions
         run: python -m unittest discover -s tests -p 'test_*.py'
 
+      - name: Validate sanitized ChatGPT compatibility evidence
+        run: python tests/validate_chatgpt_evidence.py
+
       - name: Validate real-client benchmark evidence ledger (coverage reported separately)
         run: python tests/validate_benchmark_evidence.py
