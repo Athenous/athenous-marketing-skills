@@ -11,7 +11,7 @@ SPEC.loader.exec_module(MODULE)
 class LiveMcpSmokeTests(unittest.TestCase):
     def test_sse_decode(self):
         value = MODULE.MCPClient._decode(
-            'event: message\\ndata: {"jsonrpc":"2.0","id":1,"result":{"ok":true}}\\n\\n',
+            'event: message\ndata: {"jsonrpc":"2.0","id":1,"result":{"ok":true}}\n\n',
             "text/event-stream",
         )
         self.assertEqual(value[0]["result"]["ok"], True)
