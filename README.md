@@ -43,7 +43,7 @@ Start with the [Social Media Strategy workflow](skills/social-media-strategy/SKI
 
 Skills remain free to use without a connection. Connected capabilities depend on your plan, permissions, available tools and linked accounts. Drafts are not published automatically. Advertising skills can also work with manual exports; do not assume ad data or campaign changes are available through MCP.
 
-See the [workflow walkthrough](docs/mcp-workflows.md), [hosted MCP capability matrix](docs/hosted-mcp-capabilities.md), [per-Skill MCP capability matrix](docs/mcp-capability-matrix.md), [troubleshooting](docs/troubleshooting.md), and [multi-Skill agency workflows](docs/agency-workflows.md).
+See the [workflow walkthrough](docs/mcp-workflows.md), [hosted MCP capability matrix](docs/hosted-mcp-capabilities.md), [per-Skill MCP capability matrix](docs/mcp-capability-matrix.md), [troubleshooting](docs/troubleshooting.md), [multi-Skill agency workflows](docs/agency-workflows.md), [skill-to-product conversion map](docs/skill-to-product-map.md), and [first-use onboarding and measurement](docs/first-use-onboarding-and-measurement.md).
 
 ## ChatGPT plugin
 
@@ -160,7 +160,7 @@ Learn more about [Athenous](https://athenous.io/).
 
 ## Catalogue
 
-Version **1.0.0** contains 50 Skills across five categories. See [the full catalogue](docs/catalogue.md) and [catalogue.json](catalogue.json).
+Version **1.0.0** contains 50 Skills across five categories. The repository's [catalogue.json](catalogue.json) is the canonical list; see the [full catalogue](docs/catalogue.md) and [website synchronization contract](docs/website-catalogue-sync.md). The separate [48-prompt catalogue](https://athenous.io/skills/) is not the same product as these 50 standalone Skills.
 
 | Category | Skills |
 |---|---:|
