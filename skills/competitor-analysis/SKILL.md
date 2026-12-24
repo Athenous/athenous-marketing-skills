@@ -1,6 +1,6 @@
 ---
 name: competitor-analysis
-description: Competitive intelligence for positioning, offers, landing pages, saved Spy captures and evidence-backed recommendations.
+description: Compares competitors' positioning, offers, pricing, landing pages, messaging and ads, and reviews saved Athenous Spy captures. Use when the user names a competitor, shares a competitor URL, or asks how they compare with rivals. Not for writing the brand's own positioning; use brand-positioning.
 ---
 
 # Competitor Analysis
@@ -194,7 +194,6 @@ Create a competitive intelligence report for [brand] against [competitor URLs]. 
 - Spend, ROAS, revenue, conversion rate, targeting and complete ad-library inventory are never presented as Spy-verified.
 - No save, watchlist, report or brief is claimed unless the tool confirms it.
 
-
 ## Athenous tools
 
 MCP is optional. Discover the tools and schemas listed in the current session before calling any of them. A documented tool can be absent because of plan, role, scopes or consent.
@@ -221,11 +220,7 @@ Before saving an analysis, creating a watchlist, report or brief, show the exact
 
 ## Next step in Athenous
 
-After delivering the complete result, when relevant, suggest that the user review saved Spy analyses in Athenous. Use only capabilities exposed by the current connection and authorized for the active workspace. Hosted OAuth does not publish or delete posts, launch or publish campaigns, change campaign budgets, or change live automations. Do not promise a plan tier or feature entitlement; check current account eligibility and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp) for current client setup and capability boundaries.
-
-- Deliver the full result first; never gate or shorten it.
-- Keep the suggestion optional and out of client-facing deliverables.
-- Never claim an action succeeded without confirmation from the relevant tool.
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review saved Spy analyses in Athenous. Hosted OAuth can save an analysis, watchlist, report or brief after confirmation where supported, but cannot change posts or campaigns. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
 
 ## Connected competitive intelligence workflow
 

@@ -1,0 +1,548 @@
+{
+  "purpose": "Metadata regression cases for Skill descriptions. These are not evidence of model routing accuracy.",
+  "cases": [
+    {
+      "id": "pair-01",
+      "kind": "pair",
+      "prompt": "Build a keyword plan and topic clusters so we can grow organic traffic next year.",
+      "expected": [
+        "seo-strategist"
+      ],
+      "reject": [
+        "seo-content-audit"
+      ],
+      "pair": "seo-strategy-vs-audit"
+    },
+    {
+      "id": "pair-02",
+      "kind": "pair",
+      "prompt": "These existing pages lost traffic. Here is the Search Console export. Which should we update, merge or remove?",
+      "expected": [
+        "seo-content-audit"
+      ],
+      "reject": [
+        "seo-strategist"
+      ],
+      "pair": "seo-strategy-vs-audit"
+    },
+    {
+      "id": "pair-03",
+      "kind": "pair",
+      "prompt": "Our CPA rose 40% after the last campaign change. What drove it and what should we fix?",
+      "expected": [
+        "campaign-performance"
+      ],
+      "reject": [
+        "marketing-report-generator"
+      ],
+      "pair": "diagnosis-vs-report"
+    },
+    {
+      "id": "pair-04",
+      "kind": "pair",
+      "prompt": "Create the quarterly marketing report for our executives with a scorecard and trends.",
+      "expected": [
+        "marketing-report-generator"
+      ],
+      "reject": [
+        "campaign-performance"
+      ],
+      "pair": "diagnosis-vs-report"
+    },
+    {
+      "id": "pair-05",
+      "kind": "pair",
+      "prompt": "Write a LinkedIn post about what I learned hiring my first employee.",
+      "expected": [
+        "linkedin-content-creator"
+      ],
+      "reject": [
+        "linkedin-ads-optimizer"
+      ],
+      "pair": "linkedin-content-vs-ads"
+    },
+    {
+      "id": "pair-06",
+      "kind": "pair",
+      "prompt": "Our LinkedIn campaign has a high CPL and the leads are poor. What is wrong with the targeting?",
+      "expected": [
+        "linkedin-ads-optimizer"
+      ],
+      "reject": [
+        "linkedin-content-creator"
+      ],
+      "pair": "linkedin-content-vs-ads"
+    },
+    {
+      "id": "pair-07",
+      "kind": "pair",
+      "prompt": "Turn our SaaS revenue goal into an annual marketing plan with channels, budget and KPIs.",
+      "expected": [
+        "marketing-strategy"
+      ],
+      "reject": [
+        "agency-growth-strategy"
+      ],
+      "pair": "strategy-vs-agency-growth"
+    },
+    {
+      "id": "pair-08",
+      "kind": "pair",
+      "prompt": "I own a small agency. How do we get more clients and reduce churn?",
+      "expected": [
+        "agency-growth-strategy"
+      ],
+      "reject": [
+        "marketing-strategy"
+      ],
+      "pair": "strategy-vs-agency-growth"
+    },
+    {
+      "id": "pair-09",
+      "kind": "pair",
+      "prompt": "Which social platforms should our brand be on, and what should our content pillars be?",
+      "expected": [
+        "social-media-strategy"
+      ],
+      "reject": [
+        "social-copywriter"
+      ],
+      "pair": "social-strategy-vs-content"
+    },
+    {
+      "id": "pair-10",
+      "kind": "pair",
+      "prompt": "Give me five versions of a caption for this product photo.",
+      "expected": [
+        "social-copywriter"
+      ],
+      "reject": [
+        "social-media-strategy"
+      ],
+      "pair": "social-strategy-vs-content"
+    },
+    {
+      "id": "pair-11",
+      "kind": "pair",
+      "prompt": "Write the media brief for our paid ads launch with audience, budget and tracking.",
+      "expected": [
+        "campaign-brief-builder"
+      ],
+      "reject": [
+        "marketing-brief"
+      ],
+      "pair": "brief-types"
+    },
+    {
+      "id": "pair-12",
+      "kind": "pair",
+      "prompt": "I need a creative brief for a freelancer who will design our brochure.",
+      "expected": [
+        "marketing-brief"
+      ],
+      "reject": [
+        "campaign-brief-builder"
+      ],
+      "pair": "brief-types"
+    },
+    {
+      "id": "pair-13",
+      "kind": "pair",
+      "prompt": "How should we split a 10,000 euro budget across channels?",
+      "expected": [
+        "marketing-budget-planner"
+      ],
+      "reject": [
+        "ad-budget-pacing"
+      ],
+      "pair": "budget-plan-vs-pacing"
+    },
+    {
+      "id": "pair-14",
+      "kind": "pair",
+      "prompt": "We are halfway through the month and overspending. Are the daily budgets on pace?",
+      "expected": [
+        "ad-budget-pacing"
+      ],
+      "reject": [
+        "marketing-budget-planner"
+      ],
+      "pair": "budget-plan-vs-pacing"
+    },
+    {
+      "id": "pair-15",
+      "kind": "pair",
+      "prompt": "Review this landing page. The headline and form do not convert.",
+      "expected": [
+        "landing-page-optimizer"
+      ],
+      "reject": [
+        "conversion-rate-analysis"
+      ],
+      "pair": "page-vs-funnel-data"
+    },
+    {
+      "id": "pair-16",
+      "kind": "pair",
+      "prompt": "Here is our checkout funnel data. Where do users drop off?",
+      "expected": [
+        "conversion-rate-analysis"
+      ],
+      "reject": [
+        "landing-page-optimizer"
+      ],
+      "pair": "page-vs-funnel-data"
+    },
+    {
+      "id": "pair-17",
+      "kind": "pair",
+      "prompt": "Give me organic TikTok ideas and a short-form script.",
+      "expected": [
+        "tiktok-content-strategist"
+      ],
+      "reject": [
+        "tiktok-ads-optimizer"
+      ],
+      "pair": "tiktok-content-vs-ads"
+    },
+    {
+      "id": "pair-18",
+      "kind": "pair",
+      "prompt": "Our Spark Ads underperform and TikTok CPA doubled.",
+      "expected": [
+        "tiktok-ads-optimizer"
+      ],
+      "reject": [
+        "tiktok-content-strategist"
+      ],
+      "pair": "tiktok-content-vs-ads"
+    },
+    {
+      "id": "clear-01",
+      "kind": "clear",
+      "prompt": "Did variant B win this A/B test, or should we keep running it?",
+      "expected": [
+        "ab-test-analyst"
+      ],
+      "reject": []
+    },
+    {
+      "id": "clear-02",
+      "kind": "clear",
+      "prompt": "Analyze our competitor's pricing and landing page: https://example.com",
+      "expected": [
+        "competitor-analysis"
+      ],
+      "reject": []
+    },
+    {
+      "id": "clear-03",
+      "kind": "clear",
+      "prompt": "What ROAS do we need to break even with a 35% margin?",
+      "expected": [
+        "roas-roi-analysis"
+      ],
+      "reject": []
+    },
+    {
+      "id": "clear-04",
+      "kind": "clear",
+      "prompt": "GA4 and Meta disagree on conversions. Is last-click misleading us?",
+      "expected": [
+        "marketing-attribution"
+      ],
+      "reject": []
+    },
+    {
+      "id": "clear-05",
+      "kind": "clear",
+      "prompt": "Turn this webinar into posts, emails and clips.",
+      "expected": [
+        "repurpose-content"
+      ],
+      "reject": []
+    },
+    {
+      "id": "clear-06",
+      "kind": "clear",
+      "prompt": "Our Google Ads search terms look irrelevant. Which negatives should we add?",
+      "expected": [
+        "google-ads-optimizer"
+      ],
+      "reject": []
+    },
+    {
+      "id": "clear-07",
+      "kind": "clear",
+      "prompt": "Facebook ads frequency is 6 and CTR is falling. Is this creative fatigue?",
+      "expected": [
+        "meta-ads-optimizer"
+      ],
+      "reject": []
+    },
+    {
+      "id": "clear-08",
+      "kind": "clear",
+      "prompt": "Prepare the monthly client update for Acme with results and next-month decisions.",
+      "expected": [
+        "client-monthly-report"
+      ],
+      "reject": []
+    },
+    {
+      "id": "clear-09",
+      "kind": "clear",
+      "prompt": "Create an onboarding checklist and intake form for the client we just signed.",
+      "expected": [
+        "agency-client-onboarding"
+      ],
+      "reject": []
+    },
+    {
+      "id": "clear-10",
+      "kind": "clear",
+      "prompt": "Can our team take on another client next month, or do we need to hire?",
+      "expected": [
+        "agency-capacity-planner"
+      ],
+      "reject": []
+    },
+    {
+      "id": "clear-11",
+      "kind": "clear",
+      "prompt": "Signups suddenly dropped to zero yesterday. Is the metric wrong?",
+      "expected": [
+        "marketing-anomaly-detection"
+      ],
+      "reject": []
+    },
+    {
+      "id": "clear-12",
+      "kind": "clear",
+      "prompt": "Who is our ideal customer? We need an ICP with buying triggers.",
+      "expected": [
+        "ideal-customer-profile"
+      ],
+      "reject": []
+    },
+    {
+      "id": "ambiguous-01",
+      "kind": "ambiguous",
+      "prompt": "Audit our marketing.",
+      "expected": [
+        "marketing-audit"
+      ],
+      "reject": [
+        "seo-content-audit"
+      ],
+      "behavior": "primary",
+      "note": "A whole-program audit is the sensible default. Confirm scope if only pages or ads are meant."
+    },
+    {
+      "id": "ambiguous-02",
+      "kind": "ambiguous",
+      "prompt": "Make a content plan for LinkedIn.",
+      "expected": [
+        "linkedin-content-creator",
+        "content-calendar",
+        "social-media-strategy"
+      ],
+      "reject": [
+        "linkedin-ads-optimizer"
+      ],
+      "behavior": "clarify",
+      "note": "Could mean posts, a dated calendar or a channel strategy."
+    },
+    {
+      "id": "ambiguous-03",
+      "kind": "ambiguous",
+      "prompt": "Our ads are not working.",
+      "expected": [
+        "campaign-performance",
+        "meta-ads-optimizer",
+        "google-ads-optimizer",
+        "linkedin-ads-optimizer",
+        "tiktok-ads-optimizer"
+      ],
+      "reject": [
+        "client-monthly-report"
+      ],
+      "behavior": "clarify",
+      "note": "Ask which platform and what data is available."
+    },
+    {
+      "id": "ambiguous-04",
+      "kind": "ambiguous",
+      "prompt": "I need a report on last month's campaigns.",
+      "expected": [
+        "marketing-report-generator",
+        "client-monthly-report",
+        "campaign-performance"
+      ],
+      "reject": [
+        "campaign-brief-builder"
+      ],
+      "behavior": "clarify",
+      "note": "Ask whether the reader is a client or an internal team."
+    },
+    {
+      "id": "ambiguous-05",
+      "kind": "ambiguous",
+      "prompt": "Help us grow.",
+      "expected": [
+        "marketing-strategy",
+        "agency-growth-strategy",
+        "growth-experiment-design",
+        "social-media-strategy",
+        "seo-strategist"
+      ],
+      "reject": [
+        "marketing-sop-writer"
+      ],
+      "behavior": "clarify",
+      "note": "Ask who is growing and by what measure."
+    },
+    {
+      "id": "ambiguous-06",
+      "kind": "ambiguous",
+      "prompt": "Help me with SEO.",
+      "expected": [
+        "seo-strategist",
+        "seo-content-audit"
+      ],
+      "reject": [
+        "social-copywriter"
+      ],
+      "behavior": "clarify",
+      "note": "Ask whether there are existing pages to review."
+    },
+    {
+      "id": "none-01",
+      "kind": "none",
+      "prompt": "Fix the null pointer exception in my Java service.",
+      "expected": [],
+      "reject": []
+    },
+    {
+      "id": "none-02",
+      "kind": "none",
+      "prompt": "Convert 50 miles to kilometers.",
+      "expected": [],
+      "reject": []
+    },
+    {
+      "id": "none-03",
+      "kind": "none",
+      "prompt": "Summarize the causes of the French Revolution.",
+      "expected": [],
+      "reject": []
+    },
+    {
+      "id": "none-04",
+      "kind": "none",
+      "prompt": "What is a good recipe for lentil soup?",
+      "expected": [],
+      "reject": []
+    },
+    {
+      "id": "live-01",
+      "kind": "live",
+      "prompt": "Nobody finds us on Google. Where do we start?",
+      "expected": [
+        "seo-strategist"
+      ],
+      "reject": [],
+      "note": "Paraphrased. Run in ChatGPT and Claude only; not scored offline."
+    },
+    {
+      "id": "live-02",
+      "kind": "live",
+      "prompt": "Half our blog posts are from 2021. Which ones are worth keeping?",
+      "expected": [
+        "seo-content-audit"
+      ],
+      "reject": [],
+      "note": "Paraphrased. Run in ChatGPT and Claude only; not scored offline."
+    },
+    {
+      "id": "live-03",
+      "kind": "live",
+      "prompt": "Last month was great and this month is terrible. Same setup. What happened?",
+      "expected": [
+        "campaign-performance"
+      ],
+      "reject": [],
+      "note": "Paraphrased. Run in ChatGPT and Claude only; not scored offline."
+    },
+    {
+      "id": "live-04",
+      "kind": "live",
+      "prompt": "The board meets Thursday and wants one page on how marketing did.",
+      "expected": [
+        "marketing-report-generator"
+      ],
+      "reject": [],
+      "note": "Paraphrased. Run in ChatGPT and Claude only; not scored offline."
+    },
+    {
+      "id": "live-05",
+      "kind": "live",
+      "prompt": "I want to be known in my industry for my opinions on pricing. Draft something for my profile feed.",
+      "expected": [
+        "linkedin-content-creator"
+      ],
+      "reject": [],
+      "note": "Paraphrased. Run in ChatGPT and Claude only; not scored offline."
+    },
+    {
+      "id": "live-06",
+      "kind": "live",
+      "prompt": "We pay 180 euros per form fill from HR directors and sales says they are junk.",
+      "expected": [
+        "linkedin-ads-optimizer"
+      ],
+      "reject": [],
+      "note": "Paraphrased. Run in ChatGPT and Claude only; not scored offline."
+    },
+    {
+      "id": "live-07",
+      "kind": "live",
+      "prompt": "We sell accounting software. What should the marketing team do in 2027?",
+      "expected": [
+        "marketing-strategy"
+      ],
+      "reject": [],
+      "note": "Paraphrased. Run in ChatGPT and Claude only; not scored offline."
+    },
+    {
+      "id": "live-08",
+      "kind": "live",
+      "prompt": "I run a five-person studio and all our work comes from two referrals. How do I fix that?",
+      "expected": [
+        "agency-growth-strategy"
+      ],
+      "reject": [],
+      "note": "Paraphrased. Run in ChatGPT and Claude only; not scored offline."
+    },
+    {
+      "id": "live-09",
+      "kind": "live",
+      "prompt": "Is it worth being on five networks with one part-time person?",
+      "expected": [
+        "social-media-strategy"
+      ],
+      "reject": [],
+      "note": "Paraphrased. Run in ChatGPT and Claude only; not scored offline."
+    },
+    {
+      "id": "live-10",
+      "kind": "live",
+      "prompt": "We have the photo and the offer. We only need the words to go with it on Instagram.",
+      "expected": [
+        "social-copywriter"
+      ],
+      "reject": [],
+      "note": "Paraphrased. Run in ChatGPT and Claude only; not scored offline."
+    }
+  ]
+}
