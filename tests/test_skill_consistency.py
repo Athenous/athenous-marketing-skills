@@ -73,7 +73,7 @@ class SkillConsistencyTests(unittest.TestCase):
         self.assertGreaterEqual(len(lines), 4)
         for line in lines:
             with self.subTest(line=line):
-                self.assertRegex(line, r"^-\\s+")
+                self.assertRegex(line, r"^-\s+")
         self.assertIn("customer or market evidence", quality)
         self.assertIn("planned or roadmap features", quality)
 
