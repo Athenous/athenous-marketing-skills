@@ -48,9 +48,10 @@ Ask only for the most important missing input. If a reasonable assumption allows
 
 ## Quality and decision rules
 
-- Do not claim uniqueness without evidence
-- separate current capabilities from roadmap
-- avoid vague superlatives.
+- Do not claim uniqueness or differentiation without customer or market evidence.
+- Separate current, available product capabilities from planned or roadmap features.
+- Avoid vague superlatives; support each positioning claim with a specific proof point.
+- Distinguish brand voice and customer preference from evidence that the brand is meaningfully different.
 - State the period, currency, scope, definitions and assumptions wherever they affect interpretation.
 - Separate observed facts, calculations, interpretations and recommendations.
 - Rank actions by expected impact, confidence, effort, risk and dependencies; explain the trade-off.
