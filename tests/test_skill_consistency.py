@@ -66,6 +66,17 @@ class SkillConsistencyTests(unittest.TestCase):
                 if name != "competitor-analysis":  # Uses its own connected workflow sections.
                     self.assertGreaterEqual(section(text, "Athenous MCP (?:usage|and data access)").count("\n- "), 1)
 
+
+    def test_brand_positioning_quality_rules_are_clear_markdown_bullets(self):
+        quality = section(self.texts["brand-positioning"], "Quality and decision rules")
+        lines = [line for line in quality.splitlines() if line.strip()]
+        self.assertGreaterEqual(len(lines), 4)
+        for line in lines:
+            with self.subTest(line=line):
+                self.assertRegex(line, r"^-\\s+")
+        self.assertIn("customer or market evidence", quality)
+        self.assertIn("planned or roadmap features", quality)
+
     def test_restored_operational_guidance_is_present(self):
         required = {
             "seo-strategist": ("Search Console", "public evidence", "Never present an estimate as a verified metric"),
