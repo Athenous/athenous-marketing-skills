@@ -1,6 +1,6 @@
 # ChatGPT package: structure and validation status
 
-> **Compatibility status: partial live validation.** ChatGPT plugin installation, automatic Skill discovery and full 50-Skill execution are **NOT VERIFIED**. A connected session can expose a subset of hosted tools. See the [compatibility matrix](compatibility-matrix.md) and [cross-client benchmark protocol](benchmarking.md). Client features and eligibility change; follow the current provider UI and [Athenous setup guide](https://athenous.io/integrations/mcp/chatgpt/).
+> **Compatibility status: partial live validation.** ChatGPT plugin installation, automatic Skill discovery and full 50-Skill execution are **NOT VERIFIED**. A connected session can expose a subset of hosted tools. See the [compatibility matrix](compatibility-matrix.md). Client features and eligibility change; follow the current provider UI and [Athenous setup guide](https://athenous.io/integrations/mcp/chatgpt/).
 
 Athenous Skills use the Agent Skills format: each workflow is a directory containing a `SKILL.md` file with YAML frontmatter (`name` and `description`) and Markdown instructions. The skills in `skills/` are packaged unchanged for ChatGPT.
 

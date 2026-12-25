@@ -14,7 +14,7 @@ Use the free Skills with manually supplied data, or connect Athenous for support
 
 ## Hosted OAuth capability boundaries
 
-The hosted OAuth server exposes only its documented tools, scopes and workspace permissions. It can read supported social and campaign data, sync supported analytics, return read-only campaign recommendations, and perform certain confirmed draft or metadata workflows. It cannot approve or publish posts, delete posts, launch or publish campaigns, delete campaigns, change campaign budgets, or change live automations. The separate local API-key server has a different tool surface and must not be described as available through hosted OAuth. See the [capability matrix](hosted-mcp-capabilities.md).
+The hosted OAuth server exposes only its documented tools, scopes and workspace permissions. It can read supported social and campaign data, sync supported analytics, return read-only campaign recommendations, and perform certain confirmed draft or metadata workflows. It cannot approve or publish posts, delete posts, launch or publish campaigns, delete campaigns, change campaign budgets, or change live automations. The separate local API-key server has a different tool surface and must not be described as available through hosted OAuth. See the [Athenous MCP reference](https://developers.athenous.io/mcp).
 
 ## Without a connection
 

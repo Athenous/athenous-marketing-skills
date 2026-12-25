@@ -43,11 +43,11 @@ Start with the [Social Media Strategy workflow](skills/social-media-strategy/SKI
 
 Skills remain free to use without a connection. Connected capabilities depend on your plan, permissions, available tools and linked accounts. Drafts are not published automatically. Advertising skills can also work with manual exports; do not assume ad data or campaign changes are available through MCP.
 
-See the [workflow walkthrough](docs/mcp-workflows.md), [hosted MCP capability matrix](docs/hosted-mcp-capabilities.md), [per-Skill MCP capability matrix](docs/mcp-capability-matrix.md), [troubleshooting](docs/troubleshooting.md), and [multi-Skill agency workflows](docs/agency-workflows.md).
+See the [workflow walkthrough](docs/mcp-workflows.md), [Athenous MCP reference](https://developers.athenous.io/mcp), [troubleshooting](docs/troubleshooting.md), and [multi-Skill agency workflows](docs/agency-workflows.md).
 
 ## ChatGPT plugin
 
-The repository includes an Agent Plugin manifest, 50 Skill folders and an optional hosted Athenous MCP configuration intended for compatible ChatGPT environments. This confirms the files are packaged; it does **not** by itself verify installation, Skill discovery, OAuth connection or runtime execution in ChatGPT. See the [benchmark status and protocol](docs/benchmarking.md) for what has and has not been tested.
+The repository includes an Agent Plugin manifest, 50 Skill folders and an optional hosted Athenous MCP configuration intended for compatible ChatGPT environments. This confirms the files are packaged; it does **not** by itself verify installation, Skill discovery, OAuth connection or runtime execution in ChatGPT. See the [compatibility matrix](docs/compatibility-matrix.md) for what has and has not been verified.
 
 - [ChatGPT installation and connection guide](docs/chatgpt.md)
 - [Claude setup guide](docs/claude.md)
