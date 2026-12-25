@@ -8,11 +8,14 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
 MAP_PATH = ROOT / "docs" / "skill-mcp-map.json"
+sys.path.insert(0, str(ROOT / "scripts"))
+from hosted_mcp_docs import hosted_tool_names
 
 WHEN = {
     "ab-test-analyst": "Use when comparing experiment variants, reading a test result, or deciding whether to ship, iterate or continue a marketing test.",
@@ -213,7 +216,7 @@ def main() -> None:
     if not isinstance(skills, dict) or set(skills) != set(catalogue):
         raise SystemExit("docs/skill-mcp-map.json must cover every catalogue Skill exactly once")
 
-    documented = set(json.loads((ROOT / "docs" / "hosted-mcp-tools.json").read_text())["tools"])
+    documented = set(hosted_tool_names())
     for name in catalogue:
         spec = skills[name]
         tools = unique(spec.get("tools") or [])

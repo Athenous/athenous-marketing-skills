@@ -12,6 +12,9 @@ from pathlib import Path
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from hosted_mcp_docs import hosted_tool_names
+
 VALIDATOR_PATH = ROOT / "tests" / "validate_skill_capabilities.py"
 SPEC = importlib.util.spec_from_file_location("validate_skill_capabilities", VALIDATOR_PATH)
 VALIDATOR = importlib.util.module_from_spec(SPEC)
@@ -24,7 +27,6 @@ class SkillCapabilityValidatorTests(unittest.TestCase):
         shutil.copytree(ROOT / "skills", fixture / "skills")
         (fixture / "docs").mkdir()
         shutil.copy2(ROOT / "catalogue.json", fixture / "catalogue.json")
-        shutil.copy2(ROOT / "docs" / "hosted-mcp-tools.json", fixture / "docs" / "hosted-mcp-tools.json")
         shutil.copy2(ROOT / "docs" / "skill-mcp-map.json", fixture / "docs" / "skill-mcp-map.json")
         return fixture
 
@@ -51,7 +53,7 @@ class SkillCapabilityValidatorTests(unittest.TestCase):
     def test_map_covers_catalogue_and_inventory(self):
         catalogue = json.loads((ROOT / "catalogue.json").read_text(encoding="utf-8"))["skills"]
         mapping = json.loads((ROOT / "docs" / "skill-mcp-map.json").read_text(encoding="utf-8"))["skills"]
-        documented = set(json.loads((ROOT / "docs" / "hosted-mcp-tools.json").read_text(encoding="utf-8"))["tools"])
+        documented = set(hosted_tool_names())
         self.assertEqual(set(mapping), set(catalogue))
         named = {tool for spec in mapping.values() for tool in spec["tools"]}
         self.assertTrue(named <= documented)

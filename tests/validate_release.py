@@ -5,6 +5,8 @@ import re
 import sys
 
 root = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(root / "scripts"))
+from hosted_mcp_docs import hosted_tool_names
 
 
 def read(path):
@@ -35,10 +37,13 @@ for path in ("plugin.json", ".claude-plugin/plugin.json", ".claude-plugin/market
     if version != "1.0.0":
         errors.append(path + ": inconsistent version")
 
-mcp_inventory = load("docs/hosted-mcp-tools.json")
-documented_tools = mcp_inventory.get("tools", [])
-if not isinstance(documented_tools, list) or len(documented_tools) != 52 or len(set(documented_tools)) != 52:
-    errors.append("docs/hosted-mcp-tools.json: expected 52 unique documented hosted tools")
+try:
+    documented_tools = hosted_tool_names()
+except ValueError as exc:
+    errors.append(str(exc))
+    documented_tools = []
+if len(documented_tools) != 52 or len(set(documented_tools)) != 52:
+    errors.append("public MCP docs: expected 52 unique documented hosted tools")
 
 catalogue_doc = read("docs/catalogue.md")
 if not re.search(r"(?m)^Version 1\.0\.0\.", catalogue_doc):

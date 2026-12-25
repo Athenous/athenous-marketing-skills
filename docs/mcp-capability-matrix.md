@@ -1,6 +1,6 @@
 # Per-Skill MCP capability matrix
 
-**Source of truth:** [Athenous MCP reference](https://developers.athenous.io/mcp) and `docs/hosted-mcp-tools.json`.  
+**Source of truth:** [Athenous MCP reference](https://developers.athenous.io/mcp).  
 **Per-Skill map:** `docs/skill-mcp-map.json`.  
 Runtime discovery, workspace binding, scopes, role, plan and consent remain authoritative. A named tool is not a guarantee that the current session exposes it.
 

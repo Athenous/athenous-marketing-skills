@@ -1,10 +1,13 @@
 """Consistency checks for Skill structure, links and Athenous capability text."""
 import json
 import re
+import sys
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from hosted_mcp_docs import hosted_tool_names
 
 
 def section(text, heading):
@@ -17,7 +20,7 @@ class SkillConsistencyTests(unittest.TestCase):
     def setUpClass(cls):
         cls.texts = {p.parent.name: p.read_text(encoding="utf-8") for p in (ROOT / "skills").glob("*/SKILL.md")}
         cls.map = json.loads((ROOT / "docs" / "skill-mcp-map.json").read_text(encoding="utf-8"))["skills"]
-        cls.hosted = set(json.loads((ROOT / "docs" / "hosted-mcp-tools.json").read_text(encoding="utf-8"))["tools"])
+        cls.hosted = set(hosted_tool_names())
 
     def test_frontmatter_name_matches_folder_and_prompts_use_it(self):
         for name, text in sorted(self.texts.items()):

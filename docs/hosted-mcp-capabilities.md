@@ -57,7 +57,7 @@ Never describe these as available through the hosted OAuth connection. A local A
 
 ## Runtime inventory
 
-The public reference and `hosted-mcp-tools.json` document the 52-tool hosted OAuth catalogue. A live session can expose a subset, depending on client, plan, role, scopes and consent. Skills must discover the tools listed in the current session.
+The public reference documents the 52-tool hosted OAuth catalogue. A live session can expose a subset, depending on client, plan, role, scopes and consent. Skills must discover the tools listed in the current session.
 
 ## Rules for every Skill
 

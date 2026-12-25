@@ -27,6 +27,7 @@ INTERNAL_PUBLIC_PATHS = (
     "docs/connection-and-conversion.md",
     "docs/benchmark-evidence.md",
     "docs/hosted-mcp-smoke-test.md",
+    "docs/hosted-mcp-tools.json",
     "docs/release-1.0.md",
     "docs/chatgpt-mcp-smoke-test-2026-12-23.md",
     "docs/chatgpt-skill-execution-social-media-strategy-2026-12-23.md",

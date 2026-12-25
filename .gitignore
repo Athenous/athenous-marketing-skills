@@ -5,3 +5,4 @@ tests/*.jsonl
 tests/runtime-inventories/
 docs/*smoke-test*.md
 docs/*skill-execution*.md
+docs/hosted-mcp-tools.json

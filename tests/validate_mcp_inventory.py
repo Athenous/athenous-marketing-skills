@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Compare a sanitized runtime MCP tool inventory with the documented hosted list."""
+"""Compare a sanitized runtime MCP tool inventory with the public hosted list."""
 import argparse
 import json
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DOCUMENTED = ROOT / "docs" / "hosted-mcp-tools.json"
+sys.path.insert(0, str(ROOT / "scripts"))
+from hosted_mcp_docs import MCP_DOCS, hosted_tool_names  # noqa: E402
 
 
 def names_from(value, label):
@@ -19,27 +20,15 @@ def names_from(value, label):
     return set(value)
 
 
-def documented_names_from(value):
-    """Validate the documented inventory envelope before reading its metadata."""
-    if not isinstance(value, dict):
-        raise ValueError("documented inventory must be a JSON object with tools and source fields")
-    if value.get("source") != "https://developers.athenous.io/mcp":
-        raise ValueError("documented inventory source must be the official MCP reference")
-    names = names_from(value, "documented inventory")
-    if not names:
-        raise ValueError("documented inventory must not be empty")
-    return names
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--runtime-inventory", help="Optional sanitized JSON array (or object with a tools array) exported from a live client session")
     args = parser.parse_args()
 
     try:
-        documented_data = json.loads(DOCUMENTED.read_text(encoding="utf-8"))
-        documented = documented_names_from(documented_data)
+        documented = set(hosted_tool_names())
         print(f"Documented hosted tools: {len(documented)}")
+        print(f"Source: {MCP_DOCS}")
 
         if not args.runtime_inventory:
             print("Runtime comparison: not supplied (documentation structure only; no live claim made).")

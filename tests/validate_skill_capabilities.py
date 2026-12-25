@@ -8,6 +8,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from hosted_mcp_docs import hosted_tool_names  # noqa: E402
+
 LOCAL_ONLY = {
     "delete_post",
     "publish_post",
@@ -69,7 +72,7 @@ def category_list(spec: dict, key: str) -> list[str] | None:
 def main() -> int:
     errors = []
     catalogue = json.loads((ROOT / "catalogue.json").read_text(encoding="utf-8"))["skills"]
-    documented = set(json.loads((ROOT / "docs" / "hosted-mcp-tools.json").read_text(encoding="utf-8"))["tools"])
+    documented = set(hosted_tool_names())
     mapping = json.loads((ROOT / "docs" / "skill-mcp-map.json").read_text(encoding="utf-8"))
     skills = mapping.get("skills")
     if mapping.get("source") != "https://developers.athenous.io/mcp":

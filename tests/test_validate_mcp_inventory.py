@@ -1,4 +1,4 @@
-"""Regression tests for malformed documented MCP inventory payloads."""
+"""Regression tests for the public hosted MCP inventory validator."""
 import contextlib
 import importlib.util
 import io
@@ -14,34 +14,37 @@ SPEC = importlib.util.spec_from_file_location("validate_mcp_inventory", VALIDATO
 VALIDATOR = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(VALIDATOR)
 
+DOCS_PATH = ROOT / "scripts" / "hosted_mcp_docs.py"
+DOCS_SPEC = importlib.util.spec_from_file_location("hosted_mcp_docs", DOCS_PATH)
+DOCS = importlib.util.module_from_spec(DOCS_SPEC)
+DOCS_SPEC.loader.exec_module(DOCS)
+
+SAMPLE_HTML = """
+<table>
+<tr><td><code>list_posts</code></td><td>None.</td><td>List posts.</td></tr>
+<tr><td><code>list_connectors</code></td><td>None.</td><td>List connectors.</td></tr>
+</table>
+<h2>Tools with an API key only</h2>
+<table>
+<tr><td><code>publish_post</code></td><td>None.</td><td>Publish a post.</td></tr>
+</table>
+"""
+
 
 class McpInventoryValidatorTests(unittest.TestCase):
-    def run_with_documented_payload(self, payload):
-        with tempfile.TemporaryDirectory() as directory:
-            inventory = Path(directory) / "hosted-mcp-tools.json"
-            inventory.write_text(json.dumps(payload), encoding="utf-8")
-            stdout = io.StringIO()
-            stderr = io.StringIO()
-            with patch.object(VALIDATOR, "DOCUMENTED", inventory), patch(
-                "sys.argv", ["validate_mcp_inventory.py"]
-            ), contextlib.redirect_stdout(stdout), contextlib.redirect_stderr(stderr):
-                code = VALIDATOR.main()
-            return code, stdout.getvalue(), stderr.getvalue()
+    def test_public_docs_parser_keeps_hosted_tools_only(self):
+        self.assertEqual(DOCS.hosted_tool_names(SAMPLE_HTML), ["list_posts", "list_connectors"])
 
-    def test_documented_inventory_array_returns_controlled_error(self):
-        code, stdout, stderr = self.run_with_documented_payload(["list_posts"])
-        self.assertEqual(code, 2)
-        self.assertIn("ERROR: documented inventory must be a JSON object", stderr)
-        self.assertNotIn("Traceback", stderr)
+    def test_public_docs_parser_requires_api_key_section(self):
+        with self.assertRaises(ValueError):
+            DOCS.hosted_tool_names("<table><tr><td><code>list_posts</code></td></tr></table>")
 
-    def test_documented_inventory_requires_official_source_and_tools(self):
-        payload = {
-            "source": "https://developers.athenous.io/mcp",
-            "tools": ["list_posts", "list_connectors"],
-        }
-        code, stdout, stderr = self.run_with_documented_payload(payload)
-        self.assertEqual(code, 0, stderr)
-        self.assertIn("Documented hosted tools: 2", stdout)
+    def test_live_public_docs_list_hosted_tools(self):
+        names = DOCS.hosted_tool_names()
+        self.assertGreaterEqual(len(names), 1)
+        self.assertEqual(len(names), len(set(names)))
+        self.assertIn("whoami", names)
+        self.assertNotIn("publish_post", names)
 
     def test_runtime_inventory_still_accepts_array_or_object(self):
         self.assertEqual(VALIDATOR.names_from(["list_posts"], "runtime inventory"), {"list_posts"})
@@ -51,25 +54,20 @@ class McpInventoryValidatorTests(unittest.TestCase):
         )
 
     def test_runtime_subset_is_allowed_and_undocumented_tools_fail(self):
-        documented = {
-            "source": "https://developers.athenous.io/mcp",
-            "tools": ["list_posts", "list_connectors"],
-        }
+        documented = ["list_posts", "list_connectors"]
         with tempfile.TemporaryDirectory() as directory:
-            inventory = Path(directory) / "hosted-mcp-tools.json"
-            inventory.write_text(json.dumps(documented), encoding="utf-8")
             subset = Path(directory) / "subset.json"
             subset.write_text(json.dumps({"tools": ["list_posts"]}), encoding="utf-8")
             extra = Path(directory) / "extra.json"
             extra.write_text(json.dumps({"tools": ["list_posts", "publish_post"]}), encoding="utf-8")
             stdout = io.StringIO()
-            with patch.object(VALIDATOR, "DOCUMENTED", inventory), patch(
+            with patch.object(VALIDATOR, "hosted_tool_names", return_value=documented), patch(
                 "sys.argv", ["validate_mcp_inventory.py", "--runtime-inventory", str(subset)]
             ), contextlib.redirect_stdout(stdout):
                 self.assertEqual(VALIDATOR.main(), 0)
             self.assertIn("SESSION SUBSET", stdout.getvalue())
             stdout = io.StringIO()
-            with patch.object(VALIDATOR, "DOCUMENTED", inventory), patch(
+            with patch.object(VALIDATOR, "hosted_tool_names", return_value=documented), patch(
                 "sys.argv", ["validate_mcp_inventory.py", "--runtime-inventory", str(extra)]
             ), contextlib.redirect_stdout(stdout):
                 self.assertEqual(VALIDATOR.main(), 1)
