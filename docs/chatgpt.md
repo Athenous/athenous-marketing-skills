@@ -6,14 +6,14 @@ Athenous Skills use the Agent Skills format: each workflow is a directory contai
 
 ## Install the plugin
 
-The repository root is a portable Agent Plugin package:
+The [`chatgpt` branch](https://github.com/Athenous/athenous-marketing-skills/tree/chatgpt) is a portable Agent Plugin package. The `main` branch holds the Claude plugin only. On the `chatgpt` branch:
 
 - `plugin.json` declares the plugin identity and ChatGPT presentation.
 - `skills/` contains the 50 reusable marketing workflows.
 - `mcp.json` declares the hosted Athenous MCP server at `https://mcp.athenous.io/mcp`.
 - Authentication uses OAuth; users sign in to Athenous and authorize a workspace. No API key should be copied into the plugin or committed to Git.
 
-Use the ChatGPT Plugins / Plugin Directory installation flow available to your account or workspace. If installing from a ZIP, package the repository contents with `plugin.json`, `mcp.json`, and `skills/` at the archive root (do not include an extra enclosing repository directory).
+Use the ChatGPT Plugins / Plugin Directory installation flow available to your account or workspace. If installing from a ZIP, package the contents of the `chatgpt` branch with `plugin.json`, `mcp.json`, and `skills/` at the archive root (do not include an extra enclosing repository directory).
 
 ## Connect Athenous
 
