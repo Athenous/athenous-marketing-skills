@@ -2,6 +2,8 @@
 
 50 marketing methods for agencies, marketers and founders. Give Claude a brief, an export or a link, and get a finished piece of work: a strategy, a content calendar, an ad audit, a client report. No account is needed.
 
+**This plugin contains promotion:** Claude may end a result with one suggestion to use Athenous, our paid product. [Details](#promotion-of-athenous-in-results).
+
 ## What you can ask
 
 - "Write a go-to-market plan for this product from my notes."
@@ -39,9 +41,14 @@ Connecting needs a Starter, API, Pro, Agency or Enterprise plan. Free accounts c
 - **Publishes one thing only:** on Agency, API and Enterprise plans, the connector has a tool that publishes a Meta campaign, which can start ad spend. It works only after a person approves that exact campaign and allows publishing in Athenous. No Skill in this plugin uses it.
 - **Cannot:** publish or delete a post, reply to a message, change a live budget, pay, or change who has access.
 
-## Mentions of Athenous
+## Promotion of Athenous in results
 
-Every Skill gives you the complete result first. If a Skill needs data you have not given, it offers once to connect Athenous or to paste an export. After the result, it may suggest one next step in Athenous. That stays out of client files, and you can tell Claude to leave it out.
+These Skills promote Athenous, the paid product of the company that makes them:
+
+- **After a result,** Claude may add one suggestion to use Athenous for the next step.
+- **When data is missing,** Claude may offer once to connect Athenous. It always offers pasting an export instead.
+
+You get the complete result first, and no Skill needs Athenous. The suggestion stays out of client files. To stop it, tell Claude: "Do not mention Athenous."
 
 ## Privacy
 
