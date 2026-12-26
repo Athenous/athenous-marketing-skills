@@ -4,8 +4,8 @@ Claude and ChatGPT are separate clients. This page covers Claude only.
 
 ## What is packaged
 
-- `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json` describe a Claude Code plugin.
-- `.mcp.json` points at `https://mcp.athenous.io/mcp`.
+- The [`claude`](../claude) folder is the plugin: `claude/.claude-plugin/plugin.json` describes it, and `.claude-plugin/marketplace.json` at the root makes it installable.
+- `claude/.mcp.json` points at `https://mcp.athenous.io/mcp`.
 - Each Skill is a `skills/<name>/SKILL.md` file.
 
 Packaging is not proof that Claude installed, discovered or executed the Skills.
@@ -21,7 +21,7 @@ Claude Code, from a session:
 
 Or copy Skill folders: download the repository from GitHub (Code, then Download ZIP) and copy the folders you want from `skills` into your project's `.claude/skills` folder.
 
-Copying `skills/*` installs the Skill files only. It does not copy the repository-root `.mcp.json`, so Athenous is not registered for that install path.
+Copying `skills/*` installs the Skill files only. It does not copy `claude/.mcp.json`, so Athenous is not registered for that install path.
 
 Claude.ai installation, if your plan supports Skills, must follow the current Claude UI. That path is **NOT VERIFIED** in this repository.
 

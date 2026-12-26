@@ -2,13 +2,13 @@
 
 ## ChatGPT plugin
 
-The [`chatgpt` branch](https://github.com/Athenous/athenous-marketing-skills/tree/chatgpt) includes an Agent Plugin manifest, 50 Skill folders and an optional hosted Athenous MCP configuration intended for compatible ChatGPT environments. This confirms the files are packaged; it does **not** by itself verify installation, Skill discovery, OAuth connection or runtime execution in ChatGPT. See the [compatibility matrix](compatibility-matrix.md) for what has and has not been verified.
+The [`chatgpt`](../chatgpt) folder includes an Agent Plugin manifest, 50 Skill folders and an optional hosted Athenous MCP configuration intended for compatible ChatGPT environments. This confirms the files are packaged; it does **not** by itself verify installation, Skill discovery, OAuth connection or runtime execution in ChatGPT. See the [compatibility matrix](compatibility-matrix.md) for what has and has not been verified.
 
 - [ChatGPT installation and connection guide](chatgpt.md)
 - [Claude setup guide](claude-setup.md)
 - [Compatibility matrix](compatibility-matrix.md)
 - [Athenous ChatGPT setup](https://athenous.io/integrations/mcp/chatgpt/)
-- Plugin manifest and MCP configuration: `plugin.json` and `mcp.json`, on the [`chatgpt` branch](https://github.com/Athenous/athenous-marketing-skills/tree/chatgpt)
+- Plugin manifest and MCP configuration: `plugin.json` and `mcp.json`, in the [`chatgpt`](../chatgpt) folder
 
 Keep these stages separate: manual Skill installation, automatic Skill discovery, Skill execution, MCP connection, MCP tool discovery, and a successful end-to-end workflow. This repository does not claim automatic discovery or installation in ChatGPT or Claude.
 

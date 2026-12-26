@@ -21,7 +21,7 @@ This matrix separates packaging, installation, discovery, execution and MCP. A l
 
 ### ChatGPT
 
-- The `chatgpt` branch is packaged as an Agent Plugin with `plugin.json`, `mcp.json` and `skills/`.
+- The `chatgpt` folder is packaged as an Agent Plugin with `plugin.json`, `mcp.json` and `skills/`.
 - ChatGPT plugin installation and automatic Skill discovery are **NOT VERIFIED**.
 - Connecting MCP does not install Skills. Installing Skills does not connect MCP.
 
