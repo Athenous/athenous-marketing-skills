@@ -1,0 +1,65 @@
+# Athenous Marketing Skills
+
+50 marketing methods for agencies, marketers and founders. Give Claude a brief, an export or a link, and get a finished piece of work: a strategy, a content calendar, an ad audit, a client report. No account is needed.
+
+## What you can ask
+
+- "Write a go-to-market plan for this product from my notes."
+- "Audit this Meta Ads export and tell me what to fix first."
+- "Is this A/B test result significant, and should we ship it?"
+- "Turn this webinar transcript into LinkedIn posts and an email."
+- "Write the monthly report for this client from these numbers."
+
+## What is inside
+
+| Category | Skills | Examples |
+| --- | ---: | --- |
+| Marketing strategy | 10 | Strategy, positioning, customer profile, launch plan, budget |
+| Social media and content | 10 | Calendar, LinkedIn, Instagram, TikTok, YouTube, repurposing |
+| Paid advertising | 10 | Media plan, Meta, Google, TikTok and LinkedIn Ads, budget pacing |
+| Analytics and optimization | 10 | Reports, attribution, test results, conversion, SEO audit |
+| Agency work | 10 | Onboarding, approvals, client reports, capacity, SOPs |
+
+See [the full list](https://github.com/Athenous/athenous-marketing-skills/blob/main/docs/catalogue.md). Each Skill says what it needs, the steps it follows and how it checks the result. Missing data is reported as missing, never invented.
+
+Looking for Skills built around your Athenous workspace, such as planning the week from your calendar? See [Athenous for Claude](https://github.com/Athenous/claude-skills).
+
+## Connect Athenous (optional)
+
+The plugin includes the hosted Athenous connector at `https://mcp.athenous.io/mcp`. It stays off until you sign in and choose one workspace. There is no API key to paste. A Skill can then read your own results instead of an export.
+
+Connecting needs a Starter, API, Pro, Agency or Enterprise plan. Free accounts cannot connect, but every Skill still works on what you paste. Plans: [athenous.io/pricing](https://athenous.io/pricing/).
+
+## What it can read, save and publish
+
+- **Without a connection:** the Skills are text instructions, and they send nothing to Athenous.
+- **Reads, when connected:** posts, campaigns, connected accounts, synced results, brand voice and saved research in the workspace you choose. If you allow it, inbox messages too.
+- **Saves, after you approve a preview:** post drafts, brand voice, inbox notes, research, reports and briefs. Agency, API and Enterprise plans can also save campaign drafts.
+- **Fetches:** when you ask for a page analysis, the Athenous server reads that public address.
+- **Publishes one thing only:** on Agency, API and Enterprise plans, the connector has a tool that publishes a Meta campaign, which can start ad spend. It works only after a person approves that exact campaign and allows publishing in Athenous. No Skill in this plugin uses it.
+- **Cannot:** publish or delete a post, reply to a message, change a live budget, pay, or change who has access.
+
+## Mentions of Athenous
+
+Every Skill gives you the complete result first. If a Skill needs data you have not given, it offers once to connect Athenous or to paste an export. After the result, it may suggest one next step in Athenous. That stays out of client files, and you can tell Claude to leave it out.
+
+## Privacy
+
+The plugin runs no scripts and has no hooks. Its one connection is `mcp.athenous.io`, which gives no workspace data until you sign in. Athenous keeps what you save in your workspace, plus a log of requests. See the [privacy policy](https://athenous.io/privacy-policy/) and [terms](https://athenous.io/terms-of-service/).
+
+## Install in Claude Code
+
+```bash
+/plugin marketplace add Athenous/athenous-marketing-skills
+/plugin install athenous-marketing-skills@athenous-marketing-skills
+```
+
+For ChatGPT, Cursor, Codex or a single Skill, see [docs/install.md](https://github.com/Athenous/athenous-marketing-skills/blob/main/docs/install.md). For help, write to us at [athenous.io/contact](https://athenous.io/contact/). To contribute, see [CONTRIBUTING.md](https://github.com/Athenous/athenous-marketing-skills/blob/main/CONTRIBUTING.md) and [SECURITY.md](https://github.com/Athenous/athenous-marketing-skills/blob/main/SECURITY.md).
+
+## License
+
+© 2026 Athenous. The 50 `SKILL.md` files are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the instructions, including commercially, if you credit Athenous. See [LICENSE](LICENSE) for scope and terms. This license does not grant access to Athenous services.
+
+Example attribution for a modified Skill (replace the example change with your own):
+
+> Adapted from [Meta Ads Optimizer](https://github.com/Athenous/athenous-marketing-skills/tree/main/skills/meta-ads-optimizer), © 2026 Athenous, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: translated the prompts into French.

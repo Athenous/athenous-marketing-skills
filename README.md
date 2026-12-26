@@ -24,6 +24,14 @@ See [the full list](docs/catalogue.md). Each Skill says what it needs, the steps
 
 Looking for Skills built around your Athenous workspace, such as planning the week from your calendar? See [Athenous for Claude](https://github.com/Athenous/claude-skills).
 
+## Folders
+
+| Folder | For |
+| --- | --- |
+| [`claude`](claude) | The Claude plugin, as submitted to Claude's directory |
+| [`chatgpt`](chatgpt) | The ChatGPT package |
+| [`skills`](skills) | The 50 Skills on their own, for Cursor, Codex, Gemini and other apps |
+
 ## Connect Athenous (optional)
 
 The plugin includes the hosted Athenous connector at `https://mcp.athenous.io/mcp`. It stays off until you sign in and choose one workspace. There is no API key to paste. A Skill can then read your own results instead of an export.

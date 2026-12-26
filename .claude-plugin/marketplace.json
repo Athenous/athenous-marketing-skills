@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "athenous-marketing-skills",
-      "source": "./",
+      "source": "./claude",
       "description": "50 marketing methods for agencies, marketers and founders: strategy, social, paid ads, analytics, SEO and agency work. Each one works on what you paste, with no account. Connect Athenous to also read your own workspace."
     }
   ]
