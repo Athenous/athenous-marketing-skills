@@ -14,7 +14,7 @@ Use the free Skills with manually supplied data, or connect Athenous for support
 
 ## Hosted OAuth capability boundaries
 
-The hosted OAuth server exposes only its documented tools, scopes and workspace permissions. It can read supported social and campaign data, sync supported analytics, return read-only campaign recommendations, and perform certain confirmed draft or metadata workflows. It cannot approve or publish posts, delete posts, launch or publish campaigns, delete campaigns, change campaign budgets, or change live automations. The separate local API-key server has a different tool surface and must not be described as available through hosted OAuth. See the [Athenous MCP reference](https://developers.athenous.io/mcp).
+The hosted OAuth server exposes only its documented tools, scopes and workspace permissions. It can read supported social and campaign data, sync supported analytics, return read-only campaign recommendations, and perform certain confirmed draft or metadata workflows. It cannot approve or publish posts, delete posts or campaigns, change live campaign budgets, or change live automations. Its one publishing tool publishes a Meta campaign, only after a person approves that exact campaign and allows publishing in Athenous; no Skill here uses it. The separate local API-key server has a different tool surface and must not be described as available through hosted OAuth. See the [Athenous MCP reference](https://developers.athenous.io/mcp).
 
 ## Without a connection
 
@@ -24,5 +24,5 @@ Provide a social performance export and upcoming calendar. The Skill can analyze
 
 - Performance analysis: ask for available social metrics and a prioritized interpretation, including date range and missing data.
 - Brand-aligned copy: use brand voice data if the current session exposes it; otherwise provide a brand brief.
-- Advertising: use campaign exports or authorized read tools. Do not imply campaign editing, publishing or budget changes are available through hosted OAuth.
+- Advertising: use campaign exports or authorized read tools. These Skills do not edit or publish campaigns or change budgets.
 - Competitive intelligence: use [`competitor-analysis`](../skills/competitor-analysis/SKILL.md). Discover listed Spy tools, reuse saved analyses, and analyze public URLs without saving unless the user approves a confirmed save. Do not invent spend, ROAS, revenue, conversion rate, targeting or ad-library inventory.

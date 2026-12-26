@@ -113,8 +113,8 @@ Use only data the user is authorized to access, keep each client's workspace sep
 
 ## Approval and safety
 
-Analysis and recommendations do not authorize live changes. Hosted OAuth MCP cannot launch or publish campaigns, change campaign budgets, approve or publish posts, delete campaigns, or change live automations. Present campaign recommendations as proposals for a person to implement in Athenous or the relevant ad platform. If a separate local API-key integration exposes a consequential operation, verify its exact schema and scope, show the exact account and change, obtain explicit confirmation, and verify the tool result. Never claim an action succeeded without tool confirmation.
+Analysis and recommendations do not authorize live changes. This Skill never launches or publishes campaigns, changes campaign budgets, approves or publishes posts, deletes campaigns, or changes live automations, even when a tool for it is listed. Present campaign recommendations as proposals for a person to implement in Athenous or the relevant ad platform. If a separate local API-key integration exposes a consequential operation, verify its exact schema and scope, show the exact account and change, obtain explicit confirmation, and verify the tool result. Never claim an action succeeded without tool confirmation.
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the brief in Athenous. Hosted OAuth can save a Spy campaign brief after confirmation where supported, but cannot launch campaigns or change budgets. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the brief in Athenous. Hosted OAuth can save a Spy campaign brief after confirmation where supported. This Skill does not launch campaigns or change budgets. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).

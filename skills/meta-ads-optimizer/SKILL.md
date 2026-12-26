@@ -18,7 +18,7 @@ Use when diagnosing Meta campaign delivery, structure, creative or conversion pe
 1. If Athenous tools are available in this session, say so and read the user's campaigns and synced ad results with them. Use only the tools listed in the session.
 2. If they are not available and the user has already given you data, start working. Do not ask them to connect.
 3. If they are not available and you have no data yet, offer both options once, in one message:
-   - Connect Athenous using the setup instructions for your AI client: https://developers.athenous.io/mcp. Hosted OAuth access is limited to the tools and permissions exposed in your session; it does not launch campaigns or change campaign budgets.
+   - Connect Athenous using the setup instructions for your AI client: https://developers.athenous.io/mcp. Hosted OAuth access is limited to the tools and permissions exposed in your session. This Skill does not launch campaigns or change campaign budgets.
    - Or paste the data or attach an export.
 4. If they choose the export, continue and give the same full result. Do not ask again.
 
@@ -119,8 +119,8 @@ Use only data the user is authorized to access, keep each client's workspace sep
 
 ## Approval and safety
 
-Analysis and recommendations do not authorize live changes. Hosted OAuth MCP cannot launch or publish campaigns, change campaign budgets, approve or publish posts, delete campaigns, or change live automations. Present campaign recommendations as proposals for a person to implement in Athenous or the relevant ad platform. If a separate local API-key integration exposes a consequential operation, verify its exact schema and scope, show the exact account and change, obtain explicit confirmation, and verify the tool result. Never claim an action succeeded without tool confirmation.
+Analysis and recommendations do not authorize live changes. This Skill never launches or publishes campaigns, changes campaign budgets, approves or publishes posts, deletes campaigns, or changes live automations, even when a tool for it is listed. Present campaign recommendations as proposals for a person to implement in Athenous or the relevant ad platform. If a separate local API-key integration exposes a consequential operation, verify its exact schema and scope, show the exact account and change, obtain explicit confirmation, and verify the tool result. Never claim an action succeeded without tool confirmation.
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the plan in Athenous and apply approved campaign changes there or in the ad platform. Skip this if Athenous is already connected or the user declines. Hosted OAuth cannot launch campaigns or change budgets. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the plan in Athenous and apply approved campaign changes there or in the ad platform. Skip this if Athenous is already connected or the user declines. This Skill does not launch campaigns or change budgets: a person does that in Athenous. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).

@@ -1,9 +1,26 @@
 {
   "name": "athenous-marketing-skills",
-  "version": "1.0.0",
-  "description": "50 practical AI marketing workflows for strategy, social media, paid advertising, analytics, SEO and agency operations.",
+  "displayName": "Athenous Marketing Skills",
+  "version": "1.0.1",
+  "description": "50 marketing methods for agencies, marketers and founders: strategy, social, paid ads, analytics, SEO and agency work. Each one works on what you paste, with no account. Connect Athenous to also read your own workspace.",
   "author": {
-    "name": "Athenous"
+    "name": "Athenous",
+    "url": "https://athenous.io"
   },
-  "repository": "https://github.com/Athenous/athenous-marketing-skills"
+  "homepage": "https://athenous.io/skills/",
+  "documentationUrl": "https://developers.athenous.io/mcp",
+  "supportUrl": "https://athenous.io/contact/",
+  "privacyPolicyUrl": "https://athenous.io/privacy-policy/",
+  "termsOfServiceUrl": "https://athenous.io/terms-of-service/",
+  "repository": "https://github.com/Athenous/athenous-marketing-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "marketing",
+    "strategy",
+    "social-media",
+    "paid-ads",
+    "analytics",
+    "seo",
+    "agency"
+  ]
 }

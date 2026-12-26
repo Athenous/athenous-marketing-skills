@@ -115,7 +115,7 @@ Use only data the user is authorized to access, keep each client's workspace sep
 - Use only metrics and fields that the reporting tools actually return for the authorized workspace. Report the date range, source and last sync where the tool provides them.
 - List missing metrics and data gaps, and use supplied exports to fill them. Never say that analytics were retrieved when the tool was missing, denied or empty.
 - Label each figure as observed, calculated or estimated, and keep recommendations separate from results.
-- Campaign data is read-only through hosted OAuth. Present fixes as recommendations for a person to apply.
+- This Skill only reads campaign data. Present fixes as recommendations for a person to apply.
 
 ## Safety
 
@@ -123,4 +123,4 @@ Use aggregate data where possible and protect personal information. Do not expos
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the underlying post and campaign results in Athenous. Hosted OAuth can read and sync supported analytics, but cannot change posts, campaigns, budgets or live automations. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the underlying post and campaign results in Athenous. This Skill reads and syncs supported analytics only: it does not change posts, campaigns, budgets or live automations. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
