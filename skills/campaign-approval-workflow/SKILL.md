@@ -107,4 +107,4 @@ Never infer client consent from silence or agency access. Before inviting users,
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user record approvals in Athenous, where a person approves drafts. Hosted OAuth cannot approve or publish posts, or launch campaigns. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user record approvals in Athenous, where a person approves drafts. This Skill does not approve or publish posts, or launch campaigns. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).

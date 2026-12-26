@@ -120,4 +120,4 @@ This Skill does not grant permissions. Before publishing, sending, changing camp
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the plan in Athenous and apply approved campaign changes there or in the ad platform. Skip this if Athenous is already connected or the user declines. Hosted OAuth cannot launch campaigns or change budgets. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the plan in Athenous and apply approved campaign changes there or in the ad platform. Skip this if Athenous is already connected or the user declines. This Skill does not launch campaigns or change budgets: a person does that in Athenous. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).

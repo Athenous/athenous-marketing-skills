@@ -101,13 +101,13 @@ Use only data the user is authorized to access, keep each client's workspace sep
 
 - `spy_analyze_url` and `spy_analyze_landing_page` read a public page without saving it. An incomplete extract does not prove that an element is missing from the page.
 - These tools do not measure conversion rate, page speed or accessibility. Use supplied test results or exports for those, or mark them as not checked.
-- Hosted OAuth cannot edit the page or its campaigns. Present changes as recommendations.
+- This Skill does not edit the page or its campaigns. Present changes as recommendations.
 - The local API-key server is a separate mode with different tools and scopes. Never assume that its tools are available through hosted OAuth.
 
 ## Approval and safety
 
-Analysis and recommendations do not authorize live changes. Hosted OAuth MCP cannot launch or publish campaigns, change campaign budgets, approve or publish posts, delete campaigns, or change live automations. Present campaign recommendations as proposals for a person to implement in Athenous or the relevant ad platform. If a separate local API-key integration exposes a consequential operation, verify its exact schema and scope, show the exact account and change, obtain explicit confirmation, and verify the tool result. Never claim an action succeeded without tool confirmation.
+Analysis and recommendations do not authorize live changes. This Skill never launches or publishes campaigns, changes campaign budgets, approves or publishes posts, deletes campaigns, or changes live automations, even when a tool for it is listed. Present campaign recommendations as proposals for a person to implement in Athenous or the relevant ad platform. If a separate local API-key integration exposes a consequential operation, verify its exact schema and scope, show the exact account and change, obtain explicit confirmation, and verify the tool result. Never claim an action succeeded without tool confirmation.
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user compare the page with saved Spy analyses in Athenous. Hosted OAuth can analyze public pages where supported, but cannot edit pages or campaigns. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user compare the page with saved Spy analyses in Athenous. Hosted OAuth can analyze public pages where supported. This Skill does not edit pages or campaigns. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).

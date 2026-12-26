@@ -15,7 +15,7 @@ If `/mcp` has no Athenous server, the Skills were probably copied without the pl
 
 ## The assistant offers to publish or change a budget
 
-Hosted OAuth cannot publish posts, launch campaigns or change budgets. Ask for a recommendation or a draft preview. A person completes publish, approval and budget changes in Athenous.
+These Skills do not publish posts, launch campaigns or change budgets. Ask for a recommendation or a draft preview. The Athenous connection itself has one tool that publishes: a Meta campaign, only after a person approves that exact campaign and allows publishing in Athenous. Posts, approvals and live budget changes stay in the app.
 
 ## A write did not return an identifier
 
