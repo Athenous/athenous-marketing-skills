@@ -5,13 +5,13 @@
   },
   "metadata": {
     "description": "Practical AI marketing Skills for agencies, marketers and campaign managers.",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   "plugins": [
     {
       "name": "athenous-marketing-skills",
       "source": "./claude",
-      "description": "50 marketing methods for agencies, marketers and founders: strategy, social, paid ads, analytics, SEO and agency work. Each one works on what you paste, with no account. Connect Athenous to also read your own workspace."
+      "description": "50 marketing methods: strategy, social, paid ads, analytics, SEO and agency work. Each works on what you paste, with no account. Results may end with one suggestion to use Athenous, our paid product, which you can also connect to read your own workspace."
     }
   ]
 }
