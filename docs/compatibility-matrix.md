@@ -15,7 +15,7 @@ This matrix separates packaging, installation, discovery, execution and MCP. A l
 
 ### Claude
 
-- Claude Code plugin install is documented in [claude.md](claude.md) and the README.
+- Claude Code plugin install is documented in [claude-setup.md](claude-setup.md) and the README.
 - Claude.ai Skills support, automatic discovery and hosted MCP execution are **NOT VERIFIED** here.
 - Do not treat Claude Code packaging as proof of Claude.ai behavior.
 
