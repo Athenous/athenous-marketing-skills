@@ -11,7 +11,7 @@
 
 Discover the tools listed in the current session. A documented tool can be absent because of plan, role, scopes or consent. Continue with exports or public URLs. Do not invent a tool or a successful read.
 
-If `/mcp` has no Athenous server, the Skills were probably copied without the plugin manifests. Copying `skills/*` does not register `https://mcp.athenous.io/mcp`. Add that server to the client's MCP configuration, then sign in. See [claude.md](claude.md).
+If `/mcp` has no Athenous server, the Skills were probably copied without the plugin manifests. Copying `skills/*` does not register `https://mcp.athenous.io/mcp`. Add that server to the client's MCP configuration, then sign in. See [claude-setup.md](claude-setup.md).
 
 ## The assistant offers to publish or change a budget
 

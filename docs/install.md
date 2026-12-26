@@ -5,7 +5,7 @@
 The repository includes an Agent Plugin manifest, 50 Skill folders and an optional hosted Athenous MCP configuration intended for compatible ChatGPT environments. This confirms the files are packaged; it does **not** by itself verify installation, Skill discovery, OAuth connection or runtime execution in ChatGPT. See the [compatibility matrix](compatibility-matrix.md) for what has and has not been verified.
 
 - [ChatGPT installation and connection guide](chatgpt.md)
-- [Claude setup guide](claude.md)
+- [Claude setup guide](claude-setup.md)
 - [Compatibility matrix](compatibility-matrix.md)
 - [Athenous ChatGPT setup](https://athenous.io/integrations/mcp/chatgpt/)
 - Plugin manifest: `plugin.json`
@@ -28,35 +28,19 @@ From a Claude Code session:
 
 The plugin includes the Athenous connection. It stays off until you sign in to Athenous: type `/mcp` in Claude Code. The Skills work without it.
 
-If you prefer direct installation, clone the repository and copy the selected Skill folders into your project's `.claude/skills/` directory:
+If you prefer to copy files, download the repository from GitHub (Code, then Download ZIP) and copy the folders you want from `skills` into your project's `.claude/skills` folder.
 
-```bash
-git clone https://github.com/Athenous/athenous-marketing-skills.git
-mkdir -p .claude/skills
-cp -R athenous-marketing-skills/skills/* .claude/skills/
-```
-
-That copy does not install `.mcp.json`. Register `https://mcp.athenous.io/mcp` in the client's MCP configuration before `/mcp` sign-in. See [docs/claude.md](claude.md).
+That copy does not install `.mcp.json`. Register `https://mcp.athenous.io/mcp` in the client's MCP configuration before `/mcp` sign-in. See [docs/claude-setup.md](claude-setup.md).
 
 ### Cursor
 
-Copy selected Skill folders into your project's `.cursor/skills/` directory (or use the Agent Skills location supported by your Cursor version):
-
-```bash
-mkdir -p .cursor/skills
-cp -R athenous-marketing-skills/skills/* .cursor/skills/
-```
+Copy the folders you want from `skills` into your project's `.cursor/skills` folder, or into the Agent Skills location your Cursor version supports.
 
 Copying Skill folders does not register Athenous MCP. Add `https://mcp.athenous.io/mcp` in Cursor's MCP settings before signing in.
 
 ### Codex and other Agent Skills-compatible clients
 
-Copy selected Skill folders into the `.agents/skills/` directory supported by your project/client:
-
-```bash
-mkdir -p .agents/skills
-cp -R athenous-marketing-skills/skills/* .agents/skills/
-```
+Copy the folders you want from `skills` into the `.agents/skills` folder your project or client supports.
 
 Copy-only installs do not register Athenous. Add the hosted server `https://mcp.athenous.io/mcp` in that client's MCP configuration before sign-in.
 

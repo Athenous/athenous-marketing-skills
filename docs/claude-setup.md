@@ -19,13 +19,7 @@ Claude Code, from a session:
 /plugin install athenous-marketing-skills@athenous-marketing-skills
 ```
 
-Or copy Skill folders:
-
-```bash
-git clone https://github.com/Athenous/athenous-marketing-skills.git
-mkdir -p .claude/skills
-cp -R athenous-marketing-skills/skills/* .claude/skills/
-```
+Or copy Skill folders: download the repository from GitHub (Code, then Download ZIP) and copy the folders you want from `skills` into your project's `.claude/skills` folder.
 
 Copying `skills/*` installs the Skill files only. It does not copy the repository-root `.mcp.json`, so Athenous is not registered for that install path.
 
