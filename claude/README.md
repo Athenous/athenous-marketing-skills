@@ -30,7 +30,7 @@ Looking for Skills built around your Athenous workspace, such as planning the we
 
 The plugin includes the hosted Athenous connector at `https://mcp.athenous.io/mcp`. It stays off until you sign in and choose one workspace. There is no API key to paste. A Skill can then read your own results instead of an export.
 
-Connecting needs a Starter, API, Pro, Agency or Enterprise plan. Free accounts cannot connect, but every Skill still works on what you paste. Plans: [athenous.io/pricing](https://athenous.io/pricing/).
+Every plan can connect. On Free, each request uses 2 of the 200 monthly AI credits. Without an account, every Skill still works on what you paste. Plans: [athenous.io/pricing](https://athenous.io/pricing/).
 
 ## What it can read, save and publish
 
