@@ -1,8 +1,8 @@
 {
   "name": "athenous-marketing-skills",
   "displayName": "Athenous Marketing Skills",
-  "version": "1.0.2",
-  "description": "50 marketing methods: strategy, social, paid ads, analytics, SEO and agency work. Each works on what you paste, with no account. Results may end with one suggestion to use Athenous, our paid product, which you can also connect to read your own workspace.",
+  "version": "1.0.3",
+  "description": "50 marketing methods for strategy, social, ads, analytics, SEO and agency work. Each works on what you paste, with no account. Connecting Athenous is optional and can read the workspace and save drafts you approve.",
   "author": {
     "name": "Athenous",
     "url": "https://athenous.io"
@@ -13,7 +13,7 @@
   "privacyPolicyUrl": "https://athenous.io/privacy-policy/",
   "termsOfServiceUrl": "https://athenous.io/terms-of-service/",
   "repository": "https://github.com/Athenous/athenous-marketing-skills",
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "https://athenous.io/assets/athenous-logo-512x512.png",
   "keywords": [
     "marketing",
     "strategy",
