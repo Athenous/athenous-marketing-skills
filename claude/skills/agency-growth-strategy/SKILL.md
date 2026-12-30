@@ -60,9 +60,7 @@ Ask only for critical missing inputs; state assumptions otherwise. Do not invent
 
 ### Copy/paste prompt
 
-```text
-Use agency-growth-strategy for [agency]. Goal: [revenue, margin, client or capacity target]. Current baseline: [clients, services, team, revenue/margin if supplied]. ICP/market: [segments/geography]. Time horizon: [period]. Constraints: [budget, team, delivery capacity]. Inputs: [data]. Check: agency size; services; niche; revenue/margins; client concentration; pipeline; conversion; capacity; churn; founder goals. Ask one critical question only if blocked; otherwise state assumptions and deliver a prioritized growth plan.
-```
+> Use agency-growth-strategy for [agency]. Goal: [revenue, margin, client or capacity target]. Current baseline: [clients, services, team, revenue/margin if supplied]. ICP/market: [segments/geography]. Time horizon: [period]. Constraints: [budget, team, delivery capacity]. Inputs: [data]. Check: agency size; services; niche; revenue/margins; client concentration; pipeline; conversion; capacity; churn; founder goals. Ask one critical question only if blocked; otherwise state assumptions and deliver a prioritized growth plan.
 
 ### Execution checklist
 
@@ -84,9 +82,7 @@ For each artifact, include the evidence or assumptions, actionable next steps an
 
 ### Example invocation
 
-```text
-Build an agency growth strategy for [agency] targeting [ICP]. We want [goal] over [period]. Current services/team/pipeline: [details]. Budget and capacity: [details]. Return prioritized initiatives, commercial positioning, owners, milestones and KPIs.
-```
+> Build an agency growth strategy for [agency] targeting [ICP]. We want [goal] over [period]. Current services/team/pipeline: [details]. Budget and capacity: [details]. Return prioritized initiatives, commercial positioning, owners, milestones and KPIs.
 
 ## Athenous tools
 
@@ -113,4 +109,4 @@ Do not change access, client commitments, live campaigns, budgets or external co
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review workspace posts and campaigns in Athenous when choosing proof for outreach. Hosted OAuth reads this data only and does not manage a sales pipeline. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review workspace posts and campaigns in Athenous when choosing proof for outreach. Hosted OAuth reads this data only and does not manage a sales pipeline. Availability depends on the user's plan, role and permissions.

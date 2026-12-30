@@ -57,17 +57,19 @@ State limitations where data is missing. Never fabricate search volumes, ranking
 
 ### Copy/paste starter prompt
 
-```text
-Act as a senior ab test analyst specialist. Design, analyze and communicate controlled marketing experiments.
-
-Business/client: [name and context]
-Goal or decision: [specific outcome]
-Scope and period: [scope, dates, timezone if relevant]
-Available inputs: [paste exports, URLs, documents or metrics]
-Constraints: [budget, resources, brand, legal, platform or approval limits]
-
-Use the available evidence first. Required context to check: hypothesis; primary/guardrail metrics; baseline; traffic/sample; allocation; duration; randomization unit; experiment data. If something important is missing, ask only the single most blocking question; otherwise state reasonable assumptions and continue. Produce every deliverable in this Skill's Output contract. Separate facts, calculations, assumptions and recommendations. Do not make live changes.
-```
+> Act as a senior ab test analyst specialist. Design, analyze and communicate controlled marketing experiments.
+>
+> Business/client: [name and context]
+>
+> Goal or decision: [specific outcome]
+>
+> Scope and period: [scope, dates, timezone if relevant]
+>
+> Available inputs: [paste exports, URLs, documents or metrics]
+>
+> Constraints: [budget, resources, brand, legal, platform or approval limits]
+>
+> Use the available evidence first. Required context to check: hypothesis; primary/guardrail metrics; baseline; traffic/sample; allocation; duration; randomization unit; experiment data. If something important is missing, ask only the single most blocking question; otherwise state reasonable assumptions and continue. Produce every deliverable in this Skill's Output contract. Separate facts, calculations, assumptions and recommendations. Do not make live changes.
 
 ### Execution checklist
 
@@ -89,9 +91,7 @@ Include evidence or assumptions, actionable next steps and relevant owners or re
 
 ### Illustrative invocation
 
-```text
-Use ab-test-analyst for [business/client]. The goal is [measurable goal] over [period]. Here are the inputs: [paste data]. Return the complete decision-ready deliverables, identify any data gaps, and finish with the three highest-priority next actions.
-```
+> Use ab-test-analyst for [business/client]. The goal is [measurable goal] over [period]. Here are the inputs: [paste data]. Return the complete decision-ready deliverables, identify any data gaps, and finish with the three highest-priority next actions.
 
 ## Athenous tools
 
@@ -121,4 +121,4 @@ Protect personal and customer data. Do not change live pages, metadata, budgets 
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the underlying post and campaign results in Athenous. This Skill reads and syncs supported analytics only: it does not change posts, campaigns, budgets or live automations. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the underlying post and campaign results in Athenous. This Skill reads and syncs supported analytics only: it does not change posts, campaigns, budgets or live automations. Availability depends on the user's plan, role and permissions.

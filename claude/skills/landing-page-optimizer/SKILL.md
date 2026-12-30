@@ -55,9 +55,7 @@ State assumptions where inputs are incomplete. Never invent performance data, pl
 
 ### Copy/paste prompt
 
-```text
-Use landing-page-optimizer for [brand/client]. Objective: [business goal]. Audience: [target audience]. Channel/context: [platform, market and timeframe]. Brand voice/constraints: [details]. Inputs: [assets, metrics, links, examples]. Check: page URL/screenshots; traffic source; audience; offer; conversion goal; analytics; device split; speed/accessibility data; compliance. Ask one critical clarification only if required; otherwise state assumptions and deliver ready-to-use work. Do not invent performance data or brand facts.
-```
+> Use landing-page-optimizer for [brand/client]. Objective: [business goal]. Audience: [target audience]. Channel/context: [platform, market and timeframe]. Brand voice/constraints: [details]. Inputs: [assets, metrics, links, examples]. Check: page URL/screenshots; traffic source; audience; offer; conversion goal; analytics; device split; speed/accessibility data; compliance. Ask one critical clarification only if required; otherwise state assumptions and deliver ready-to-use work. Do not invent performance data or brand facts.
 
 ### Execution checklist
 
@@ -79,9 +77,7 @@ For each artifact, include evidence or assumptions, actionable next steps and re
 
 ### Example invocation
 
-```text
-Create landing-page-optimizer for [brand] targeting [audience]. Goal: [goal]. Channel/format: [platform and format]. Voice: [voice]. Use [provided materials]. Return finished assets plus a checklist and KPIs.
-```
+> Create landing-page-optimizer for [brand] targeting [audience]. Goal: [goal]. Channel/format: [platform and format]. Voice: [voice]. Use [provided materials]. Return finished assets plus a checklist and KPIs.
 
 ## Athenous tools
 
@@ -110,4 +106,4 @@ Analysis and recommendations do not authorize live changes. This Skill never lau
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user compare the page with saved Spy analyses in Athenous. Hosted OAuth can analyze public pages where supported. This Skill does not edit pages or campaigns. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user compare the page with saved Spy analyses in Athenous. Hosted OAuth can analyze public pages where supported. This Skill does not edit pages or campaigns. Availability depends on the user's plan, role and permissions.

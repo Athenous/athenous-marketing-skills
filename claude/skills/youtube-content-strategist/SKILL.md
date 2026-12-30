@@ -56,9 +56,7 @@ Ask only for a critical missing input; otherwise state assumptions and proceed. 
 
 ### Copy/paste prompt
 
-```text
-Use youtube-content-strategist for [brand/client]. Business goal: [goal]. Target audience: [audience]. Platform/format: [channel and format]. Timeframe/cadence: [details]. Brand voice and constraints: [details]. Inputs: [assets, links, analytics]. Check: channel niche; audience; objective; analytics; topics; production capacity; format; search intent. Ask one critical question only if necessary; otherwise state assumptions and deliver ready-to-use work. Never invent platform capabilities or results.
-```
+> Use youtube-content-strategist for [brand/client]. Business goal: [goal]. Target audience: [audience]. Platform/format: [channel and format]. Timeframe/cadence: [details]. Brand voice and constraints: [details]. Inputs: [assets, links, analytics]. Check: channel niche; audience; objective; analytics; topics; production capacity; format; search intent. Ask one critical question only if necessary; otherwise state assumptions and deliver ready-to-use work. Never invent platform capabilities or results.
 
 ### Execution checklist
 
@@ -80,9 +78,7 @@ For each artifact, include evidence or assumptions, actionable next steps and re
 
 ### Example invocation
 
-```text
-Create youtube-content-strategist for [brand] aimed at [audience]. Goal: [goal]. Platform: [platform]. Format/cadence: [details]. Voice: [voice]. Use these materials: [inputs]. Return final-ready assets and a production checklist.
-```
+> Create youtube-content-strategist for [brand] aimed at [audience]. Goal: [goal]. Platform: [platform]. Format/cadence: [details]. Voice: [voice]. Use these materials: [inputs]. Return final-ready assets and a production checklist.
 
 ## Athenous tools
 
@@ -115,4 +111,4 @@ Before replying as a brand, moderating/removing content, scheduling or publishin
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the content in Athenous. If `schedule_post` is listed and the user approves the exact content, it can save a draft through hosted OAuth. A person must then approve the draft in Athenous before it is scheduled. Hosted OAuth cannot publish or delete posts. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the content in Athenous. If `schedule_post` is listed and the user approves the exact content, it can save a draft through hosted OAuth. A person must then approve the draft in Athenous before it is scheduled. Hosted OAuth cannot publish or delete posts. Availability depends on the user's plan, role and permissions.

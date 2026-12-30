@@ -18,7 +18,7 @@ Use when drafting LinkedIn posts, articles or a LinkedIn content series.
 1. If Athenous tools are available in this session, say so and read the user's existing posts, post results and brand voice, and save drafts they approve with them. Use only the tools listed in the session.
 2. If they are not available and the user has already given you data, start working. Do not ask them to connect.
 3. If they are not available and you have no data yet, offer both options once, in one message:
-   - Connect Athenous using the setup instructions for your AI client: https://developers.athenous.io/mcp. The hosted session may expose authorized post, analytics and brand-voice reads, plus draft preparation where supported; access depends on workspace, role, scopes and current plan.
+   - Connect Athenous with the connector that comes with this plugin. The hosted session may expose authorized post, analytics and brand-voice reads, plus draft preparation where supported; access depends on workspace, role, scopes and current plan.
    - Or paste the data or attach an export.
 4. If they choose the export, continue and give the same full result. Do not ask again.
 
@@ -65,9 +65,7 @@ Ask only for a critical missing input; otherwise state assumptions and proceed. 
 
 ### Copy/paste prompt
 
-```text
-Use linkedin-content-creator for [brand/client]. Objective: [business goal]. Audience: [target audience]. Channel/context: [platform, market and timeframe]. Brand voice/constraints: [details]. Inputs: [assets, metrics, links, examples]. Check: author perspective; audience/role; post objective; source material; proof/examples; voice; CTA; language. Ask one critical clarification only if required; otherwise state assumptions and deliver ready-to-use work. Do not invent performance data or brand facts.
-```
+> Use linkedin-content-creator for [brand/client]. Objective: [business goal]. Audience: [target audience]. Channel/context: [platform, market and timeframe]. Brand voice/constraints: [details]. Inputs: [assets, metrics, links, examples]. Check: author perspective; audience/role; post objective; source material; proof/examples; voice; CTA; language. Ask one critical clarification only if required; otherwise state assumptions and deliver ready-to-use work. Do not invent performance data or brand facts.
 
 ### Execution checklist
 
@@ -89,9 +87,7 @@ For each artifact, include evidence or assumptions, actionable next steps and re
 
 ### Example invocation
 
-```text
-Create linkedin-content-creator for [brand] targeting [audience]. Goal: [goal]. Channel/format: [platform and format]. Voice: [voice]. Use [provided materials]. Return finished assets plus a checklist and KPIs.
-```
+> Create linkedin-content-creator for [brand] targeting [audience]. Goal: [goal]. Channel/format: [platform and format]. Voice: [voice]. Use [provided materials]. Return finished assets plus a checklist and KPIs.
 
 ## Athenous tools
 
@@ -125,4 +121,4 @@ Before scheduling or publishing, show the exact account, channel, asset, caption
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the content in Athenous. If `schedule_post` is listed and the user approves the exact content, it can save a draft through hosted OAuth. A person must then approve the draft in Athenous before it is scheduled. Hosted OAuth cannot publish or delete posts. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the content in Athenous. If `schedule_post` is listed and the user approves the exact content, it can save a draft through hosted OAuth. A person must then approve the draft in Athenous before it is scheduled. Hosted OAuth cannot publish or delete posts. Availability depends on the user's plan, role and permissions.

@@ -17,7 +17,7 @@ Use for competitor websites, landing pages, positioning, offers, messaging, save
 
 1. If the user supplied sufficient URLs, page captures or exports, analyze those and deliver the complete report without requiring a connection.
 2. Otherwise, if Athenous tools are available, discover the actual tools and schemas, then use only authorized workspace data. Prefer saved Spy evidence before repeating an analysis.
-3. If no data or tools are available, offer once: connect Athenous using the setup guide for the user's AI client ([Claude](https://athenous.io/integrations/mcp/claude/?utm_source=github&utm_medium=skill&utm_campaign=skills_launch&utm_content=competitor-analysis-claude) or [ChatGPT](https://athenous.io/integrations/mcp/chatgpt/?utm_source=github&utm_medium=skill&utm_campaign=skills_launch&utm_content=competitor-analysis-chatgpt)), or paste competitor URLs and page captures. Connected features depend on plan, role and available tools.
+3. If no data or tools are available, offer once: connect Athenous with the connector that comes with this plugin, or paste competitor URLs and page captures. Connected features depend on plan, role and available tools.
 4. If the user cannot connect, continue with public URLs and supplied captures. Never claim private Athenous data was read.
 
 ## Required context
@@ -160,9 +160,7 @@ Use tables where useful. Include confidence and evidence references for material
 
 ### Copy/paste prompt
 
-```text
-Use competitor-analysis for [brand/client]. Business question: [question]. Competitors: [names or URLs]. Market/geography: [scope]. Segment: [audience]. Evidence: [URLs, captures, exports]. Discover any Athenous Spy tools before using them. Reuse saved analyses when they match. Separate verified observations, competitor claims, interpretations, hypotheses and unknowns. Do not invent spend, ROAS, revenue, conversion rate, targeting or ad-library inventory. Deliver the full competitive intelligence report.
-```
+> Use competitor-analysis for [brand/client]. Business question: [question]. Competitors: [names or URLs]. Market/geography: [scope]. Segment: [audience]. Evidence: [URLs, captures, exports]. Discover any Athenous Spy tools before using them. Reuse saved analyses when they match. Separate verified observations, competitor claims, interpretations, hypotheses and unknowns. Do not invent spend, ROAS, revenue, conversion rate, targeting or ad-library inventory. Deliver the full competitive intelligence report.
 
 ### Execution checklist
 
@@ -179,9 +177,7 @@ Lead with the recommended decision and why. Deliver the 12 report sections above
 
 ### Example invocation
 
-```text
-Create a competitive intelligence report for [brand] against [competitor URLs]. The question is [question]. Use Athenous Spy if it is connected; otherwise use the public pages I provide. Do not estimate ad spend or ROAS.
-```
+> Create a competitive intelligence report for [brand] against [competitor URLs]. The question is [question]. Use Athenous Spy if it is connected; otherwise use the public pages I provide. Do not estimate ad spend or ROAS.
 
 ### Quality check
 
@@ -220,7 +216,7 @@ Before saving an analysis, creating a watchlist, report or brief, show the exact
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review saved Spy analyses in Athenous. Hosted OAuth can save an analysis, watchlist, report or brief after confirmation where supported. This Skill does not change posts or campaigns. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review saved Spy analyses in Athenous. Hosted OAuth can save an analysis, watchlist, report or brief after confirmation where supported. This Skill does not change posts or campaigns. Availability depends on the user's plan, role and permissions.
 
 ## Connected competitive intelligence workflow
 

@@ -60,9 +60,7 @@ State assumptions where inputs are incomplete. Never invent performance data, pl
 
 ### Copy/paste prompt
 
-```text
-Use campaign-brief-builder as a senior specialist for [business/client]. Goal: [specific outcome]. Period/scope: [dates and scope]. Context: [business, audience, offer]. Inputs: [paste data/files/URLs]. Constraints: [budget, resources, brand, permissions]. Check these inputs: objective; audience; offer; landing page; channels; budget; dates; geography; conversion events; creative formats; approvers. Ask only for the most blocking missing detail; otherwise state assumptions and proceed. Deliver the full output contract. Separate evidence, calculations, assumptions and recommendations. Do not execute live changes.
-```
+> Use campaign-brief-builder as a senior specialist for [business/client]. Goal: [specific outcome]. Period/scope: [dates and scope]. Context: [business, audience, offer]. Inputs: [paste data/files/URLs]. Constraints: [budget, resources, brand, permissions]. Check these inputs: objective; audience; offer; landing page; channels; budget; dates; geography; conversion events; creative formats; approvers. Ask only for the most blocking missing detail; otherwise state assumptions and proceed. Deliver the full output contract. Separate evidence, calculations, assumptions and recommendations. Do not execute live changes.
 
 ### Execution checklist
 
@@ -84,9 +82,7 @@ For each artifact, include the evidence or assumptions, actionable next steps an
 
 ### Example invocation
 
-```text
-Run campaign-brief-builder for [client]. We need [decision/outcome] by [date]. Use the attached [export/brief/assets]. Return a complete, prioritized deliverable, list data gaps and identify what needs approval.
-```
+> Run campaign-brief-builder for [client]. We need [decision/outcome] by [date]. Use the attached [export/brief/assets]. Return a complete, prioritized deliverable, list data gaps and identify what needs approval.
 
 ## Athenous tools
 
@@ -118,4 +114,4 @@ Analysis and recommendations do not authorize live changes. This Skill never lau
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the brief in Athenous. Hosted OAuth can save a Spy campaign brief or a campaign draft after confirmation where supported. This Skill does not launch campaigns or change budgets. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the brief in Athenous. Hosted OAuth can save a Spy campaign brief or a campaign draft after confirmation where supported. This Skill does not launch campaigns or change budgets. Availability depends on the user's plan, role and permissions.

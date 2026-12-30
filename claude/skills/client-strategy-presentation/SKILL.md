@@ -59,9 +59,7 @@ Ask only for critical missing inputs; state assumptions otherwise. Do not invent
 
 ### Copy/paste prompt
 
-```text
-Apply client-strategy-presentation to [business/client]. Desired outcome: [goal]. Audience: [who will use the result]. Period/scope: [dates]. Context and constraints: [brief]. Evidence: [paste exports, URLs, examples]. Check: client context; objective; audience; research; performance data; strategic choices; budget; scope; desired decision. Ask only one blocking question if necessary; otherwise state assumptions and complete the deliverables. Cite source data where possible and do not invent results.
-```
+> Apply client-strategy-presentation to [business/client]. Desired outcome: [goal]. Audience: [who will use the result]. Period/scope: [dates]. Context and constraints: [brief]. Evidence: [paste exports, URLs, examples]. Check: client context; objective; audience; research; performance data; strategic choices; budget; scope; desired decision. Ask only one blocking question if necessary; otherwise state assumptions and complete the deliverables. Cite source data where possible and do not invent results.
 
 ### Execution checklist
 
@@ -83,9 +81,7 @@ For each artifact, include the evidence or assumptions, actionable next steps an
 
 ### Example invocation
 
-```text
-Use client-strategy-presentation for [client/project]. The audience is [audience], and the objective is [objective]. Use these materials: [inputs]. Produce the full deliverables in a format I can hand to my team/client, with priorities and open questions.
-```
+> Use client-strategy-presentation for [client/project]. The audience is [audience], and the objective is [objective]. Use these materials: [inputs]. Produce the full deliverables in a format I can hand to my team/client, with priorities and open questions.
 
 ## Athenous tools
 
@@ -112,4 +108,4 @@ Do not change access, client commitments, live campaigns, budgets or external co
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user check the supporting post and campaign results in Athenous. Hosted OAuth reads this data only and does not create or share the presentation. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user check the supporting post and campaign results in Athenous. Hosted OAuth reads this data only and does not create or share the presentation. Availability depends on the user's plan, role and permissions.

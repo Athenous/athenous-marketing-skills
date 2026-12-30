@@ -18,7 +18,7 @@ Use when defining marketing KPIs, formulas, owners and reporting cadence.
 1. If Athenous tools are available in this session, say so and read the user's posts, campaigns and synced results with them. Use only the tools listed in the session.
 2. If they are not available and the user has already given you data, start working. Do not ask them to connect.
 3. If they are not available and you have no data yet, offer both options once, in one message:
-   - Connect Athenous using the setup instructions for your AI client: https://developers.athenous.io/mcp. Available data depends on the connected workspace, role, scopes and current plan; use only tools actually exposed in the session.
+   - Connect Athenous with the connector that comes with this plugin. Available data depends on the connected workspace, role, scopes and current plan; use only tools actually exposed in the session.
    - Or paste the data or attach an export.
 4. If they choose the export, continue and give the same full result. Do not ask again.
 
@@ -65,9 +65,7 @@ If evidence is incomplete, provide a scoped analysis and list what cannot be con
 
 ### Copy/paste prompt
 
-```text
-Use kpi-framework for [brand/client]. Objective: [business goal]. Audience: [target audience]. Channel/context: [platform, market and timeframe]. Brand voice/constraints: [details]. Inputs: [assets, metrics, links, examples]. Check: business model; strategic objective; funnel; revenue/margin model; channels; baseline; cadence; sources/owners. Ask one critical clarification only if required; otherwise state assumptions and deliver ready-to-use work. Do not invent performance data or brand facts.
-```
+> Use kpi-framework for [brand/client]. Objective: [business goal]. Audience: [target audience]. Channel/context: [platform, market and timeframe]. Brand voice/constraints: [details]. Inputs: [assets, metrics, links, examples]. Check: business model; strategic objective; funnel; revenue/margin model; channels; baseline; cadence; sources/owners. Ask one critical clarification only if required; otherwise state assumptions and deliver ready-to-use work. Do not invent performance data or brand facts.
 
 ### Execution checklist
 
@@ -89,9 +87,7 @@ For each artifact, include evidence or assumptions, actionable next steps and re
 
 ### Example invocation
 
-```text
-Create kpi-framework for [brand] targeting [audience]. Goal: [goal]. Channel/format: [platform and format]. Voice: [voice]. Use [provided materials]. Return finished assets plus a checklist and KPIs.
-```
+> Create kpi-framework for [brand] targeting [audience]. Goal: [goal]. Channel/format: [platform and format]. Voice: [voice]. Use [provided materials]. Return finished assets plus a checklist and KPIs.
 
 ## Athenous tools
 
@@ -122,4 +118,4 @@ Use aggregate data where possible and protect personal information. Do not expos
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review which KPIs its synced analytics already cover in Athenous. This Skill reads and syncs supported analytics only: it does not change posts, campaigns, budgets or live automations. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review which KPIs its synced analytics already cover in Athenous. This Skill reads and syncs supported analytics only: it does not change posts, campaigns, budgets or live automations. Availability depends on the user's plan, role and permissions.

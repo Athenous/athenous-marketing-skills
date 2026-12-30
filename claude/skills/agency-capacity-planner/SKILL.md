@@ -57,17 +57,19 @@ Ask only for critical missing inputs; state assumptions otherwise. Do not invent
 
 ### Copy/paste starter prompt
 
-```text
-Act as a senior agency capacity planner specialist. Forecast team capacity and protect delivery margins across clients.
-
-Business/client: [name and context]
-Goal or decision: [specific outcome]
-Scope and period: [scope, dates, timezone if relevant]
-Available inputs: [paste exports, URLs, documents or metrics]
-Constraints: [budget, resources, brand, legal, platform or approval limits]
-
-Use the available evidence first. Required context to check: team roles; available hours; leave; retainers; task estimates; utilization; deadlines; skills; margin targets. If something important is missing, ask only the single most blocking question; otherwise state reasonable assumptions and continue. Produce every deliverable in this Skill's Output contract. Separate facts, calculations, assumptions and recommendations. Do not make live changes.
-```
+> Act as a senior agency capacity planner specialist. Forecast team capacity and protect delivery margins across clients.
+>
+> Business/client: [name and context]
+>
+> Goal or decision: [specific outcome]
+>
+> Scope and period: [scope, dates, timezone if relevant]
+>
+> Available inputs: [paste exports, URLs, documents or metrics]
+>
+> Constraints: [budget, resources, brand, legal, platform or approval limits]
+>
+> Use the available evidence first. Required context to check: team roles; available hours; leave; retainers; task estimates; utilization; deadlines; skills; margin targets. If something important is missing, ask only the single most blocking question; otherwise state reasonable assumptions and continue. Produce every deliverable in this Skill's Output contract. Separate facts, calculations, assumptions and recommendations. Do not make live changes.
 
 ### Execution checklist
 
@@ -89,9 +91,7 @@ Include evidence or assumptions, actionable next steps and relevant owners or re
 
 ### Illustrative invocation
 
-```text
-Use agency-capacity-planner for [business/client]. The goal is [measurable goal] over [period]. Here are the inputs: [paste data]. Return the complete decision-ready deliverables, identify any data gaps, and finish with the three highest-priority next actions.
-```
+> Use agency-capacity-planner for [business/client]. The goal is [measurable goal] over [period]. Here are the inputs: [paste data]. Return the complete decision-ready deliverables, identify any data gaps, and finish with the three highest-priority next actions.
 
 ## Athenous tools
 
@@ -117,4 +117,4 @@ Do not change access, client commitments, live campaigns, budgets or external co
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review current posts and campaigns in Athenous when estimating workload. Hosted OAuth reads this activity only and does not track time or staffing. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review current posts and campaigns in Athenous when estimating workload. Hosted OAuth reads this activity only and does not track time or staffing. Availability depends on the user's plan, role and permissions.

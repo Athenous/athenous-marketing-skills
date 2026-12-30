@@ -17,7 +17,7 @@ Use when building a channel portfolio, content pillars and operating strategy fo
 
 1. If the user has supplied sufficient data, use it and deliver the complete result without requiring a connection.
 2. Otherwise, if Athenous tools are available, discover the actual tools and use only authorized workspace data. Explain any missing sources. Show proposed drafts before requesting approval; save only if an available tool supports it and the user explicitly approves.
-3. If no data or tools are available, offer once: connect Athenous using the setup guide for the user's AI client ([Claude](https://athenous.io/integrations/mcp/claude/?utm_source=github&utm_medium=skill&utm_campaign=skills_launch&utm_content=social-media-strategy-claude) or [ChatGPT](https://athenous.io/integrations/mcp/chatgpt/?utm_source=github&utm_medium=skill&utm_campaign=skills_launch&utm_content=social-media-strategy-chatgpt)), or paste a social performance export and upcoming calendar. Connected features depend on plan, role and available tools; check eligibility in the setup guide before connecting.
+3. If no data or tools are available, offer once: connect Athenous with the connector that comes with this plugin, or paste a social performance export and upcoming calendar. Connected features depend on plan, role and available tools; check eligibility in the setup guide before connecting.
 4. If the user chooses an export or cannot connect, continue with the same full result. Never claim a draft was saved without a successful tool response.
 
 ## Required context
@@ -64,9 +64,7 @@ Ask only for a critical missing input; otherwise state assumptions and proceed. 
 
 ### Copy/paste prompt
 
-```text
-Use social-media-strategy for [brand/client]. Business goal: [goal]. Target audience: [audience]. Platform/format: [channel and format]. Timeframe/cadence: [details]. Brand voice and constraints: [details]. Inputs: [assets, links, analytics]. Check: business goal; audience; platforms; account performance; resources; brand voice; content assets; cadence; moderation constraints. Ask one critical question only if necessary; otherwise state assumptions and deliver ready-to-use work. Never invent platform capabilities or results.
-```
+> Use social-media-strategy for [brand/client]. Business goal: [goal]. Target audience: [audience]. Platform/format: [channel and format]. Timeframe/cadence: [details]. Brand voice and constraints: [details]. Inputs: [assets, links, analytics]. Check: business goal; audience; platforms; account performance; resources; brand voice; content assets; cadence; moderation constraints. Ask one critical question only if necessary; otherwise state assumptions and deliver ready-to-use work. Never invent platform capabilities or results.
 
 ### Execution checklist
 
@@ -88,9 +86,7 @@ For each artifact, include evidence or assumptions, actionable next steps and re
 
 ### Example invocation
 
-```text
-Create social-media-strategy for [brand] aimed at [audience]. Goal: [goal]. Platform: [platform]. Format/cadence: [details]. Voice: [voice]. Use these materials: [inputs]. Return final-ready assets and a production checklist.
-```
+> Create social-media-strategy for [brand] aimed at [audience]. Goal: [goal]. Platform: [platform]. Format/cadence: [details]. Voice: [voice]. Use these materials: [inputs]. Return final-ready assets and a production checklist.
 
 ## Athenous tools
 
@@ -128,7 +124,7 @@ Before scheduling or publishing, show the exact account, channel, asset, caption
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the content in Athenous. If `schedule_post` is listed and the user approves the exact content, it can save a draft through hosted OAuth. A person must then approve the draft in Athenous before it is scheduled. Hosted OAuth cannot publish or delete posts. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the content in Athenous. If `schedule_post` is listed and the user approves the exact content, it can save a draft through hosted OAuth. A person must then approve the draft in Athenous before it is scheduled. Hosted OAuth cannot publish or delete posts. Availability depends on the user's plan, role and permissions.
 
 ## Connected 30-day strategy workflow
 

@@ -18,7 +18,7 @@ Use when preparing a client-facing monthly marketing report from supplied or aut
 1. If Athenous tools are available in this session, say so and read the user's posts, campaigns and synced results with them. Use only the tools listed in the session.
 2. If they are not available and the user has already given you data, start working. Do not ask them to connect.
 3. If they are not available and you have no data yet, offer both options once, in one message:
-   - Connect Athenous using the setup instructions for your AI client: https://developers.athenous.io/mcp. Available data depends on the connected workspace, role, scopes and current plan; use only tools actually exposed in the session.
+   - Connect Athenous with the connector that comes with this plugin. Available data depends on the connected workspace, role, scopes and current plan; use only tools actually exposed in the session.
    - Or paste the data or attach an export.
 4. If they choose the export, continue and give the same full result. Do not ask again.
 
@@ -70,9 +70,7 @@ Ask for critical missing authorization or scope details; otherwise state assumpt
 
 ### Copy/paste prompt
 
-```text
-Use client-monthly-report as a senior specialist for [business/client]. Goal: [specific outcome]. Period/scope: [dates and scope]. Context: [business, audience, offer]. Inputs: [paste data/files/URLs]. Constraints: [budget, resources, brand, permissions]. Check these inputs: client goals; period; approved metrics; platform/CRM data; prior month; budget; activities; context; next-month priorities. Ask only for the most blocking missing detail; otherwise state assumptions and proceed. Deliver the full output contract. Separate evidence, calculations, assumptions and recommendations. Do not execute live changes.
-```
+> Use client-monthly-report as a senior specialist for [business/client]. Goal: [specific outcome]. Period/scope: [dates and scope]. Context: [business, audience, offer]. Inputs: [paste data/files/URLs]. Constraints: [budget, resources, brand, permissions]. Check these inputs: client goals; period; approved metrics; platform/CRM data; prior month; budget; activities; context; next-month priorities. Ask only for the most blocking missing detail; otherwise state assumptions and proceed. Deliver the full output contract. Separate evidence, calculations, assumptions and recommendations. Do not execute live changes.
 
 ### Execution checklist
 
@@ -94,9 +92,7 @@ For each artifact, include the evidence or assumptions, actionable next steps an
 
 ### Example invocation
 
-```text
-Run client-monthly-report for [client]. We need [decision/outcome] by [date]. Use the attached [export/brief/assets]. Return a complete, prioritized deliverable, list data gaps and identify what needs approval.
-```
+> Run client-monthly-report for [client]. We need [decision/outcome] by [date]. Use the attached [export/brief/assets]. Return a complete, prioritized deliverable, list data gaps and identify what needs approval.
 
 ## Athenous tools
 
@@ -130,4 +126,4 @@ Never infer client consent from silence or agency access. Before inviting users,
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the underlying post and campaign results in Athenous. This Skill reads and syncs supported analytics only: it does not change posts, campaigns, budgets or live automations. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the underlying post and campaign results in Athenous. This Skill reads and syncs supported analytics only: it does not change posts, campaigns, budgets or live automations. Availability depends on the user's plan, role and permissions.
