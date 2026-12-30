@@ -92,11 +92,11 @@ Run campaign-brief-builder for [client]. We need [decision/outcome] by [date]. U
 
 MCP is optional. Discover the tools and schemas listed in the current session before calling any of them. A documented tool can be absent because of plan, role, scopes or consent.
 
-Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_ad_accounts`, `list_campaigns`, `get_campaign`, `get_campaign_publications`, `list_campaign_bulk_jobs`, `get_campaign_bulk_job`, `validate_campaign_plan`, `get_campaign_platform_recommendations`, `spy_list_campaign_briefs`.
+Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_ad_accounts`, `list_campaigns`, `get_campaign`, `get_campaign_publications`, `list_campaign_bulk_jobs`, `get_campaign_bulk_job`, `validate_campaign_plan`, `get_campaign_platform_recommendations`, `spy_list_campaign_briefs`, `get_campaign_creation_options`.
 
 Sync tools, only when listed and the session has write grant: `sync_campaign_analytics`. Sync pulls metrics; it does not publish or change campaigns.
 
-Writes, only when listed and after explicit approval plus the tool confirmation flow: `spy_generate_campaign_brief`.
+Writes, only when listed and after explicit approval plus the tool confirmation flow: `spy_generate_campaign_brief`, `create_campaign`, `create_ad_set`, `create_ad`.
 
 If a listed tool is missing, denied or returns an error, explain the limitation and continue with the fallback. Work from Ads Manager or platform exports. Present campaign changes as recommendations for a person to implement.
 
@@ -110,6 +110,7 @@ Use only data the user is authorized to access, keep each client's workspace sep
 - If campaign data is unavailable, use Ads Manager or platform exports and disclose the gap.
 - `spy_generate_campaign_brief` saves a brief from Spy evidence after confirmation. It does not create a campaign.
 - The local API-key server is a separate mode with different tools and scopes. Never assume that its tools are available through hosted OAuth.
+- Where the plan has ad accounts, read `get_campaign_creation_options`, then offer to save the approved brief as a draft: `create_campaign`, `create_ad_set`, `create_ad`, in this order. Each one shows a preview first. A draft publishes nothing and spends nothing. A budget needs a workspace owner or admin.
 
 ## Approval and safety
 
@@ -117,4 +118,4 @@ Analysis and recommendations do not authorize live changes. This Skill never lau
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the brief in Athenous. Hosted OAuth can save a Spy campaign brief after confirmation where supported. This Skill does not launch campaigns or change budgets. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the brief in Athenous. Hosted OAuth can save a Spy campaign brief or a campaign draft after confirmation where supported. This Skill does not launch campaigns or change budgets. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).

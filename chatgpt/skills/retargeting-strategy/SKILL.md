@@ -87,7 +87,7 @@ Use retargeting-strategy for [account/client] to improve [goal] over [period]. R
 
 MCP is optional. Discover the tools and schemas listed in the current session before calling any of them. A documented tool can be absent because of plan, role, scopes or consent.
 
-Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_ad_accounts`, `list_campaigns`, `get_campaign`, `get_campaign_publications`, `list_campaign_bulk_jobs`, `get_campaign_bulk_job`, `validate_campaign_plan`, `get_campaign_platform_recommendations`.
+Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_ad_accounts`, `list_campaigns`, `get_campaign`, `get_campaign_publications`, `list_campaign_bulk_jobs`, `get_campaign_bulk_job`, `validate_campaign_plan`, `get_campaign_platform_recommendations`, `get_ad_results`.
 
 Sync tools, only when listed and the session has write grant: `sync_campaign_analytics`. Sync pulls metrics; it does not publish or change campaigns.
 
@@ -105,6 +105,7 @@ Use only data the user is authorized to access, keep each client's workspace sep
 - If campaign data is unavailable, use Ads Manager or platform exports and disclose the gap.
 - The listed tools do not create audiences or confirm audience sizes or consent status. Obtain these from the ad platform and the user.
 - The local API-key server is a separate mode with different tools and scopes. Never assume that its tools are available through hosted OAuth.
+- `get_ad_results` gives the last synced results of one ad set or ad. An empty result means there are no published results, not zero.
 
 ## Approval and safety
 

@@ -101,7 +101,7 @@ Use agency-client-onboarding for [business/client]. The goal is [measurable goal
 
 MCP is optional. Discover the tools and schemas listed in the current session before calling any of them. A documented tool can be absent because of plan, role, scopes or consent.
 
-Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `get_brand_voice`, `mcp_setup_hint`.
+Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `get_brand_voice`, `mcp_setup_hint`, `check_connections`, `get_workspace_team`, `get_workspace_settings`.
 
 This Skill has no hosted write requirement. Do not invent a save, publish or campaign mutation.
 
@@ -116,6 +116,8 @@ Use only data the user is authorized to access, keep each client's workspace sep
 - The listed tools can show the bound workspace and its connected sources. They cannot invite users, grant access or connect accounts.
 - `mcp_setup_hint` returns setup guidance, not credentials.
 - If an operation is unsupported, provide the onboarding steps without claiming that anything was configured.
+- When data stops or looks incomplete, use `check_connections`. Lost access to an account is a common cause.
+- `get_workspace_team` and `get_workspace_settings` show members, roles and whether a post needs a second approval. They cover the connected workspace only.
 
 ## Approval and safety
 

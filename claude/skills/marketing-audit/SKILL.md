@@ -101,7 +101,7 @@ Run marketing-audit on [account/project] for [period]. I need to decide [decisio
 
 MCP is optional. Discover the tools and schemas listed in the current session before calling any of them. A documented tool can be absent because of plan, role, scopes or consent.
 
-Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_posts`, `post_analytics_summary`, `list_campaigns`, `get_campaign`, `get_campaign_publications`, `automation_analytics_summary`, `list_connectors`, `get_brand_voice`.
+Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_posts`, `post_analytics_summary`, `list_campaigns`, `get_campaign`, `get_campaign_publications`, `automation_analytics_summary`, `list_connectors`, `get_brand_voice`, `get_performance_report`, `find_underperforming_posts`, `check_connections`.
 
 Sync tools, only when listed and the session has write grant: `sync_post_analytics`, `sync_campaign_analytics`. Sync pulls metrics; it does not publish or change campaigns.
 
@@ -118,6 +118,9 @@ Use only data the user is authorized to access, keep each client's workspace sep
 - Use only metrics and fields that the reporting tools actually return for the authorized workspace. Report the date range, source and last sync where the tool provides them.
 - List missing metrics and data gaps, and use supplied exports to fill them. Never say that analytics were retrieved when the tool was missing, denied or empty.
 - List which channels, accounts and pages were inspected, and mark everything else as not assessed.
+- Start with `get_performance_report` when it is listed. It collects post, automation and, where the plan has them, campaign results in one call. Campaign figures cover the whole life of the campaign, not the chosen days.
+- `find_underperforming_posts` compares each post with the average of its own network. When `complete` is false, ask for fewer days.
+- When data stops or looks incomplete, use `check_connections`. Lost access to an account is a common cause.
 
 ## Approval and safety
 

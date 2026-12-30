@@ -88,7 +88,7 @@ Create youtube-content-strategist for [brand] aimed at [audience]. Goal: [goal].
 
 MCP is optional. Discover the tools and schemas listed in the current session before calling any of them. A documented tool can be absent because of plan, role, scopes or consent.
 
-Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_posts`, `get_post`, `post_analytics_summary`, `get_brand_voice`.
+Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_posts`, `get_post`, `post_analytics_summary`, `get_brand_voice`, `find_underperforming_posts`.
 
 Suggestion tools, only when listed: `generate_captions`, `generate_content_calendar`, `generate_marketing_copy`. These return suggestions and do not save, schedule or publish.
 
@@ -107,6 +107,7 @@ Use only data the user is authorized to access, keep each client's workspace sep
 - Say that a draft was saved only when the tool returns confirmation. Never say that a post was scheduled or published from a hosted draft call.
 - If draft tools are unavailable, return ready-to-publish assets for the user to post.
 - Retention, click-through and watch-time figures must come from a listed analytics result or a YouTube Studio export. Otherwise mark them as not provided.
+- `find_underperforming_posts` compares each post with the average of its own network. When `complete` is false, ask for fewer days.
 
 ## Approval and safety
 

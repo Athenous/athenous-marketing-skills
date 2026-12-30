@@ -82,12 +82,12 @@ Apply community-engagement to [business/client]. Desired outcome: [goal]. Audien
 
 Lead with the recommended decision and why. Deliver these task-specific artifacts:
 
-- Community playbook: provide the concrete artifact, supporting evidence or assumptions, and next action.
-- engagement calendar: provide the concrete artifact, supporting evidence or assumptions, and next action.
-- response library: provide the concrete artifact, supporting evidence or assumptions, and next action.
-- escalation matrix: provide the concrete artifact, supporting evidence or assumptions, and next action.
-- staffing/SLA: provide the concrete artifact, supporting evidence or assumptions, and next action.
-- health metrics.: provide the concrete artifact, supporting evidence or assumptions, and next action.
+- Community playbook: purpose, tone, house rules, and what the brand answers, hides or leaves alone.
+- Engagement calendar: recurring prompts and events, with date, channel, goal and owner.
+- Response library: a ready reply for each conversation type, with the parts to personalize and when not to use it.
+- Escalation matrix: trigger, severity, who decides, time limit, and what to say meanwhile.
+- Staffing and response times: cover for each channel and hour, and a target the team can keep.
+- Health metrics: definition, source, current value or "not provided", and the action when it moves.
 
 Include relevant owners or review criteria. Mark missing inputs as not provided; do not invent results. Adapt depth to the user's scope.
 
@@ -101,7 +101,7 @@ Use community-engagement for [client/project]. The audience is [audience], and t
 
 MCP is optional. Discover the tools and schemas listed in the current session before calling any of them. A documented tool can be absent because of plan, role, scopes or consent.
 
-Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_posts`, `get_post`, `post_analytics_summary`, `get_brand_voice`, `list_inbox`, `get_inbox_item`, `inbox_stats`.
+Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_posts`, `get_post`, `post_analytics_summary`, `get_brand_voice`, `list_inbox`, `get_inbox_item`, `inbox_stats`, `get_inbox_history`.
 
 Writes, only when listed and after explicit approval plus the tool confirmation flow: `update_inbox_item`, `save_inbox_note`.
 
@@ -117,6 +117,7 @@ Use only data the user is authorized to access, keep each client's workspace sep
 - Hosted OAuth cannot send replies, hide or delete comments, or publish. Provide replies for a person to send.
 - `update_inbox_item` and `save_inbox_note` are writes. Show the exact item and change, and obtain confirmation first.
 - If inbox data is unavailable, work from supplied comments or exports and state the coverage limits.
+- `get_inbox_history` shows earlier messages from the same person and the replies they got. Use it before you write a reply.
 
 ## Approval and safety
 

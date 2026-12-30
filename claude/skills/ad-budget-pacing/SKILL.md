@@ -108,11 +108,11 @@ Use ad-budget-pacing for [business/client]. The goal is [measurable goal] over [
 
 MCP is optional. Discover the tools and schemas listed in the current session before calling any of them. A documented tool can be absent because of plan, role, scopes or consent.
 
-Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_ad_accounts`, `list_campaigns`, `get_campaign`, `get_campaign_publications`, `list_campaign_bulk_jobs`, `get_campaign_bulk_job`, `validate_campaign_plan`, `get_campaign_platform_recommendations`.
+Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_ad_accounts`, `list_campaigns`, `get_campaign`, `get_campaign_publications`, `list_campaign_bulk_jobs`, `get_campaign_bulk_job`, `validate_campaign_plan`, `get_campaign_platform_recommendations`, `check_budget_protection`, `list_ad_sets`, `get_ad_account_details`.
 
 Sync tools, only when listed and the session has write grant: `sync_campaign_analytics`. Sync pulls metrics; it does not publish or change campaigns.
 
-This Skill has no hosted write requirement. Do not invent a save, publish or campaign mutation.
+Writes, only when listed and after explicit approval plus the tool confirmation flow: `create_automation`. Do not invent any other save, publish or campaign change.
 
 If a listed tool is missing, denied or returns an error, explain the limitation and continue with the fallback. Work from Ads Manager or platform exports. Present campaign changes as recommendations for a person to implement.
 
@@ -126,6 +126,9 @@ Use only data the user is authorized to access, keep each client's workspace sep
 - If campaign data is unavailable, use Ads Manager or platform exports and disclose the gap.
 - Synced spend can lag the ad platform. State the data cut-off, and confirm current spend in the platform before proposing a budget change.
 - The local API-key server is a separate mode with different tools and scopes. Never assume that its tools are available through hosted OAuth.
+- `get_ad_account_details` gives the account's currency, time zone and status. Check them before you compare spend.
+- `check_budget_protection` says whether a rule watches spend. A rule that pauses a campaign in Athenous does not stop the ads on the ad network.
+- `create_automation` can save a spend alert as a rule that is switched off, after the user approves it. A person turns it on in Athenous.
 
 ## Approval and safety
 

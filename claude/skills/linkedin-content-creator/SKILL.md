@@ -97,9 +97,9 @@ Create linkedin-content-creator for [brand] targeting [audience]. Goal: [goal]. 
 
 MCP is optional. Discover the tools and schemas listed in the current session before calling any of them. A documented tool can be absent because of plan, role, scopes or consent.
 
-Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_posts`, `get_post`, `post_analytics_summary`, `get_brand_voice`.
+Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_posts`, `get_post`, `post_analytics_summary`, `get_brand_voice`, `get_best_posting_times`.
 
-Suggestion tools, only when listed: `generate_captions`, `generate_content_calendar`, `generate_marketing_copy`. These return suggestions and do not save, schedule or publish.
+Suggestion tools, only when listed: `generate_captions`, `generate_content_calendar`, `generate_marketing_copy`, `suggest_hashtags`. These return suggestions and do not save, schedule or publish.
 
 Writes, only when listed and after explicit approval plus the tool confirmation flow: `schedule_post`, `update_post_draft`, `prepare_social_strategy`.
 
@@ -116,6 +116,8 @@ Use only data the user is authorized to access, keep each client's workspace sep
 - Say that a draft was saved only when the tool returns confirmation. Never say that a post was scheduled or published from a hosted draft call.
 - If draft tools are unavailable, return ready-to-publish assets for the user to post.
 - Use `list_posts`, `get_post` and `get_brand_voice` to match the author's real voice. Do not infer views, employers or experience that those posts do not state.
+- `get_best_posting_times` ranks times from the workspace's own results. When it reports too few posts, do not present general advice as account data.
+- `suggest_hashtags` does not know which hashtags are popular now. Do not call its suggestions trending.
 
 ## Approval and safety
 

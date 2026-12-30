@@ -88,7 +88,7 @@ Use multi-client-workspace for [account/client] to improve [goal] over [period].
 
 MCP is optional. Discover the tools and schemas listed in the current session before calling any of them. A documented tool can be absent because of plan, role, scopes or consent.
 
-Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`.
+Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `get_workspace_team`, `get_workspace_settings`.
 
 This Skill has no hosted write requirement. Do not invent a save, publish or campaign mutation.
 
@@ -103,6 +103,7 @@ Use only data the user is authorized to access, keep each client's workspace sep
 - The listed tools can show authorized workspaces and connected sources. They cannot create workspaces, change roles or revoke access.
 - Use only the workspace bound to the connection, and confirm it before reading any client's data.
 - If an operation is unsupported, provide the operating specification without claiming that it was configured.
+- `get_workspace_team` and `get_workspace_settings` show members, roles and whether a post needs a second approval. They cover the connected workspace only.
 
 ## Approval and safety
 

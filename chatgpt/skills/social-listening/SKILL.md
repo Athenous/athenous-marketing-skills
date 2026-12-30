@@ -89,7 +89,7 @@ Run social-listening for [brand/site] targeting [audience/market]. Goal: [goal].
 
 MCP is optional. Discover the tools and schemas listed in the current session before calling any of them. A documented tool can be absent because of plan, role, scopes or consent.
 
-Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_posts`, `get_post`, `post_analytics_summary`, `get_brand_voice`, `list_inbox`, `get_inbox_item`, `inbox_stats`.
+Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_posts`, `get_post`, `post_analytics_summary`, `get_brand_voice`, `list_inbox`, `get_inbox_item`, `inbox_stats`, `get_inbox_history`.
 
 This Skill has no hosted write requirement. Do not invent a save, publish or campaign mutation.
 
@@ -104,6 +104,7 @@ Use only data the user is authorized to access, keep each client's workspace sep
 - Athenous tools cover the workspace's own posts and synced inbox items only. They do not provide web-wide or competitor listening, so do not present them as market coverage.
 - Inbox tools need inbox consent. Use only the personal data needed for the analysis.
 - If listening data is unavailable, work from supplied exports or clearly identified public sources, and state the coverage limits.
+- `get_inbox_history` shows earlier messages from the same person and the replies they got. Use it before you write a reply.
 
 ## Approval and safety
 
