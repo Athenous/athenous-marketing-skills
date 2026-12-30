@@ -97,9 +97,9 @@ MCP is optional. Discover the tools and schemas listed in the current session be
 
 Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_posts`, `get_post`, `post_analytics_summary`, `get_brand_voice`.
 
-Suggestion tools, only when listed: `generate_marketing_copy`. These return suggestions and do not save, schedule or publish.
+Suggestion tools, only when listed: `generate_marketing_copy`, `repurpose_content`. These return suggestions and do not save, schedule or publish.
 
-Writes, only when listed and after explicit approval plus the tool confirmation flow: `schedule_post`, `update_post_draft`.
+Writes, only when listed and after explicit approval plus the tool confirmation flow: `schedule_post`, `update_post_draft`, `save_content_plan`.
 
 If a listed tool is missing, denied or returns an error, explain the limitation and continue with the fallback. Work from pasted posts, calendars, brand notes and analytics exports. Return copy-ready assets when draft tools are absent.
 
@@ -114,6 +114,8 @@ Use only data the user is authorized to access, keep each client's workspace sep
 - Say that a draft was saved only when the tool returns confirmation. Never say that a post was scheduled or published from a hosted draft call.
 - If draft tools are unavailable, return ready-to-publish assets for the user to post.
 - Treat the source asset as the only authority for facts and quotes. Do not add claims from generated copy.
+- After the user approves a plan, offer once to save a week of topics with `save_content_plan`. It saves one topic for each day in the Planner and creates no posts. Show the preview and wait for a new approval before saving.
+- `repurpose_content` writes one version of a text for each network. Check every version against the source, and do not add claims.
 
 ## Approval and safety
 

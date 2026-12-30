@@ -102,7 +102,7 @@ Run client-monthly-report for [client]. We need [decision/outcome] by [date]. Us
 
 MCP is optional. Discover the tools and schemas listed in the current session before calling any of them. A documented tool can be absent because of plan, role, scopes or consent.
 
-Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_posts`, `post_analytics_summary`, `list_campaigns`, `get_campaign`, `get_campaign_publications`, `automation_analytics_summary`.
+Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_posts`, `post_analytics_summary`, `list_campaigns`, `get_campaign`, `get_campaign_publications`, `automation_analytics_summary`, `get_performance_report`, `find_underperforming_posts`, `get_ad_results`.
 
 Sync tools, only when listed and the session has write grant: `sync_post_analytics`, `sync_campaign_analytics`. Sync pulls metrics; it does not publish or change campaigns.
 
@@ -120,6 +120,9 @@ Use only data the user is authorized to access, keep each client's workspace sep
 - List missing metrics and data gaps, and use supplied exports to fill them. Never say that analytics were retrieved when the tool was missing, denied or empty.
 - Label each figure as observed, calculated or estimated, and keep recommendations separate from results.
 - Confirm that the bound workspace belongs to this client before reading data. Never combine figures from different clients.
+- Start with `get_performance_report` when it is listed. It collects post, automation and, where the plan has them, campaign results in one call. Campaign figures cover the whole life of the campaign, not the chosen days.
+- `find_underperforming_posts` compares each post with the average of its own network. When `complete` is false, ask for fewer days.
+- `get_ad_results` gives the last synced results of one ad set or ad. An empty result means there are no published results, not zero.
 
 ## Approval and safety
 

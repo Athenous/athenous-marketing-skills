@@ -92,7 +92,7 @@ MCP is optional. Discover the tools and schemas listed in the current session be
 
 Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_posts`, `list_campaigns`, `get_brand_voice`.
 
-This Skill has no hosted write requirement. Do not invent a save, publish or campaign mutation.
+Writes, only when listed and after explicit approval plus the tool confirmation flow: `save_content_plan`. Do not invent any other save, publish or campaign change.
 
 If a listed tool is missing, denied or returns an error, explain the limitation and continue with the fallback. Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.
 
@@ -104,6 +104,7 @@ Use only data the user is authorized to access, keep each client's workspace sep
 
 - The listed tools show connected channels and past activity. They do not confirm product, legal, support or sales readiness, so ask for that evidence.
 - Provide the launch plan for people to carry out. This Skill does not launch campaigns or publish posts.
+- After the user approves a plan, offer once to save a week of topics with `save_content_plan`. It saves one topic for each day in the Planner and creates no posts. Show the preview and wait for a new approval before saving.
 
 ## Approval and safety
 

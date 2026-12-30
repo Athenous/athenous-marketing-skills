@@ -86,9 +86,9 @@ Run campaign-approval-workflow for [client]. We need [decision/outcome] by [date
 
 MCP is optional. Discover the tools and schemas listed in the current session before calling any of them. A documented tool can be absent because of plan, role, scopes or consent.
 
-Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_posts`, `get_post`, `list_campaigns`, `get_campaign`.
+Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_posts`, `get_post`, `list_campaigns`, `get_campaign`, `get_workspace_settings`, `get_campaign_approval`.
 
-This Skill has no hosted write requirement. Do not invent a save, publish or campaign mutation.
+Writes, only when listed and after explicit approval plus the tool confirmation flow: `request_campaign_approval`. Do not invent any other save, publish or campaign change.
 
 If a listed tool is missing, denied or returns an error, explain the limitation and continue with the fallback. Work from the user's brief, exports, URLs, screenshots or pasted results. Deliver the complete Skill output without requiring Athenous.
 
@@ -100,6 +100,8 @@ Use only data the user is authorized to access, keep each client's workspace sep
 
 - The listed tools can read posts and campaigns. They cannot approve, schedule, publish or launch them, so approvals are recorded by a person in Athenous or the user's own system.
 - If an operation is unsupported, provide the workflow specification without claiming that it was configured.
+- `request_campaign_approval` asks a person to review one Meta campaign draft and returns a link. `get_campaign_approval` reads the decision. Only a person can approve. Later changes to the campaign cancel the request.
+- `get_workspace_settings` says whether a post needs a second approval in this workspace.
 
 ## Approval and safety
 

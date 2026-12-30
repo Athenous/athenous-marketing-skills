@@ -90,7 +90,7 @@ Apply marketing-qa-reviewer to [team/process]. We need [outcome] by [date]. Curr
 
 MCP is optional. Discover the tools and schemas listed in the current session before calling any of them. A documented tool can be absent because of plan, role, scopes or consent.
 
-Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `get_brand_voice`, `list_posts`, `get_post`.
+Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `get_brand_voice`, `list_posts`, `get_post`, `validate_campaign_plan`, `get_campaign`.
 
 Writes, only when listed and after explicit approval plus the tool confirmation flow: `save_brand_voice`.
 
@@ -104,6 +104,7 @@ Use only data the user is authorized to access, keep each client's workspace sep
 
 - `get_post` shows saved post content. It does not prove that links, tracking or the live version work, so mark those checks as not done unless they were tested.
 - `save_brand_voice` changes workspace brand settings. It is not part of a review, so use it only when the user asks and confirms the exact text.
+- For a campaign review, read the draft with `get_campaign`. `validate_campaign_plan` checks a plan and creates nothing.
 
 ## Approval and safety
 
