@@ -18,7 +18,7 @@ Use when checking whether paid spend is on pace against a budget, forecasting en
 1. If Athenous tools are available in this session, say so and read the user's campaigns and synced ad results with them. Use only the tools listed in the session.
 2. If they are not available and the user has already given you data, start working. Do not ask them to connect.
 3. If they are not available and you have no data yet, offer both options once, in one message:
-   - Connect Athenous using the setup instructions for your AI client: https://developers.athenous.io/mcp. Hosted OAuth access is limited to the tools and permissions exposed in your session. This Skill does not launch campaigns or change campaign budgets.
+   - Connect Athenous with the connector that comes with this plugin. Hosted OAuth access is limited to the tools and permissions exposed in your session. This Skill does not launch campaigns or change campaign budgets.
    - Or paste the data or attach an export.
 4. If they choose the export, continue and give the same full result. Do not ask again.
 
@@ -68,17 +68,19 @@ State assumptions where inputs are incomplete. Never invent performance data, pl
 
 ### Copy/paste starter prompt
 
-```text
-Act as a senior ad budget pacing specialist. Detect under/over-pacing and propose controlled budget corrections.
-
-Business/client: [name and context]
-Goal or decision: [specific outcome]
-Scope and period: [scope, dates, timezone if relevant]
-Available inputs: [paste exports, URLs, documents or metrics]
-Constraints: [budget, resources, brand, legal, platform or approval limits]
-
-Use the available evidence first. Required context to check: approved budget; spend-to-date; elapsed days; campaign delivery; flight; timezone; commitments; performance guardrails. If something important is missing, ask only the single most blocking question; otherwise state reasonable assumptions and continue. Produce every deliverable in this Skill's Output contract. Separate facts, calculations, assumptions and recommendations. Do not make live changes.
-```
+> Act as a senior ad budget pacing specialist. Detect under/over-pacing and propose controlled budget corrections.
+>
+> Business/client: [name and context]
+>
+> Goal or decision: [specific outcome]
+>
+> Scope and period: [scope, dates, timezone if relevant]
+>
+> Available inputs: [paste exports, URLs, documents or metrics]
+>
+> Constraints: [budget, resources, brand, legal, platform or approval limits]
+>
+> Use the available evidence first. Required context to check: approved budget; spend-to-date; elapsed days; campaign delivery; flight; timezone; commitments; performance guardrails. If something important is missing, ask only the single most blocking question; otherwise state reasonable assumptions and continue. Produce every deliverable in this Skill's Output contract. Separate facts, calculations, assumptions and recommendations. Do not make live changes.
 
 ### Execution checklist
 
@@ -100,9 +102,7 @@ Include evidence or assumptions, actionable next steps and relevant owners or re
 
 ### Illustrative invocation
 
-```text
-Use ad-budget-pacing for [business/client]. The goal is [measurable goal] over [period]. Here are the inputs: [paste data]. Return the complete decision-ready deliverables, identify any data gaps, and finish with the three highest-priority next actions.
-```
+> Use ad-budget-pacing for [business/client]. The goal is [measurable goal] over [period]. Here are the inputs: [paste data]. Return the complete decision-ready deliverables, identify any data gaps, and finish with the three highest-priority next actions.
 
 ## Athenous tools
 
@@ -136,4 +136,4 @@ Analysis and recommendations do not authorize live changes. This Skill never lau
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the plan in Athenous and apply approved campaign changes there or in the ad platform. Skip this if Athenous is already connected or the user declines. This Skill does not launch campaigns or change budgets: a person does that in Athenous. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the plan in Athenous and apply approved campaign changes there or in the ad platform. Skip this if Athenous is already connected or the user declines. This Skill does not launch campaigns or change budgets: a person does that in Athenous. Availability depends on the user's plan, role and permissions.

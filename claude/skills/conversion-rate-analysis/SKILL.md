@@ -55,9 +55,7 @@ If evidence is incomplete, provide a scoped analysis and list what cannot be con
 
 ### Copy/paste prompt
 
-```text
-Apply conversion-rate-analysis to [business/client]. Desired outcome: [goal]. Audience: [who will use the result]. Period/scope: [dates]. Context and constraints: [brief]. Evidence: [paste exports, URLs, examples]. Check: event definitions; sessions/users; stage counts; device/source/segment; period; tracking; page/form samples. Ask only one blocking question if necessary; otherwise state assumptions and complete the deliverables. Cite source data where possible and do not invent results.
-```
+> Apply conversion-rate-analysis to [business/client]. Desired outcome: [goal]. Audience: [who will use the result]. Period/scope: [dates]. Context and constraints: [brief]. Evidence: [paste exports, URLs, examples]. Check: event definitions; sessions/users; stage counts; device/source/segment; period; tracking; page/form samples. Ask only one blocking question if necessary; otherwise state assumptions and complete the deliverables. Cite source data where possible and do not invent results.
 
 ### Execution checklist
 
@@ -79,9 +77,7 @@ Include evidence or assumptions, actionable next steps and relevant owners or re
 
 ### Example invocation
 
-```text
-Use conversion-rate-analysis for [client/project]. The audience is [audience], and the objective is [objective]. Use these materials: [inputs]. Produce the full deliverables in a format I can hand to my team/client, with priorities and open questions.
-```
+> Use conversion-rate-analysis for [client/project]. The audience is [audience], and the objective is [objective]. Use these materials: [inputs]. Produce the full deliverables in a format I can hand to my team/client, with priorities and open questions.
 
 ## Athenous tools
 
@@ -111,4 +107,4 @@ Use aggregate data where possible and protect personal information. Do not expos
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the underlying post and campaign results in Athenous. This Skill reads and syncs supported analytics only: it does not change posts, campaigns, budgets or live automations. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the underlying post and campaign results in Athenous. This Skill reads and syncs supported analytics only: it does not change posts, campaigns, budgets or live automations. Availability depends on the user's plan, role and permissions.

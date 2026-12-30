@@ -58,9 +58,7 @@ Ask only for critical missing inputs; state assumptions otherwise. Do not invent
 
 ### Copy/paste prompt
 
-```text
-Use marketing-qa-reviewer for [team/client/business]. Desired result: [outcome]. Current process/context: [describe]. Scope and deadline: [details]. Systems/data available: [list or paste]. Constraints: [permissions, privacy, budget, tools]. Check: asset/campaign; brief; channel specs; approved claims; links/UTMs; audience; budget; legal rules; brand guide; approval status. Ask only one blocking clarification; otherwise document assumptions and provide the complete operational deliverables. Do not claim a workflow or change was deployed unless verified.
-```
+> Use marketing-qa-reviewer for [team/client/business]. Desired result: [outcome]. Current process/context: [describe]. Scope and deadline: [details]. Systems/data available: [list or paste]. Constraints: [permissions, privacy, budget, tools]. Check: asset/campaign; brief; channel specs; approved claims; links/UTMs; audience; budget; legal rules; brand guide; approval status. Ask only one blocking clarification; otherwise document assumptions and provide the complete operational deliverables. Do not claim a workflow or change was deployed unless verified.
 
 ### Execution checklist
 
@@ -82,9 +80,7 @@ For each artifact, include evidence or assumptions, actionable next steps and re
 
 ### Example invocation
 
-```text
-Apply marketing-qa-reviewer to [team/process]. We need [outcome] by [date]. Current state: [details]. Systems and constraints: [details]. Produce a complete implementation-ready plan, including owners, edge cases, test cases and rollout checks.
-```
+> Apply marketing-qa-reviewer to [team/process]. We need [outcome] by [date]. Current state: [details]. Systems and constraints: [details]. Produce a complete implementation-ready plan, including owners, edge cases, test cases and rollout checks.
 
 ## Athenous tools
 
@@ -112,4 +108,4 @@ Do not change access, client commitments, live campaigns, budgets or external co
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user make approved corrections to the content in Athenous. Hosted OAuth can read posts and brand voice for the review, but cannot approve or publish posts. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user make approved corrections to the content in Athenous. Hosted OAuth can read posts and brand voice for the review, but cannot approve or publish posts. Availability depends on the user's plan, role and permissions.

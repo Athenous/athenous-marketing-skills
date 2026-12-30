@@ -18,7 +18,7 @@ Use when adapting an approved source asset into channel-specific versions withou
 1. If Athenous tools are available in this session, say so and read the user's existing posts, post results and brand voice, and save drafts they approve with them. Use only the tools listed in the session.
 2. If they are not available and the user has already given you data, start working. Do not ask them to connect.
 3. If they are not available and you have no data yet, offer both options once, in one message:
-   - Connect Athenous using the setup instructions for your AI client: https://developers.athenous.io/mcp. The hosted session may expose authorized post, analytics and brand-voice reads, plus draft preparation where supported; access depends on workspace, role, scopes and current plan.
+   - Connect Athenous with the connector that comes with this plugin. The hosted session may expose authorized post, analytics and brand-voice reads, plus draft preparation where supported; access depends on workspace, role, scopes and current plan.
    - Or paste the data or attach an export.
 4. If they choose the export, continue and give the same full result. Do not ask again.
 
@@ -63,9 +63,7 @@ Ask only for a critical missing input; otherwise state assumptions and proceed. 
 
 ### Copy/paste prompt
 
-```text
-Run repurpose-content for [agency/client/account]. Goal: [specific outcome]. Scope: [channels, assets, dates]. Context: [audience, offer, budget and constraints]. Inputs: [exports, creative, landing pages, audience details]. Verify: source content; ownership/rights; target audiences; channels; objective; key messages; source facts; output volume. State missing evidence, ask only one critical question if blocked, and return a complete prioritized plan. Do not apply changes without explicit approval.
-```
+> Run repurpose-content for [agency/client/account]. Goal: [specific outcome]. Scope: [channels, assets, dates]. Context: [audience, offer, budget and constraints]. Inputs: [exports, creative, landing pages, audience details]. Verify: source content; ownership/rights; target audiences; channels; objective; key messages; source facts; output volume. State missing evidence, ask only one critical question if blocked, and return a complete prioritized plan. Do not apply changes without explicit approval.
 
 ### Execution checklist
 
@@ -87,9 +85,7 @@ For each artifact, include evidence or assumptions, actionable next steps and re
 
 ### Example invocation
 
-```text
-Use repurpose-content for [account/client] to improve [goal] over [period]. Review the supplied account data and assets. Return prioritized recommendations with rationale, expected impact range only where supportable, risks, and exact proposed changes for approval.
-```
+> Use repurpose-content for [account/client] to improve [goal] over [period]. Review the supplied account data and assets. Return prioritized recommendations with rationale, expected impact range only where supportable, risks, and exact proposed changes for approval.
 
 ## Athenous tools
 
@@ -123,4 +119,4 @@ Before replying as a brand, moderating/removing content, scheduling or publishin
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the content in Athenous. If `schedule_post` is listed and the user approves the exact content, it can save a draft through hosted OAuth. A person must then approve the draft in Athenous before it is scheduled. Hosted OAuth cannot publish or delete posts. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the content in Athenous. If `schedule_post` is listed and the user approves the exact content, it can save a draft through hosted OAuth. A person must then approve the draft in Athenous before it is scheduled. Hosted OAuth cannot publish or delete posts. Availability depends on the user's plan, role and permissions.

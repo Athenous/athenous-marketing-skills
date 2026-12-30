@@ -18,7 +18,7 @@ Use when writing social captions, hooks or post copy for a named channel and aud
 1. If Athenous tools are available in this session, say so and read the user's existing posts, post results and brand voice, and save drafts they approve with them. Use only the tools listed in the session.
 2. If they are not available and the user has already given you data, start working. Do not ask them to connect.
 3. If they are not available and you have no data yet, offer both options once, in one message:
-   - Connect Athenous using the setup instructions for your AI client: https://developers.athenous.io/mcp. The hosted session may expose authorized post, analytics and brand-voice reads, plus draft preparation where supported; access depends on workspace, role, scopes and current plan.
+   - Connect Athenous with the connector that comes with this plugin. The hosted session may expose authorized post, analytics and brand-voice reads, plus draft preparation where supported; access depends on workspace, role, scopes and current plan.
    - Or paste the data or attach an export.
 4. If they choose the export, continue and give the same full result. Do not ask again.
 
@@ -64,9 +64,7 @@ Ask only for a critical missing input; otherwise state assumptions and proceed. 
 
 ### Copy/paste prompt
 
-```text
-Apply social-copywriter to [website/brand/client]. Objective: [business outcome]. Audience/market: [details]. Period/scope: [dates and channels]. Inputs: [analytics, exports, URLs, content]. Constraints: [brand, legal, budget]. Check: approved facts; audience; platform; objective; offer; voice examples; CTA; format limits; prohibited claims. Validate evidence and definitions; ask one critical question only if needed. Return complete deliverables with transparent assumptions and actionable priorities.
-```
+> Apply social-copywriter to [website/brand/client]. Objective: [business outcome]. Audience/market: [details]. Period/scope: [dates and channels]. Inputs: [analytics, exports, URLs, content]. Constraints: [brand, legal, budget]. Check: approved facts; audience; platform; objective; offer; voice examples; CTA; format limits; prohibited claims. Validate evidence and definitions; ask one critical question only if needed. Return complete deliverables with transparent assumptions and actionable priorities.
 
 ### Execution checklist
 
@@ -88,9 +86,7 @@ For each artifact, include evidence or assumptions, actionable next steps and re
 
 ### Example invocation
 
-```text
-Run social-copywriter for [brand/site] targeting [audience/market]. Goal: [goal]. Analyze [provided sources/data] for [period]. Return the full deliverables, evidence behind each finding, quick wins, longer-term actions and KPIs.
-```
+> Run social-copywriter for [brand/site] targeting [audience/market]. Goal: [goal]. Analyze [provided sources/data] for [period]. Return the full deliverables, evidence behind each finding, quick wins, longer-term actions and KPIs.
 
 ## Athenous tools
 
@@ -123,4 +119,4 @@ Before replying as a brand, moderating/removing content, scheduling or publishin
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the content in Athenous. If `schedule_post` is listed and the user approves the exact content, it can save a draft through hosted OAuth. A person must then approve the draft in Athenous before it is scheduled. Hosted OAuth cannot publish or delete posts. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the content in Athenous. If `schedule_post` is listed and the user approves the exact content, it can save a draft through hosted OAuth. A person must then approve the draft in Athenous before it is scheduled. Hosted OAuth cannot publish or delete posts. Availability depends on the user's plan, role and permissions.

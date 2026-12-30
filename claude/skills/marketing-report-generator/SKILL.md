@@ -18,7 +18,7 @@ Use when turning dated marketing results into a structured performance report.
 1. If Athenous tools are available in this session, say so and read the user's posts, campaigns and synced results with them. Use only the tools listed in the session.
 2. If they are not available and the user has already given you data, start working. Do not ask them to connect.
 3. If they are not available and you have no data yet, offer both options once, in one message:
-   - Connect Athenous using the setup instructions for your AI client: https://developers.athenous.io/mcp. Available data depends on the connected workspace, role, scopes and current plan; use only tools actually exposed in the session.
+   - Connect Athenous with the connector that comes with this plugin. Available data depends on the connected workspace, role, scopes and current plan; use only tools actually exposed in the session.
    - Or paste the data or attach an export.
 4. If they choose the export, continue and give the same full result. Do not ask again.
 
@@ -66,9 +66,7 @@ If evidence is incomplete, provide a scoped analysis and list what cannot be con
 
 ### Copy/paste prompt
 
-```text
-Use marketing-report-generator for [team/client/business]. Desired result: [outcome]. Current process/context: [describe]. Scope and deadline: [details]. Systems/data available: [list or paste]. Constraints: [permissions, privacy, budget, tools]. Check: report audience; period; goals; exports; metric definitions; targets/prior period; narrative context; template. Ask only one blocking clarification; otherwise document assumptions and provide the complete operational deliverables. Do not claim a workflow or change was deployed unless verified.
-```
+> Use marketing-report-generator for [team/client/business]. Desired result: [outcome]. Current process/context: [describe]. Scope and deadline: [details]. Systems/data available: [list or paste]. Constraints: [permissions, privacy, budget, tools]. Check: report audience; period; goals; exports; metric definitions; targets/prior period; narrative context; template. Ask only one blocking clarification; otherwise document assumptions and provide the complete operational deliverables. Do not claim a workflow or change was deployed unless verified.
 
 ### Execution checklist
 
@@ -90,9 +88,7 @@ For each artifact, include evidence or assumptions, actionable next steps and re
 
 ### Example invocation
 
-```text
-Apply marketing-report-generator to [team/process]. We need [outcome] by [date]. Current state: [details]. Systems and constraints: [details]. Produce a complete implementation-ready plan, including owners, edge cases, test cases and rollout checks.
-```
+> Apply marketing-report-generator to [team/process]. We need [outcome] by [date]. Current state: [details]. Systems and constraints: [details]. Produce a complete implementation-ready plan, including owners, edge cases, test cases and rollout checks.
 
 ## Athenous tools
 
@@ -125,4 +121,4 @@ Use aggregate data where possible and protect personal information. Do not expos
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the underlying post and campaign results in Athenous. This Skill reads and syncs supported analytics only: it does not change posts, campaigns, budgets or live automations. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review the underlying post and campaign results in Athenous. This Skill reads and syncs supported analytics only: it does not change posts, campaigns, budgets or live automations. Availability depends on the user's plan, role and permissions.

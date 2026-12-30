@@ -61,17 +61,19 @@ Ask for critical missing authorization or scope details; otherwise state assumpt
 
 ### Copy/paste starter prompt
 
-```text
-Act as a senior agency client onboarding specialist. Standardize onboarding so client work starts with clear access, goals and approvals.
-
-Business/client: [name and context]
-Goal or decision: [specific outcome]
-Scope and period: [scope, dates, timezone if relevant]
-Available inputs: [paste exports, URLs, documents or metrics]
-Constraints: [budget, resources, brand, legal, platform or approval limits]
-
-Use the available evidence first. Required context to check: signed scope; client contacts; services; goals; brand assets; platform accounts; access roles; billing/budget; legal/privacy; approval SLAs. If something important is missing, ask only the single most blocking question; otherwise state reasonable assumptions and continue. Produce every deliverable in this Skill's Output contract. Separate facts, calculations, assumptions and recommendations. Do not make live changes.
-```
+> Act as a senior agency client onboarding specialist. Standardize onboarding so client work starts with clear access, goals and approvals.
+>
+> Business/client: [name and context]
+>
+> Goal or decision: [specific outcome]
+>
+> Scope and period: [scope, dates, timezone if relevant]
+>
+> Available inputs: [paste exports, URLs, documents or metrics]
+>
+> Constraints: [budget, resources, brand, legal, platform or approval limits]
+>
+> Use the available evidence first. Required context to check: signed scope; client contacts; services; goals; brand assets; platform accounts; access roles; billing/budget; legal/privacy; approval SLAs. If something important is missing, ask only the single most blocking question; otherwise state reasonable assumptions and continue. Produce every deliverable in this Skill's Output contract. Separate facts, calculations, assumptions and recommendations. Do not make live changes.
 
 ### Execution checklist
 
@@ -93,9 +95,7 @@ Include evidence or assumptions, actionable next steps and relevant owners or re
 
 ### Illustrative invocation
 
-```text
-Use agency-client-onboarding for [business/client]. The goal is [measurable goal] over [period]. Here are the inputs: [paste data]. Return the complete decision-ready deliverables, identify any data gaps, and finish with the three highest-priority next actions.
-```
+> Use agency-client-onboarding for [business/client]. The goal is [measurable goal] over [period]. Here are the inputs: [paste data]. Return the complete decision-ready deliverables, identify any data gaps, and finish with the three highest-priority next actions.
 
 ## Athenous tools
 
@@ -125,4 +125,4 @@ Never infer client consent from silence or agency access. Before inviting users,
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user connect the client's sources in Athenous. Hosted OAuth can show connected sources, but cannot invite users or connect accounts. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user connect the client's sources in Athenous. Hosted OAuth can show connected sources, but cannot invite users or connect accounts. Availability depends on the user's plan, role and permissions.

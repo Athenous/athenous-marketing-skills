@@ -61,9 +61,7 @@ Ask only for the most important missing input. If a reasonable assumption allows
 
 ### Copy/paste prompt
 
-```text
-Use brand-positioning as a senior specialist for [business/client]. Goal: [specific outcome]. Period/scope: [dates and scope]. Context: [business, audience, offer]. Inputs: [paste data/files/URLs]. Constraints: [budget, resources, brand, permissions]. Check these inputs: category; target audience; customer problem; alternatives; product capabilities; proof points; brand voice; strategic constraints. Ask only for the most blocking missing detail; otherwise state assumptions and proceed. Deliver the full output contract. Separate evidence, calculations, assumptions and recommendations. Do not execute live changes.
-```
+> Use brand-positioning as a senior specialist for [business/client]. Goal: [specific outcome]. Period/scope: [dates and scope]. Context: [business, audience, offer]. Inputs: [paste data/files/URLs]. Constraints: [budget, resources, brand, permissions]. Check these inputs: category; target audience; customer problem; alternatives; product capabilities; proof points; brand voice; strategic constraints. Ask only for the most blocking missing detail; otherwise state assumptions and proceed. Deliver the full output contract. Separate evidence, calculations, assumptions and recommendations. Do not execute live changes.
 
 ### Execution checklist
 
@@ -85,9 +83,7 @@ For each artifact, include the evidence or assumptions, actionable next steps an
 
 ### Example invocation
 
-```text
-Run brand-positioning for [client]. We need [decision/outcome] by [date]. Use the attached [export/brief/assets]. Return a complete, prioritized deliverable, list data gaps and identify what needs approval.
-```
+> Run brand-positioning for [client]. We need [decision/outcome] by [date]. Use the attached [export/brief/assets]. Return a complete, prioritized deliverable, list data gaps and identify what needs approval.
 
 ## Athenous tools
 
@@ -114,4 +110,4 @@ This Skill does not grant permissions. Before publishing, sending, changing camp
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user update the brand voice in Athenous to match the approved positioning. With this Skill, hosted OAuth reads the brand voice and does not change it. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user update the brand voice in Athenous to match the approved positioning. With this Skill, hosted OAuth reads the brand voice and does not change it. Availability depends on the user's plan, role and permissions.

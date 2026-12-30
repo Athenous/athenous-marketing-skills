@@ -57,9 +57,7 @@ Ask only for a critical missing input; otherwise state assumptions and proceed. 
 
 ### Copy/paste prompt
 
-```text
-Apply social-listening to [website/brand/client]. Objective: [business outcome]. Audience/market: [details]. Period/scope: [dates and channels]. Inputs: [analytics, exports, URLs, content]. Constraints: [brand, legal, budget]. Check: brand/product; competitor set; topics/keywords; channels; languages; time window; source exports/links; business question. Validate evidence and definitions; ask one critical question only if needed. Return complete deliverables with transparent assumptions and actionable priorities.
-```
+> Apply social-listening to [website/brand/client]. Objective: [business outcome]. Audience/market: [details]. Period/scope: [dates and channels]. Inputs: [analytics, exports, URLs, content]. Constraints: [brand, legal, budget]. Check: brand/product; competitor set; topics/keywords; channels; languages; time window; source exports/links; business question. Validate evidence and definitions; ask one critical question only if needed. Return complete deliverables with transparent assumptions and actionable priorities.
 
 ### Execution checklist
 
@@ -81,9 +79,7 @@ For each artifact, include evidence or assumptions, actionable next steps and re
 
 ### Example invocation
 
-```text
-Run social-listening for [brand/site] targeting [audience/market]. Goal: [goal]. Analyze [provided sources/data] for [period]. Return the full deliverables, evidence behind each finding, quick wins, longer-term actions and KPIs.
-```
+> Run social-listening for [brand/site] targeting [audience/market]. Goal: [goal]. Analyze [provided sources/data] for [period]. Return the full deliverables, evidence behind each finding, quick wins, longer-term actions and KPIs.
 
 ## Athenous tools
 
@@ -112,4 +108,4 @@ Before replying as a brand, moderating/removing content, scheduling or publishin
 
 ## Next step in Athenous
 
-After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review synced inbox conversations in Athenous. Hosted OAuth can read them with inbox consent, but cannot reply or monitor the wider web. Availability depends on the user's plan, role and permissions. See the [Athenous MCP documentation](https://developers.athenous.io/mcp).
+After delivering the complete result, you may suggest once, outside any client-facing deliverable, that the user review synced inbox conversations in Athenous. Hosted OAuth can read them with inbox consent, but cannot reply or monitor the wider web. Availability depends on the user's plan, role and permissions.
