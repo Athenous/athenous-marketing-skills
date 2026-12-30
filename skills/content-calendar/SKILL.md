@@ -92,11 +92,11 @@ Use content-calendar for [client/project]. The audience is [audience], and the o
 
 MCP is optional. Discover the tools and schemas listed in the current session before calling any of them. A documented tool can be absent because of plan, role, scopes or consent.
 
-Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_posts`, `get_post`, `post_analytics_summary`, `get_brand_voice`.
+Read or discovery tools this Skill may use when they are listed: `whoami`, `list_workspaces`, `list_connectors`, `list_posts`, `get_post`, `post_analytics_summary`, `get_brand_voice`, `list_content_plans`, `get_content_plan`.
 
 Suggestion tools, only when listed: `generate_captions`, `generate_content_calendar`, `generate_marketing_copy`. These return suggestions and do not save, schedule or publish.
 
-Writes, only when listed and after explicit approval plus the tool confirmation flow: `schedule_post`, `update_post_draft`, `prepare_social_strategy`.
+Writes, only when listed and after explicit approval plus the tool confirmation flow: `schedule_post`, `update_post_draft`, `prepare_social_strategy`, `save_content_plan`.
 
 If a listed tool is missing, denied or returns an error, explain the limitation and continue with the fallback. Work from pasted posts, calendars, brand notes and analytics exports. Return copy-ready assets when draft tools are absent.
 
@@ -111,6 +111,8 @@ Use only data the user is authorized to access, keep each client's workspace sep
 - Say that a draft was saved only when the tool returns confirmation. Never say that a post was scheduled or published from a hosted draft call.
 - If draft tools are unavailable, return ready-to-publish assets for the user to post.
 - `generate_content_calendar` returns suggestions only. Check proposed dates against existing posts from `list_posts`, and state the time zone.
+- If `list_content_plans` is listed, check for a saved plan the user means, and read it with `get_content_plan`. Use its topics instead of inventing new ones.
+- If the user wants the week as a plan and not as posts, and `save_content_plan` is listed, offer it: it saves one topic for each day, Monday to Sunday, in the Planner, and creates no posts.
 
 ## Approval and safety
 
