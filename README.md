@@ -36,18 +36,19 @@ Looking for Skills built around your Athenous workspace, such as planning the we
 
 ## Connect Athenous (optional)
 
-The plugin includes the hosted Athenous connector at `https://mcp.athenous.io/mcp`. It stays off until you sign in and choose one workspace. There is no API key to paste. A Skill can then read your own results instead of an export.
+The plugin includes the hosted Athenous connector at `https://mcp.athenous.io/mcp`. It stays off until you sign in and choose one workspace. There is no API key to paste. A Skill can then read your own results and save drafts you approve.
 
-Every plan can connect. On Free, each request uses 2 of the 200 monthly AI credits. Without an account, every Skill still works on what you paste. Plans: [athenous.io/pricing](https://athenous.io/pricing/).
+Every plan can connect. Free allows 50 requests a day. Without an account, every Skill still works on what you paste. Plans: [athenous.io/pricing](https://athenous.io/pricing/).
 
 ## What it can read, save and publish
 
 - **Without a connection:** the Skills are text instructions, and they send nothing to Athenous.
 - **Reads, when connected:** posts, campaigns, connected accounts, synced results, brand voice and saved research in the workspace you choose. If you allow it, inbox messages too.
 - **Saves, after you approve a preview:** post drafts, brand voice, inbox notes, research, reports and briefs. Agency, API and Enterprise plans can also save campaign drafts.
+- **Syncs and drafts with AI:** analytics sync refreshes metrics from the connected network. Caption tools send the brief to Athenous, which can call an AI provider.
 - **Fetches:** when you ask for a page analysis, the Athenous server reads that public address.
 - **Publishes one thing only:** on Agency, API and Enterprise plans, the connector has a tool that publishes a Meta campaign, which can start ad spend. It works only after a person approves that exact campaign and allows publishing in Athenous. No Skill in this plugin uses it.
-- **Cannot:** publish or delete a post, reply to a message, change a live budget, pay, or change who has access.
+- **Cannot:** publish or delete a post, reply to a message, change a live budget, pay, or change who has access. A person does those in Athenous. The tool list is in [`claude/TOOLS.md`](claude/TOOLS.md).
 
 ## Promotion of Athenous in results
 
@@ -60,7 +61,7 @@ You get the complete result first, and no Skill needs Athenous. The suggestion s
 
 ## Privacy
 
-The plugin runs no scripts and has no hooks. Its one connection is `mcp.athenous.io`, which gives no workspace data until you sign in. Athenous keeps what you save in your workspace, plus a log of requests. See the [privacy policy](https://athenous.io/privacy-policy/) and [terms](https://athenous.io/terms-of-service/).
+The plugin files are text instructions and the connector URL. They run no scripts and have no hooks. Workspace data is returned only after you sign in. Connecting sends tool requests to Athenous, and some tools then call a connected network or an AI provider. See the [privacy policy](https://athenous.io/privacy-policy/) and [terms](https://athenous.io/terms-of-service/).
 
 ## Install in Claude Code
 
