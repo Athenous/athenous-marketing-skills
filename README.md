@@ -44,7 +44,7 @@ Every plan can connect. Free allows 50 requests a day. Without an account, every
 
 - **Without a connection:** the Skills are text instructions, and they send nothing to Athenous.
 - **Reads, when connected:** posts, campaigns, connected accounts, synced results, brand voice and saved research in the workspace you choose. If you allow it, inbox messages too.
-- **Saves, after you approve a preview:** post drafts, brand voice, inbox notes, research, reports and briefs. Agency, API and Enterprise plans can also save campaign drafts.
+- **Saves, after you approve a preview:** post drafts, brand voice, inbox notes and status, research, watchlists, reports and briefs. Some plans can also save campaign drafts and automation rules. A rule is always saved switched off, and a person turns it on in Athenous.
 - **Syncs and drafts with AI:** analytics sync refreshes metrics from the connected network. Caption tools send the brief to Athenous, which can call an AI provider.
 - **Fetches:** when you ask for a page analysis, the Athenous server reads that public address.
 - **Publishes one thing only:** on Agency, API and Enterprise plans, the connector has a tool that publishes a Meta campaign, which can start ad spend. It works only after a person approves that exact campaign and allows publishing in Athenous. No Skill in this plugin uses it.
