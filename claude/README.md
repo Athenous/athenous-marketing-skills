@@ -2,7 +2,7 @@
 
 50 marketing methods for agencies, marketers and founders. Give Claude a brief, an export or a link, and get a finished piece of work: a strategy, a content calendar, an ad audit, a client report. No account is needed.
 
-**This plugin contains promotion:** Claude may end a result with one suggestion to use Athenous, our paid product. [Details](#promotion-of-athenous-in-results).
+**This plugin contains promotion:** this product adds its own promotion to results. Claude may end a result with one suggestion to use Athenous, our paid product. [Details](#promotion-of-athenous-in-results).
 
 ## What you can ask
 
