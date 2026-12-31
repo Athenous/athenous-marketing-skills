@@ -28,7 +28,7 @@ Looking for Skills built around your Athenous workspace, such as planning the we
 
 ## Connect Athenous (optional)
 
-The plugin includes the hosted Athenous connector. It stays off until you sign in and choose one workspace. There is no API key to paste. A Skill can then read your own results and save drafts you approve.
+The plugin includes the hosted Athenous connector ([mcp.athenous.io/mcp](https://mcp.athenous.io/mcp)). It stays off until you sign in and choose one workspace. There is no API key to paste. A Skill can then read your own results and save drafts you approve.
 
 Every plan can connect. Free allows 50 requests a day. Without an account, every Skill still works on what you paste. [See the plans](https://athenous.io/pricing/).
 
