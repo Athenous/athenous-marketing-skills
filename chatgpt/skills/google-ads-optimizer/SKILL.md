@@ -44,6 +44,12 @@ If key data is absent, state what cannot be concluded and continue with a clearl
 5. inspect impression share and budget limits
 6. prioritize fixes by marginal value.
 
+## Ad text limits
+
+Write within the limit from the first version. Never cut a sentence to fit: rewrite it, and give the length of each headline and text.
+
+- Google Ads responsive search: headline 30, with 3 to 15 of them; description 90, with 2 to 4. Performance Max adds a long headline of 90. A Chinese, Japanese or Korean character counts as 2.
+
 ## Deliverables
 
 - Campaign-type audit

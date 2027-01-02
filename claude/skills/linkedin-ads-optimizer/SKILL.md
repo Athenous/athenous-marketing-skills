@@ -45,6 +45,12 @@ If key data is absent, state what cannot be concluded and continue with a clearl
 5. diagnose CPL versus cost per qualified outcome
 6. recommend nurture and creative tests.
 
+## Ad text limits
+
+Write within the limit from the first version. Never cut a sentence to fit: rewrite it, and give the length of each headline and text.
+
+- LinkedIn single image: introductory text up to 3,000, of which about 150 show before it is cut. Keep the headline within 70. The headline inside a Lead Gen Form is a separate field: 200 at most, 70 to show in full.
+
 ## Deliverables
 
 - B2B scorecard
