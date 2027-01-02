@@ -44,6 +44,12 @@ Ask only for a critical missing input; otherwise state assumptions and proceed. 
 5. design proof/demo and payoff
 6. create variations for testing.
 
+## Platform text limits
+
+Write within the limit from the first version. Count the title, links and hashtags. Never cut a sentence to fit: rewrite it, and say the length of each version.
+
+- TikTok: video caption 2,200. Photo title 90, photo description 4,000.
+
 ## Deliverables
 
 - Concept slate

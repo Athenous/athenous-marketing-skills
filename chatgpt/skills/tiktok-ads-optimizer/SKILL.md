@@ -45,6 +45,12 @@ If key data is absent, state what cannot be concluded and continue with a clearl
 5. align landing promise
 6. design creator-style concept tests.
 
+## Ad text limits
+
+Write within the limit from the first version. Never cut a sentence to fit: rewrite it, and give the length of each headline and text.
+
+- TikTok in-feed: keep the caption within 100 characters, or 50 in Chinese, Japanese or Korean, so that it is not covered.
+
 ## Deliverables
 
 - Creative performance matrix

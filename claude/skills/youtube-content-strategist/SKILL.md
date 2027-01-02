@@ -36,6 +36,12 @@ Ask only for a critical missing input; otherwise state assumptions and proceed. 
 6. distinguish Shorts discovery from long-form depth
 7. create realistic production cadence.
 
+## Platform text limits
+
+Write within the limit from the first version. Count the title, links and hashtags. Never cut a sentence to fit: rewrite it, and say the length of each version.
+
+- YouTube: title 100, description 5,000, neither with < or >.
+
 ## Deliverables
 
 - Channel pillars

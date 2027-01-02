@@ -44,6 +44,12 @@ Ask only for a critical missing input; otherwise state assumptions and proceed. 
 5. connect Stories to interaction/conversion
 6. align profile and highlights.
 
+## Platform text limits
+
+Write within the limit from the first version. Count the title, links and hashtags. Never cut a sentence to fit: rewrite it, and say the length of each version.
+
+- Instagram: 2,200, with up to 30 hashtags and 20 @ tags.
+
 ## Deliverables
 
 - Weekly plan

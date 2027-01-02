@@ -45,6 +45,12 @@ If key data is absent, state what cannot be concluded and continue with a clearl
 5. inspect creative fatigue and audience overlap where available
 6. propose controlled tests.
 
+## Ad text limits
+
+Write within the limit from the first version. Never cut a sentence to fit: rewrite it, and give the length of each headline and text.
+
+- Facebook and Instagram feed: no maximum is stated. Meta recommends 50 to 150 characters of primary text and a headline of about 27.
+
 ## Deliverables
 
 - Account diagnosis
